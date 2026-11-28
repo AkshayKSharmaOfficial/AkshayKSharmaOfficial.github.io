@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-11-28T20:21:53.990Z",
- "lastAttempt": "2026-11-28T20:21:53.990Z",
+ "lastSuccess": "2026-11-28T21:17:40.814Z",
+ "lastAttempt": "2026-11-28T21:17:40.814Z",
  "sources": [
   {
    "id": "thn",
@@ -10,8 +10,8 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T20:21:53.990Z",
-   "lastSuccess": "2026-11-28T20:21:53.990Z",
+   "checkedAt": "2026-11-28T21:17:40.814Z",
+   "lastSuccess": "2026-11-28T21:17:40.814Z",
    "etag": null,
    "lastModified": "Sat, 28 Nov 2026 19:57:04 GMT"
   },
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T20:21:53.990Z",
-   "lastSuccess": "2026-11-28T20:21:53.990Z",
-   "etag": "ee4f1e5646eed8b63bfc4d95f0557baa",
-   "lastModified": "Sat, 28 Nov 2026 20:20:44 GMT"
+   "checkedAt": "2026-11-28T21:17:40.814Z",
+   "lastSuccess": "2026-11-28T21:17:40.814Z",
+   "etag": "9c22a85470d333903a7dc28277701ef4",
+   "lastModified": "Sat, 28 Nov 2026 21:10:44 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T20:21:53.990Z",
-   "lastSuccess": "2026-11-28T20:21:53.990Z",
+   "checkedAt": "2026-11-28T21:17:40.814Z",
+   "lastSuccess": "2026-11-28T21:17:40.814Z",
    "etag": null,
    "lastModified": "Sat, 28 Nov 2026 16:14:58 GMT"
   },
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T20:21:53.990Z",
-   "lastSuccess": "2026-11-28T20:21:53.990Z",
+   "checkedAt": "2026-11-28T21:17:40.814Z",
+   "lastSuccess": "2026-11-28T21:17:40.814Z",
    "etag": "\"75e962e085b573afec980d40d474af49\"",
    "lastModified": "Fri, 27 Nov 2026 11:00:00 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T20:21:53.990Z",
-   "lastSuccess": "2026-11-28T20:21:53.990Z",
+   "checkedAt": "2026-11-28T21:17:40.814Z",
+   "lastSuccess": "2026-11-28T21:17:40.814Z",
    "etag": null,
-   "lastModified": "Sat, 28 Nov 2026 20:21:54 GMT"
+   "lastModified": "Sat, 28 Nov 2026 21:17:41 GMT"
   },
   {
    "id": "cisa",
@@ -70,8 +70,8 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T20:21:53.990Z",
-   "lastSuccess": "2026-11-28T20:21:53.990Z",
+   "checkedAt": "2026-11-28T21:17:40.814Z",
+   "lastSuccess": "2026-11-28T21:17:40.814Z",
    "etag": null,
    "lastModified": null
   }
@@ -889,6 +889,20 @@
    "firstSeen": "2026-11-25T14:19:46.601Z"
   },
   {
+   "id": "ee8b689519301da6",
+   "title": "AI Is Exposing Problems Security Has Lived With for Years",
+   "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+   "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-11-25T14:06:06.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-11-28T21:17:40.814Z"
+  },
+  {
    "id": "6e88c7d778dbafc1",
    "title": "Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",
    "url": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
@@ -1188,6 +1202,22 @@
     "attack"
    ],
    "firstSeen": "2026-11-25T06:43:25.530Z"
+  },
+  {
+   "id": "668de9fa1bccfa69",
+   "title": "What Chasing the Holy Grail of Hacking Was Like",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+   "summary": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-11-24T23:30:19.000Z",
+   "categories": [
+    "vuln",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-11-28T21:17:40.814Z"
   },
   {
    "id": "4a3c8a2258dc59eb",
@@ -2948,35 +2978,6 @@
    "categories": [
     "breach",
     "attack"
-   ],
-   "firstSeen": "2026-11-19T22:35:21.016Z"
-  },
-  {
-   "id": "fa2956a1712bf33d",
-   "title": "ASUS warns of critical hard-coded key flaw in Control Center Express",
-   "url": "https://www.bleepingcomputer.com/news/security/asus-warns-of-critical-hard-coded-key-flaw-in-control-center-express/",
-   "summary": "ASUS released Control Center Express v1.7.29 to fix three critical vulnerabilities that could let remote attackers gain administrative control of the management console and the devices it manages. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-19T21:15:59.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-11-19T21:44:57.336Z"
-  },
-  {
-   "id": "582dd8bad70fd591",
-   "title": "Second Norwegian Energy Company Breached in 2 Days",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached",
-   "summary": "No specific link has been drawn between the two incidents, though they certainly sing the same notes.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-11-19T20:14:15.000Z",
-   "categories": [
-    "breach"
    ],
    "firstSeen": "2026-11-19T22:35:21.016Z"
   }
