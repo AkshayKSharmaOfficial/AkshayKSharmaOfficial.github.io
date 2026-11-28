@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-11-28T17:19:03.795Z",
- "lastAttempt": "2026-11-28T17:19:03.795Z",
+ "lastSuccess": "2026-11-28T18:15:11.388Z",
+ "lastAttempt": "2026-11-28T18:15:11.388Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T17:19:03.795Z",
-   "lastSuccess": "2026-11-28T17:19:03.795Z",
+   "checkedAt": "2026-11-28T18:15:11.388Z",
+   "lastSuccess": "2026-11-28T18:15:11.388Z",
    "etag": null,
-   "lastModified": "Sat, 28 Nov 2026 16:03:41 GMT"
+   "lastModified": "Sat, 28 Nov 2026 18:04:37 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T17:19:03.795Z",
-   "lastSuccess": "2026-11-28T17:19:03.795Z",
-   "etag": "d734c569fc380c98060d35ff4569e2d6",
-   "lastModified": "Sat, 28 Nov 2026 17:16:10 GMT"
+   "checkedAt": "2026-11-28T18:15:11.388Z",
+   "lastSuccess": "2026-11-28T18:15:11.388Z",
+   "etag": "38dbab92f395713914c24a8fdbcc4166",
+   "lastModified": "Sat, 28 Nov 2026 18:05:59 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T17:19:03.795Z",
-   "lastSuccess": "2026-11-28T17:19:03.795Z",
+   "checkedAt": "2026-11-28T18:15:11.388Z",
+   "lastSuccess": "2026-11-28T18:15:11.388Z",
    "etag": null,
    "lastModified": "Sat, 28 Nov 2026 16:14:58 GMT"
   },
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T17:19:03.795Z",
-   "lastSuccess": "2026-11-28T17:19:03.795Z",
+   "checkedAt": "2026-11-28T18:15:11.388Z",
+   "lastSuccess": "2026-11-28T18:15:11.388Z",
    "etag": "\"75e962e085b573afec980d40d474af49\"",
    "lastModified": "Fri, 27 Nov 2026 11:00:00 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T17:19:03.795Z",
-   "lastSuccess": "2026-11-28T17:19:03.795Z",
+   "checkedAt": "2026-11-28T18:15:11.388Z",
+   "lastSuccess": "2026-11-28T18:15:11.388Z",
    "etag": null,
-   "lastModified": "Sat, 28 Nov 2026 17:19:04 GMT"
+   "lastModified": "Sat, 28 Nov 2026 18:15:11 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,27 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T17:19:03.795Z",
-   "lastSuccess": "2026-11-28T17:19:03.795Z",
+   "checkedAt": "2026-11-28T18:15:11.388Z",
+   "lastSuccess": "2026-11-28T18:15:11.388Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "f210681c9f8232fe",
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-11-28T17:45:59.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-11-28T18:15:11.388Z"
+  },
   {
    "id": "a9dd83cbfacc0b9c",
    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
@@ -2965,20 +2979,6 @@
     "breach"
    ],
    "firstSeen": "2026-11-19T22:35:21.016Z"
-  },
-  {
-   "id": "c063ddad4bdac831",
-   "title": "Critical PHP Flaws Allow Code Execution, but Don't Panic 'PHP2Shell'-Style",
-   "url": "https://www.darkreading.com/application-security/critical-php-flaws-code-execution-panic-php2shell",
-   "summary": "November's monthly security release patches seven critical PHP flaws that should be addressed ASAP, though experts say exploitability varies and depends heavily on configuration.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-11-19T19:57:31.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-11-19T21:44:57.336Z"
   }
  ]
 }
