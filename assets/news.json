@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-11-28T15:29:59.240Z",
- "lastAttempt": "2026-11-28T15:29:59.240Z",
+ "lastSuccess": "2026-11-28T16:25:06.765Z",
+ "lastAttempt": "2026-11-28T16:25:06.765Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T15:29:59.240Z",
-   "lastSuccess": "2026-11-28T15:29:59.240Z",
+   "checkedAt": "2026-11-28T16:25:06.765Z",
+   "lastSuccess": "2026-11-28T16:25:06.765Z",
    "etag": null,
-   "lastModified": "Sat, 28 Nov 2026 15:01:21 GMT"
+   "lastModified": "Sat, 28 Nov 2026 16:03:41 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T15:29:59.240Z",
-   "lastSuccess": "2026-11-28T15:29:59.240Z",
-   "etag": "df10eec7e05085c21e49b169fc1f6a5b",
-   "lastModified": "Sat, 28 Nov 2026 15:26:10 GMT"
+   "checkedAt": "2026-11-28T16:25:06.765Z",
+   "lastSuccess": "2026-11-28T16:25:06.765Z",
+   "etag": "9220c2890223027e95ddb41d01356328",
+   "lastModified": "Sat, 28 Nov 2026 16:16:10 GMT"
   },
   {
    "id": "krebs",
@@ -34,10 +34,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T15:29:59.240Z",
-   "lastSuccess": "2026-11-28T15:29:59.240Z",
+   "checkedAt": "2026-11-28T16:25:06.765Z",
+   "lastSuccess": "2026-11-28T16:25:06.765Z",
    "etag": null,
-   "lastModified": "Sat, 28 Nov 2026 15:25:50 GMT"
+   "lastModified": "Sat, 28 Nov 2026 16:14:58 GMT"
   },
   {
    "id": "securityweek",
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T15:29:59.240Z",
-   "lastSuccess": "2026-11-28T15:29:59.240Z",
+   "checkedAt": "2026-11-28T16:25:06.765Z",
+   "lastSuccess": "2026-11-28T16:25:06.765Z",
    "etag": "\"75e962e085b573afec980d40d474af49\"",
    "lastModified": "Fri, 27 Nov 2026 11:00:00 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T15:29:59.240Z",
-   "lastSuccess": "2026-11-28T15:29:59.240Z",
+   "checkedAt": "2026-11-28T16:25:06.765Z",
+   "lastSuccess": "2026-11-28T16:25:06.765Z",
    "etag": null,
-   "lastModified": "Sat, 28 Nov 2026 15:30:00 GMT"
+   "lastModified": "Sat, 28 Nov 2026 16:25:07 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,28 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-28T15:29:59.240Z",
-   "lastSuccess": "2026-11-28T15:29:59.240Z",
+   "checkedAt": "2026-11-28T16:25:06.765Z",
+   "lastSuccess": "2026-11-28T16:25:06.765Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "a9dd83cbfacc0b9c",
+   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-11-28T15:32:49.000Z",
+   "categories": [
+    "malware",
+    "attack"
+   ],
+   "firstSeen": "2026-11-28T16:25:06.765Z"
+  },
   {
    "id": "98be6a877e816947",
    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
@@ -2964,21 +2979,6 @@
     "vuln"
    ],
    "firstSeen": "2026-11-19T21:44:57.336Z"
-  },
-  {
-   "id": "9121a90b0965bd71",
-   "title": "Navigating Vulnerability Hysteria in the AI Era",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era",
-   "summary": "This installment of the Reporters' Notebook video series examines the fallout from recent high-severity flaw disclosures, exploring how fears of AI-assisted exploits trigger widespread panic, operational disruptions, and growing warning fatigue.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-11-19T19:46:44.000Z",
-   "categories": [
-    "vuln",
-    "ai"
-   ],
-   "firstSeen": "2026-11-19T20:48:14.351Z"
   }
  ]
 }
