@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-11-29T08:17:49.093Z",
- "lastAttempt": "2026-11-29T08:17:49.093Z",
+ "lastSuccess": "2026-11-29T09:22:41.198Z",
+ "lastAttempt": "2026-11-29T09:22:41.198Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-29T08:17:49.093Z",
-   "lastSuccess": "2026-11-29T08:17:49.093Z",
+   "checkedAt": "2026-11-29T09:22:41.198Z",
+   "lastSuccess": "2026-11-29T09:22:41.198Z",
    "etag": null,
-   "lastModified": "Sun, 29 Nov 2026 07:27:19 GMT"
+   "lastModified": "Sun, 29 Nov 2026 08:37:23 GMT"
   },
   {
    "id": "bleeping",
@@ -22,34 +22,34 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-29T08:17:49.093Z",
-   "lastSuccess": "2026-11-29T08:17:49.093Z",
-   "etag": "22135a0f9efd341dd2bac8e78c1540fd",
-   "lastModified": "Sun, 29 Nov 2026 08:10:44 GMT"
+   "checkedAt": "2026-11-29T09:22:41.198Z",
+   "lastSuccess": "2026-11-29T09:22:41.198Z",
+   "etag": "4999a5b26735983ecadb4ecd414a4680",
+   "lastModified": "Sun, 29 Nov 2026 09:20:44 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-29T08:17:49.093Z",
-   "lastSuccess": "2026-11-29T08:17:49.093Z",
+   "checkedAt": "2026-11-29T09:22:41.198Z",
+   "lastSuccess": "2026-11-29T09:22:41.198Z",
    "etag": null,
-   "lastModified": "Sun, 29 Nov 2026 06:41:52 GMT"
+   "lastModified": "Sun, 29 Nov 2026 09:17:43 GMT"
   },
   {
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-29T08:17:49.093Z",
-   "lastSuccess": "2026-11-29T08:17:49.093Z",
-   "etag": "\"75e962e085b573afec980d40d474af49\"",
-   "lastModified": "Fri, 27 Nov 2026 11:00:00 GMT"
+   "checkedAt": "2026-11-29T09:22:41.198Z",
+   "lastSuccess": "2026-11-29T09:22:41.198Z",
+   "etag": "\"ff0daa177a77c0548b2f5d0724868af6\"",
+   "lastModified": "Sun, 29 Nov 2026 08:31:05 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-29T08:17:49.093Z",
-   "lastSuccess": "2026-11-29T08:17:49.093Z",
+   "checkedAt": "2026-11-29T09:22:41.198Z",
+   "lastSuccess": "2026-11-29T09:22:41.198Z",
    "etag": null,
-   "lastModified": "Sun, 29 Nov 2026 08:17:49 GMT"
+   "lastModified": "Sun, 29 Nov 2026 09:22:42 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,27 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-11-29T08:17:49.093Z",
-   "lastSuccess": "2026-11-29T08:17:49.093Z",
+   "checkedAt": "2026-11-29T09:22:41.198Z",
+   "lastSuccess": "2026-11-29T09:22:41.198Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "2d754a5d5ebc6ee3",
+   "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+   "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+   "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-11-29T08:30:58.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-11-29T09:22:41.198Z"
+  },
   {
    "id": "f210681c9f8232fe",
    "title": "College Board confirms data breach after unauthorized password changes",
@@ -2965,21 +2979,6 @@
     "ai"
    ],
    "firstSeen": "2026-11-19T23:28:00.033Z"
-  },
-  {
-   "id": "2bf0b465ffcb0656",
-   "title": "Hackers steal data of 1.6 million SBC Medical Group customers",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-steal-data-of-16-million-sbc-medical-group-customers/",
-   "summary": "SBC Medical Group has warned in a filing with the U.S. Securities and Exchange Commission (SEC) that two cybersecurity incidents exposed sensitive customer and employee information, including personal data belonging to 1.6 million people. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-19T22:25:42.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-11-19T22:35:21.016Z"
   }
  ]
 }
