@@ -13,3 +13,16 @@
     if (!sessionStorage.getItem("aks-intro")) { sessionStorage.setItem("aks-intro", "1"); d.classList.add("intro"); }
   } catch (e) {}
 })();
+/* Personal Favicon - All Pages */
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll('link[rel~="icon"]').forEach(function (icon) {
+    icon.remove();
+  });
+
+  var icon = document.createElement("link");
+  icon.rel = "icon";
+  icon.type = "image/png";
+  icon.href = "/favicon.png";
+  document.head.appendChild(icon);
+});
+
