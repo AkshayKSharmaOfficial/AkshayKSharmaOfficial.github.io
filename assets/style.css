@@ -871,3 +871,18 @@ display: block;
 grid-column: span 2;
 }
 }
+/* Personal Photo - All Page Headers */
+.brand .brand-mark {
+  width: 36px !important;
+  height: 36px !important;
+  border-radius: 50% !important;
+  background: url('/favicon.png') center/cover no-repeat !important;
+  overflow: hidden;
+  flex-shrink: 0;
+  padding: 0;
+}
+
+.brand .brand-mark svg {
+  display: none !important;
+}
+
