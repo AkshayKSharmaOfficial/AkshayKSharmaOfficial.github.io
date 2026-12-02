@@ -1,0 +1,594 @@
+{
+  "version": 1,
+  "quizzes": [
+    {
+      "title": [
+        "Practical Digital Security",
+        "व्यावहारिक डिजिटल सुरक्षा"
+      ],
+      "questions": [
+        {
+          "q": [
+            "What should you do before selling an old phone?",
+            "पुराना फोन बेचने से पहले क्या करें?"
+          ],
+          "o": [
+            [
+              "Back up data, remove accounts and factory reset",
+              "डेटा का बैकअप लें, खाते हटाएँ और फैक्टरी रीसेट करें"
+            ],
+            [
+              "Only remove the SIM",
+              "केवल सिम निकालें"
+            ],
+            [
+              "Delete the wallpaper",
+              "वॉलपेपर हटाएँ"
+            ],
+            [
+              "Turn off Bluetooth",
+              "ब्लूटूथ बंद करें"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Back up data, remove accounts and factory reset",
+            "डेटा का बैकअप लें, खाते हटाएँ और फैक्टरी रीसेट करें"
+          ]
+        },
+        {
+          "q": [
+            "What is a safe way to dispose of a printed bank statement?",
+            "बैंक स्टेटमेंट की कागजी प्रति कैसे नष्ट करें?"
+          ],
+          "o": [
+            [
+              "Give it to an unknown caller",
+              "अनजान कॉलर को दें"
+            ],
+            [
+              "Shred it",
+              "उसे छोटे टुकड़ों में काटें"
+            ],
+            [
+              "Leave it in a public bin intact",
+              "साबुत सार्वजनिक कूड़ेदान में डालें"
+            ],
+            [
+              "Post a photo online",
+              "फोटो ऑनलाइन डालें"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Shred it",
+            "उसे छोटे टुकड़ों में काटें"
+          ]
+        },
+        {
+          "q": [
+            "What should a school do before publishing student photos?",
+            "छात्रों की फोटो प्रकाशित करने से पहले स्कूल क्या करे?"
+          ],
+          "o": [
+            [
+              "Disable all passwords",
+              "सभी पासवर्ड हटाएँ"
+            ],
+            [
+              "Share account credentials",
+              "खाते की जानकारी साझा करें"
+            ],
+            [
+              "Obtain appropriate consent",
+              "उचित सहमति लें"
+            ],
+            [
+              "Publish home addresses too",
+              "घर के पते भी प्रकाशित करें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Obtain appropriate consent",
+            "उचित सहमति लें"
+          ]
+        },
+        {
+          "q": [
+            "Which backup is better protected against ransomware?",
+            "रैनसमवेयर से कौन सा बैकअप बेहतर सुरक्षित है?"
+          ],
+          "o": [
+            [
+              "A permanently writable network copy",
+              "हमेशा लिखने योग्य नेटवर्क कॉपी"
+            ],
+            [
+              "A shortcut to the original file",
+              "मूल फाइल का शॉर्टकट"
+            ],
+            [
+              "A renamed original file",
+              "नाम बदली हुई मूल फाइल"
+            ],
+            [
+              "An offline backup disconnected after use",
+              "उपयोग के बाद अलग किया गया ऑफलाइन बैकअप"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "An offline backup disconnected after use",
+            "उपयोग के बाद अलग किया गया ऑफलाइन बैकअप"
+          ]
+        },
+        {
+          "q": [
+            "What does least privilege mean?",
+            "न्यूनतम विशेषाधिकार का क्या अर्थ है?"
+          ],
+          "o": [
+            [
+              "Grant only the access needed for a task",
+              "काम के लिए जरूरी अनुमति ही दें"
+            ],
+            [
+              "Give everyone administrator access",
+              "सबको एडमिन अनुमति दें"
+            ],
+            [
+              "Use one shared password",
+              "एक साझा पासवर्ड रखें"
+            ],
+            [
+              "Remove all audit logs",
+              "सभी ऑडिट लॉग हटाएँ"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Grant only the access needed for a task",
+            "काम के लिए जरूरी अनुमति ही दें"
+          ]
+        },
+        {
+          "q": [
+            "Why should a backup restore be tested?",
+            "बैकअप से डेटा वापस लाने की जाँच क्यों करें?"
+          ],
+          "o": [
+            [
+              "To increase screen brightness",
+              "स्क्रीन की चमक बढ़ाने के लिए"
+            ],
+            [
+              "To confirm the data can actually be recovered",
+              "यह सुनिश्चित करने के लिए कि डेटा वापस मिल सकता है"
+            ],
+            [
+              "To make passwords public",
+              "पासवर्ड सार्वजनिक करने के लिए"
+            ],
+            [
+              "To disable encryption",
+              "एन्क्रिप्शन बंद करने के लिए"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "To confirm the data can actually be recovered",
+            "यह सुनिश्चित करने के लिए कि डेटा वापस मिल सकता है"
+          ]
+        },
+        {
+          "q": [
+            "What should you check before granting a browser extension access to all sites?",
+            "ब्राउज़र एक्सटेंशन को सभी साइटों की अनुमति देने से पहले क्या जाँचें?"
+          ],
+          "o": [
+            [
+              "Only the extension name length",
+              "केवल नाम की लंबाई"
+            ],
+            [
+              "Whether it has animations",
+              "क्या उसमें एनिमेशन हैं"
+            ],
+            [
+              "Whether that access is necessary and the developer trustworthy",
+              "क्या अनुमति जरूरी है और डेवलपर विश्वसनीय है"
+            ],
+            [
+              "Only the icon colour",
+              "केवल आइकन का रंग"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Whether that access is necessary and the developer trustworthy",
+            "क्या अनुमति जरूरी है और डेवलपर विश्वसनीय है"
+          ]
+        },
+        {
+          "q": [
+            "What is a safe response to an unexpected USB drive found in a parking area?",
+            "पार्किंग में मिली अनजान USB ड्राइव के साथ क्या करें?"
+          ],
+          "o": [
+            [
+              "Open every file",
+              "हर फाइल खोलें"
+            ],
+            [
+              "Connect it to an office computer",
+              "ऑफिस कंप्यूटर में लगाएँ"
+            ],
+            [
+              "Disable antivirus first",
+              "पहले एंटीवायरस बंद करें"
+            ],
+            [
+              "Do not plug it in; report it to security",
+              "उसे न लगाएँ और सुरक्षा टीम को बताएँ"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Do not plug it in; report it to security",
+            "उसे न लगाएँ और सुरक्षा टीम को बताएँ"
+          ]
+        },
+        {
+          "q": [
+            "What should an employee do after accidentally emailing confidential data to the wrong person?",
+            "गलत व्यक्ति को गोपनीय डेटा ईमेल होने पर कर्मचारी क्या करे?"
+          ],
+          "o": [
+            [
+              "Promptly report the incident through official channels",
+              "आधिकारिक माध्यम से तुरंत घटना की सूचना दें"
+            ],
+            [
+              "Hide the incident",
+              "घटना छिपाएँ"
+            ],
+            [
+              "Publish the email publicly",
+              "ईमेल सार्वजनिक करें"
+            ],
+            [
+              "Delete unrelated backups",
+              "असंबंधित बैकअप हटाएँ"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Promptly report the incident through official channels",
+            "आधिकारिक माध्यम से तुरंत घटना की सूचना दें"
+          ]
+        },
+        {
+          "q": [
+            "Why use a separate guest Wi-Fi network?",
+            "अलग गेस्ट वाई-फाई नेटवर्क क्यों रखें?"
+          ],
+          "o": [
+            [
+              "To make private files public",
+              "निजी फाइलें सार्वजनिक करने के लिए"
+            ],
+            [
+              "To limit guest access to internal devices",
+              "आंतरिक उपकरणों तक मेहमानों की पहुँच सीमित करने के लिए"
+            ],
+            [
+              "To share administrator passwords",
+              "एडमिन पासवर्ड साझा करने के लिए"
+            ],
+            [
+              "To remove router updates",
+              "राउटर अपडेट हटाने के लिए"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "To limit guest access to internal devices",
+            "आंतरिक उपकरणों तक मेहमानों की पहुँच सीमित करने के लिए"
+          ]
+        },
+        {
+          "q": [
+            "What is a security patch intended to fix?",
+            "सुरक्षा पैच किसे ठीक करने के लिए होता है?"
+          ],
+          "o": [
+            [
+              "Low battery capacity",
+              "बैटरी की कम क्षमता"
+            ],
+            [
+              "Incorrect wall clock time",
+              "दीवार घड़ी का गलत समय"
+            ],
+            [
+              "Known software vulnerabilities",
+              "ज्ञात सॉफ्टवेयर कमजोरियाँ"
+            ],
+            [
+              "Physical screen scratches",
+              "स्क्रीन की खरोंच"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Known software vulnerabilities",
+            "ज्ञात सॉफ्टवेयर कमजोरियाँ"
+          ]
+        },
+        {
+          "q": [
+            "What should you do with an unused online account?",
+            "अनुपयोगी ऑनलाइन खाते का क्या करें?"
+          ],
+          "o": [
+            [
+              "Publish its password",
+              "उसका पासवर्ड प्रकाशित करें"
+            ],
+            [
+              "Give it to a stranger",
+              "अनजान व्यक्ति को दें"
+            ],
+            [
+              "Reuse its credentials everywhere",
+              "उसकी लॉगिन जानकारी हर जगह उपयोग करें"
+            ],
+            [
+              "Close it securely if no longer needed",
+              "जरूरत न होने पर सुरक्षित रूप से बंद करें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Close it securely if no longer needed",
+            "जरूरत न होने पर सुरक्षित रूप से बंद करें"
+          ]
+        },
+        {
+          "q": [
+            "Why redact a document before public sharing?",
+            "दस्तावेज सार्वजनिक करने से पहले संवेदनशील जानकारी क्यों हटाएँ?"
+          ],
+          "o": [
+            [
+              "To prevent disclosure of sensitive information",
+              "संवेदनशील जानकारी उजागर होने से रोकने के लिए"
+            ],
+            [
+              "To remove all spelling checks",
+              "वर्तनी जाँच हटाने के लिए"
+            ],
+            [
+              "To increase file size",
+              "फाइल का आकार बढ़ाने के लिए"
+            ],
+            [
+              "To disable the internet",
+              "इंटरनेट बंद करने के लिए"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "To prevent disclosure of sensitive information",
+            "संवेदनशील जानकारी उजागर होने से रोकने के लिए"
+          ]
+        },
+        {
+          "q": [
+            "What is a safe way to grant temporary file access?",
+            "अस्थायी फाइल एक्सेस देने का सुरक्षित तरीका क्या है?"
+          ],
+          "o": [
+            [
+              "Disable all access controls",
+              "सभी एक्सेस नियंत्रण बंद करें"
+            ],
+            [
+              "Use restricted access with an expiry when available",
+              "सीमित अनुमति और उपलब्ध होने पर समाप्ति समय रखें"
+            ],
+            [
+              "Make the entire drive public",
+              "पूरी ड्राइव सार्वजनिक करें"
+            ],
+            [
+              "Share your account password",
+              "अपना पासवर्ड साझा करें"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Use restricted access with an expiry when available",
+            "सीमित अनुमति और उपलब्ध होने पर समाप्ति समय रखें"
+          ]
+        },
+        {
+          "q": [
+            "What should you do before installing a used smart camera at home?",
+            "पुराना स्मार्ट कैमरा घर में लगाने से पहले क्या करें?"
+          ],
+          "o": [
+            [
+              "Publish its live feed",
+              "लाइव फीड सार्वजनिक करें"
+            ],
+            [
+              "Disable security updates",
+              "सुरक्षा अपडेट बंद करें"
+            ],
+            [
+              "Reset it, update firmware and set new credentials",
+              "रीसेट करें, फर्मवेयर अपडेट करें और नई लॉगिन जानकारी रखें"
+            ],
+            [
+              "Keep the previous owner's password",
+              "पुराने मालिक का पासवर्ड रखें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Reset it, update firmware and set new credentials",
+            "रीसेट करें, फर्मवेयर अपडेट करें और नई लॉगिन जानकारी रखें"
+          ]
+        },
+        {
+          "q": [
+            "What is the purpose of an incident response plan?",
+            "घटना प्रतिक्रिया योजना का उद्देश्य क्या है?"
+          ],
+          "o": [
+            [
+              "Guarantee no incident ever happens",
+              "गारंटी देना कि कभी घटना नहीं होगी"
+            ],
+            [
+              "Remove all backups",
+              "सभी बैकअप हटाना"
+            ],
+            [
+              "Share all private keys",
+              "सभी निजी कुंजियाँ साझा करना"
+            ],
+            [
+              "Coordinate actions when a security incident occurs",
+              "सुरक्षा घटना होने पर कार्रवाई का समन्वय करना"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Coordinate actions when a security incident occurs",
+            "सुरक्षा घटना होने पर कार्रवाई का समन्वय करना"
+          ]
+        },
+        {
+          "q": [
+            "What should you do before sharing a screenshot of a support ticket?",
+            "सपोर्ट टिकट का स्क्रीनशॉट साझा करने से पहले क्या करें?"
+          ],
+          "o": [
+            [
+              "Hide personal details and access tokens",
+              "व्यक्तिगत जानकारी और एक्सेस टोकन छिपाएँ"
+            ],
+            [
+              "Expose all session tokens",
+              "सभी सेशन टोकन दिखाएँ"
+            ],
+            [
+              "Add your password",
+              "अपना पासवर्ड जोड़ें"
+            ],
+            [
+              "Publish the entire customer database",
+              "पूरा ग्राहक डेटाबेस प्रकाशित करें"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Hide personal details and access tokens",
+            "व्यक्तिगत जानकारी और एक्सेस टोकन छिपाएँ"
+          ]
+        },
+        {
+          "q": [
+            "What does a file checksum help verify?",
+            "फाइल चेकसम किसकी पुष्टि करने में मदद करता है?"
+          ],
+          "o": [
+            [
+              "Whether the file is legally licensed",
+              "क्या फाइल का कानूनी लाइसेंस है"
+            ],
+            [
+              "Whether file contents match an expected checksum",
+              "क्या फाइल की सामग्री अपेक्षित चेकसम से मेल खाती है"
+            ],
+            [
+              "Whether the author is always honest",
+              "क्या लेखक हमेशा ईमानदार है"
+            ],
+            [
+              "Whether a monitor is working",
+              "क्या मॉनिटर काम कर रहा है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Whether file contents match an expected checksum",
+            "क्या फाइल की सामग्री अपेक्षित चेकसम से मेल खाती है"
+          ]
+        },
+        {
+          "q": [
+            "What should you do if an organisation no longer needs a contractor's account?",
+            "संस्था को ठेकेदार के खाते की जरूरत न होने पर क्या करना चाहिए?"
+          ],
+          "o": [
+            [
+              "Disable audit logging",
+              "ऑडिट लॉग बंद करें"
+            ],
+            [
+              "Make the account public",
+              "खाता सार्वजनिक करें"
+            ],
+            [
+              "Revoke access promptly",
+              "तुरंत एक्सेस वापस लें"
+            ],
+            [
+              "Give the account to everyone",
+              "खाता सबको दें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Revoke access promptly",
+            "तुरंत एक्सेस वापस लें"
+          ]
+        },
+        {
+          "q": [
+            "What should you check before sharing a cloud folder with a colleague?",
+            "सहकर्मी से क्लाउड फोल्डर साझा करने से पहले क्या जाँचें?"
+          ],
+          "o": [
+            [
+              "Only the folder colour",
+              "केवल फोल्डर का रंग"
+            ],
+            [
+              "Only the file count",
+              "केवल फाइलों की संख्या"
+            ],
+            [
+              "Only the screen resolution",
+              "केवल स्क्रीन रिजॉल्यूशन"
+            ],
+            [
+              "The recipient and required permission level",
+              "प्राप्तकर्ता और जरूरी अनुमति स्तर"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The recipient and required permission level",
+            "प्राप्तकर्ता और जरूरी अनुमति स्तर"
+          ]
+        }
+      ],
+      "pass": 15
+    }
+  ]
+}
