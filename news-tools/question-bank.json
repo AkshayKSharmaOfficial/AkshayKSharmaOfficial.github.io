@@ -1767,6 +1767,615 @@
           ]
         }
       ]
+    },
+    {
+      "title": [
+        "Ransomware Preparedness and Recovery",
+        "रैनसमवेयर की तैयारी और बहाली"
+      ],
+      "questions": [
+        {
+          "q": [
+            "A critical server shows an active ransomware alert. What is the immediate containment step?",
+            "किसी अहम सर्वर पर रैनसमवेयर सक्रिय होने की चेतावनी मिले तो उसे फैलने से रोकने का पहला कदम क्या है?"
+          ],
+          "o": [
+            [
+              "Start a full restore on the same network",
+              "उसी नेटवर्क पर पूरा डेटा बहाल करना शुरू करें"
+            ],
+            [
+              "Isolate the affected server from the network",
+              "प्रभावित सर्वर को नेटवर्क से अलग करें"
+            ],
+            [
+              "Delete all server logs",
+              "सर्वर के सभी लॉग मिटाएँ"
+            ],
+            [
+              "Wait until the next maintenance window",
+              "अगले रखरखाव समय तक प्रतीक्षा करें"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Isolation limits spread while responders assess the incident.",
+            "सर्वर को अलग करने से जाँच के दौरान संक्रमण का फैलाव सीमित रहता है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=21"
+        },
+        {
+          "q": [
+            "Which action can erase evidence held in a compromised computer's RAM?",
+            "किस कार्रवाई से संक्रमित कंप्यूटर की RAM में मौजूद सबूत मिट सकते हैं?"
+          ],
+          "o": [
+            [
+              "Powering off the computer",
+              "कंप्यूटर बंद करना"
+            ],
+            [
+              "Unplugging its network cable while it stays on",
+              "कंप्यूटर चालू रखकर नेटवर्क केबल निकालना"
+            ],
+            [
+              "Documenting the alert time",
+              "चेतावनी का समय लिखना"
+            ],
+            [
+              "Calling the incident lead from another phone",
+              "दूसरे फ़ोन से घटना प्रभारी को कॉल करना"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "RAM is volatile, so powering off can destroy evidence. Prefer network isolation when possible.",
+            "RAM की सामग्री बिजली बंद होने पर मिट सकती है। संभव हो तो डिवाइस को नेटवर्क से अलग करें।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=21"
+        },
+        {
+          "q": [
+            "An incident team suspects its work chat is monitored. How should it coordinate containment?",
+            "घटना से निपट रही टीम को शक है कि उसकी कार्यस्थल चैट पर निगरानी हो रही है। उसे कार्रवाई की योजना कैसे साझा करनी चाहिए?"
+          ],
+          "o": [
+            [
+              "Announce the plan in the suspected chat",
+              "उसी संदिग्ध चैट में योजना बताएं"
+            ],
+            [
+              "Post the plan on a public page",
+              "योजना सार्वजनिक पेज पर डालें"
+            ],
+            [
+              "Move the plan to another room in the same suspected chat service",
+              "उसी संदिग्ध चैट सेवा के दूसरे ग्रुप में योजना साझा करें"
+            ],
+            [
+              "Use a separate trusted channel such as a phone call",
+              "फ़ोन कॉल जैसे अलग और भरोसेमंद माध्यम का उपयोग करें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "A separate communication channel reduces the chance that containment plans are exposed.",
+            "अलग माध्यम इस्तेमाल करने से कार्रवाई की योजना उजागर होने का खतरा कम होता है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=21"
+        },
+        {
+          "q": [
+            "What can responders capture to preserve an affected cloud volume's state for later examination?",
+            "प्रभावित क्लाउड स्टोरेज की वर्तमान स्थिति बाद में जाँचने के लिए टीम क्या सुरक्षित कर सकती है?"
+          ],
+          "o": [
+            [
+              "A new blank storage volume",
+              "नया खाली स्टोरेज वॉल्यूम"
+            ],
+            [
+              "The cloud service's logo",
+              "क्लाउड सेवा का लोगो"
+            ],
+            [
+              "A point-in-time volume snapshot",
+              "उस समय का स्टोरेज स्नैपशॉट"
+            ],
+            [
+              "A copy of the server's public hostname only",
+              "केवल सर्वर के सार्वजनिक होस्टनेम की कॉपी"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "A snapshot preserves the contents of a volume at a specific point in time.",
+            "स्नैपशॉट किसी तय समय पर स्टोरेज में मौजूद सामग्री को सुरक्षित रखता है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=21"
+        },
+        {
+          "q": [
+            "Which statement about paying a ransomware demand is accurate?",
+            "रैनसमवेयर की फिरौती देने के बारे में कौन-सी बात सही है?"
+          ],
+          "o": [
+            [
+              "Payment guarantees a working decryption key",
+              "भुगतान से काम करने वाली डिक्रिप्शन कुंजी ज़रूर मिलती है"
+            ],
+            [
+              "Payment does not guarantee restored access or prevent a leak",
+              "भुगतान से डेटा वापस मिलने या लीक रुकने की गारंटी नहीं मिलती"
+            ],
+            [
+              "Payment automatically removes the malware",
+              "भुगतान से मैलवेयर अपने आप हट जाता है"
+            ],
+            [
+              "Payment proves that stolen copies were erased",
+              "भुगतान साबित करता है कि चोरी की गई प्रतियाँ मिट गईं"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "CISA discourages paying because access and confidentiality can remain compromised even after payment.",
+            "CISA फिरौती देने से मना करती है क्योंकि भुगतान के बाद भी डेटा वापस न मिलने या लीक होने का खतरा रहता है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=21"
+        },
+        {
+          "q": [
+            "During a ransomware recovery, how should the team decide which systems to restore first?",
+            "रैनसमवेयर से उबरते समय टीम कैसे तय करे कि कौन-से सिस्टम पहले बहाल करने हैं?"
+          ],
+          "o": [
+            [
+              "Use the critical services list and account for dependencies",
+              "अहम सेवाओं की सूची और उन पर निर्भर सिस्टम देखें"
+            ],
+            [
+              "Restore by equipment purchase date",
+              "उपकरण खरीदने की तारीख के क्रम में बहाल करें"
+            ],
+            [
+              "Restore by server name length",
+              "सर्वर के नाम की लंबाई के क्रम में बहाल करें"
+            ],
+            [
+              "Give every system the same priority",
+              "हर सिस्टम को एक जैसी प्राथमिकता दें"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Recovery should prioritize critical services and the systems they depend on.",
+            "अहम सेवाओं और उन्हें चलाने वाले सिस्टम को बहाली में प्राथमिकता दें।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2023-06/stopransomware_guide_508c.pdf#page=20"
+        },
+        {
+          "q": [
+            "Why review endpoint alerts and security logs after containing ransomware?",
+            "रैनसमवेयर का फैलाव रोकने के बाद डिवाइस अलर्ट और सुरक्षा लॉग क्यों जाँचें?"
+          ],
+          "o": [
+            [
+              "To update each employee's profile photo",
+              "हर कर्मचारी की प्रोफ़ाइल फ़ोटो बदलने के लिए"
+            ],
+            [
+              "To replace backup integrity checks",
+              "बैकअप की अखंडता जाँच की जगह लेने के लिए"
+            ],
+            [
+              "To prove the incident ended at the first alert",
+              "साबित करने के लिए कि पहली चेतावनी पर घटना खत्म हो गई"
+            ],
+            [
+              "To find signs of earlier compromise or other affected systems",
+              "पहले की सेंध या दूसरे प्रभावित सिस्टम के संकेत खोजने के लिए"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Early activity and additional affected devices may be visible in logs and detection tools.",
+            "लॉग और खतरा पहचानने वाले टूल में शुरुआती गतिविधि और दूसरे प्रभावित डिवाइस दिख सकते हैं।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2023-06/stopransomware_guide_508c.pdf#page=20"
+        },
+        {
+          "q": [
+            "What should a team check before placing a rebuilt device on an isolated recovery network?",
+            "दोबारा तैयार किए गए डिवाइस को बहाली वाले अलग नेटवर्क से जोड़ने से पहले क्या जाँचें?"
+          ],
+          "o": [
+            [
+              "That the device uses its previous wallpaper",
+              "कि डिवाइस पर पुराना वॉलपेपर है"
+            ],
+            [
+              "That the device has its old administrator password",
+              "कि डिवाइस पर पुराना एडमिन पासवर्ड है"
+            ],
+            [
+              "That the device is clean",
+              "कि डिवाइस संक्रमण से मुक्त है"
+            ],
+            [
+              "That the device is reachable from the public internet",
+              "कि डिवाइस सार्वजनिक इंटरनेट से खुल सकता है"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Adding only clean systems helps protect the recovery network from reinfection.",
+            "केवल संक्रमण-मुक्त सिस्टम जोड़ने से बहाली वाले नेटवर्क में संक्रमण दोबारा फैलने का खतरा घटता है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C_.pdf#page=14"
+        },
+        {
+          "q": [
+            "What should responders do with lessons from a completed ransomware incident?",
+            "रैनसमवेयर की घटना खत्म होने के बाद उससे मिली सीख का टीम क्या करे?"
+          ],
+          "o": [
+            [
+              "Discard them after the closing meeting",
+              "अंतिम बैठक के बाद उन्हें छोड़ दें"
+            ],
+            [
+              "Record them and use them to improve plans and exercises",
+              "सीख दर्ज करें और उससे योजनाएँ और अभ्यास सुधारें"
+            ],
+            [
+              "Keep them only on the affected computer",
+              "उन्हें सिर्फ़ प्रभावित कंप्यूटर पर रखें"
+            ],
+            [
+              "Record only the dates and leave out what could improve",
+              "सिर्फ़ तारीखें दर्ज करें और सुधार की बातें छोड़ दें"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "A documented review lets the organization improve its response procedures and future drills.",
+            "लिखित समीक्षा से संगठन प्रतिक्रिया की प्रक्रिया और आगे के अभ्यास बेहतर बना सकता है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C_.pdf#page=14"
+        },
+        {
+          "q": [
+            "Why might continuous cloud sync fail to preserve a clean copy during a ransomware incident?",
+            "रैनसमवेयर की घटना में लगातार क्लाउड सिंक डेटा की साफ़ प्रति बचाने में कैसे विफल हो सकता है?"
+          ],
+          "o": [
+            [
+              "The sync service can copy encrypted versions over clean files",
+              "सिंक सेवा साफ़ फ़ाइलों की जगह एन्क्रिप्ट की गई फ़ाइलें रख सकती है"
+            ],
+            [
+              "Cloud sync always turns off malware protection",
+              "क्लाउड सिंक हमेशा मैलवेयर सुरक्षा बंद कर देता है"
+            ],
+            [
+              "Synced files cannot contain business documents",
+              "सिंक की गई फ़ाइलों में व्यावसायिक दस्तावेज़ नहीं हो सकते"
+            ],
+            [
+              "Sync services only support empty files",
+              "सिंक सेवाएँ केवल खाली फ़ाइलें स्वीकार करती हैं"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Sync can propagate changes made by ransomware. Independent recoverable versions provide protection against that outcome.",
+            "सिंक रैनसमवेयर के किए बदलाव भी आगे भेज सकता है। अलग से रखी बहाल करने योग्य प्रतियाँ इस जोखिम से बचाती हैं।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=5"
+        },
+        {
+          "q": [
+            "What is a regularly updated golden image used for during system recovery?",
+            "सिस्टम बहाली में नियमित रूप से अपडेट की गई गोल्डन इमेज का क्या उपयोग है?"
+          ],
+          "o": [
+            [
+              "Review every email sent during the incident",
+              "घटना के दौरान भेजा गया हर ईमेल पढ़ना"
+            ],
+            [
+              "Automatically recover files missing from all backups",
+              "सभी बैकअप से गायब फ़ाइलें अपने आप वापस लाना"
+            ],
+            [
+              "Unlock files encrypted by any ransomware",
+              "किसी भी रैनसमवेयर द्वारा एन्क्रिप्ट फ़ाइलें खोलना"
+            ],
+            [
+              "Rebuild a system from a prepared OS and application template",
+              "तैयार ऑपरेटिंग सिस्टम और ऐप टेम्पलेट से सिस्टम फिर बनाना"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "A golden image provides a prepared configuration for rebuilding a system quickly.",
+            "गोल्डन इमेज में पहले से तैयार कॉन्फ़िगरेशन होता है जिससे सिस्टम जल्दी फिर बनाया जा सकता है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=5"
+        },
+        {
+          "q": [
+            "What should a cloud team keep offline to help rebuild its infrastructure after an incident?",
+            "क्लाउड सिस्टम को घटना के बाद फिर बनाने के लिए टीम को क्या ऑफ़लाइन रखना चाहिए?"
+          ],
+          "o": [
+            [
+              "A list of display themes",
+              "डिस्प्ले थीम की सूची"
+            ],
+            [
+              "Only invoices for the previous month",
+              "केवल पिछले महीने की रसीदें"
+            ],
+            [
+              "Copies of infrastructure deployment templates",
+              "इंफ्रास्ट्रक्चर तैनात करने वाले टेम्पलेट की प्रतियाँ"
+            ],
+            [
+              "A screenshot of the login screen",
+              "लॉगिन स्क्रीन का स्क्रीनशॉट"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Offline infrastructure-as-code templates can help redeploy cloud resources when the original environment is unavailable.",
+            "मूल सिस्टम उपलब्ध न होने पर ऑफ़लाइन इंफ्रास्ट्रक्चर टेम्पलेट क्लाउड संसाधन दोबारा बनाने में मदद करते हैं।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=5"
+        },
+        {
+          "q": [
+            "Why keep application installers as well as system images in recovery backups?",
+            "बहाली के बैकअप में सिस्टम इमेज के साथ ऐप इंस्टॉलर भी क्यों रखें?"
+          ],
+          "o": [
+            [
+              "Installers remove the need to back up business data",
+              "इंस्टॉलर होने पर व्यावसायिक डेटा का बैकअप नहीं चाहिए"
+            ],
+            [
+              "Some system images cannot be used on replacement hardware",
+              "कुछ सिस्टम इमेज नए हार्डवेयर पर काम नहीं कर सकतीं"
+            ],
+            [
+              "A system image stores only email messages",
+              "सिस्टम इमेज में सिर्फ़ ईमेल होते हैं"
+            ],
+            [
+              "Installers preserve all user changes since the last backup",
+              "इंस्टॉलर पिछले बैकअप के बाद के सभी यूज़र बदलाव सुरक्षित रखते हैं"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Separate installation media provides another rebuild path if the original image is incompatible.",
+            "मूल इमेज नए सिस्टम पर काम न करे तो अलग इंस्टॉलर से ऐप दोबारा लगाए जा सकते हैं।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=5"
+        },
+        {
+          "q": [
+            "What does an immutable backup protect against during its configured retention period?",
+            "तय अवधि के दौरान इम्यूटेबल बैकअप किस चीज़ से बचाता है?"
+          ],
+          "o": [
+            [
+              "The backup copy being changed or deleted",
+              "बैकअप की प्रति बदले या मिटाए जाने से"
+            ],
+            [
+              "Users forgetting the recovery procedure",
+              "टीम के बहाली की प्रक्रिया भूलने से"
+            ],
+            [
+              "A slow recovery network",
+              "बहाली वाले नेटवर्क की धीमी गति से"
+            ],
+            [
+              "Every service outage",
+              "हर सेवा के ठप होने से"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Immutability protects stored backup versions from modification or deletion during the retention period.",
+            "इम्यूटेबिलिटी तय अवधि में बैकअप संस्करण को बदलने या मिटाने से रोकती है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2025-04/aa23-319a-stopransomware-rhysida-ransomware_2.pdf#page=18"
+        },
+        {
+          "q": [
+            "What is a suitable way to retain security logs if the original device becomes compromised?",
+            "मूल डिवाइस में सेंध लगने की स्थिति में सुरक्षा लॉग सुरक्षित रखने का उचित तरीका क्या है?"
+          ],
+          "o": [
+            [
+              "Keep the sole copy on each original device",
+              "इकलौती प्रति उसी मूल डिवाइस पर रखें"
+            ],
+            [
+              "Store logs in a public document",
+              "लॉग सार्वजनिक दस्तावेज़ में रखें"
+            ],
+            [
+              "Replace the logs with device screenshots",
+              "लॉग की जगह डिवाइस के स्क्रीनशॉट रखें"
+            ],
+            [
+              "Forward logs to a hardened central logging server",
+              "लॉग सुरक्षित केंद्रीय लॉगिंग सर्वर पर भेजें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Forwarded logs can remain available for investigation even when a source device is compromised.",
+            "मूल डिवाइस में सेंध लगने पर भी दूसरे सुरक्षित सर्वर पर भेजे गए लॉग जाँच के लिए उपलब्ध रह सकते हैं।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2025-04/aa23-319a-stopransomware-rhysida-ransomware_2.pdf#page=18"
+        },
+        {
+          "q": [
+            "A team member only needs to read files on a network share. Which permission follows least privilege?",
+            "एक कर्मचारी को नेटवर्क शेयर पर फ़ाइलें सिर्फ़ पढ़नी हैं। न्यूनतम अधिकार के सिद्धांत के अनुसार क्या अनुमति दें?"
+          ],
+          "o": [
+            [
+              "Permission to change and delete every file",
+              "सभी फ़ाइलें बदलने और मिटाने की अनुमति"
+            ],
+            [
+              "Permission to grant access to outsiders",
+              "बाहरी लोगों को एक्सेस देने की अनुमति"
+            ],
+            [
+              "Read-only access",
+              "केवल पढ़ने की अनुमति"
+            ],
+            [
+              "Full server administrator access",
+              "सर्वर का पूरा एडमिन एक्सेस"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Grant only the permissions necessary for the role.",
+            "भूमिका के लिए जितनी अनुमति ज़रूरी हो उतनी ही दें।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/publications/protecting_your_networks_from_ransomware.pdf#page=5"
+        },
+        {
+          "q": [
+            "Which application control limits execution to programs explicitly approved by the organization?",
+            "कौन-सा नियंत्रण सिर्फ़ संगठन से मंज़ूरी पाए प्रोग्राम चलने देता है?"
+          ],
+          "o": [
+            [
+              "Password rotation",
+              "पासवर्ड नियमित रूप से बदलना"
+            ],
+            [
+              "Application allowlisting",
+              "ऐप्लिकेशन अलाउलिस्टिंग"
+            ],
+            [
+              "Disk encryption",
+              "डिस्क एन्क्रिप्शन"
+            ],
+            [
+              "Automatic screen lock",
+              "अपने आप स्क्रीन लॉक होना"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Application allowlisting restricts execution to approved programs.",
+            "ऐप्लिकेशन अलाउलिस्टिंग के ज़रिए सिर्फ़ मंज़ूरी पाए प्रोग्राम चल सकते हैं।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/publications/protecting_your_networks_from_ransomware.pdf#page=5"
+        },
+        {
+          "q": [
+            "What should an organization do with an unused Remote Desktop service?",
+            "संगठन जिस रिमोट डेस्कटॉप सेवा का उपयोग नहीं करता, उसके साथ क्या करे?"
+          ],
+          "o": [
+            [
+              "Disable the unused service",
+              "जिस सेवा की ज़रूरत नहीं है उसे बंद करें"
+            ],
+            [
+              "Leave it public in case it is needed later",
+              "बाद में काम आने के लिए उसे सार्वजनिक रखें"
+            ],
+            [
+              "Give all employees permission to use it",
+              "सभी कर्मचारियों को उसके उपयोग की अनुमति दें"
+            ],
+            [
+              "Keep it running and remove its sign-in requirements",
+              "उसे चालू रखें और लॉगिन की शर्त हटा दें"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Disabling unnecessary remote access reduces exposure.",
+            "गैरज़रूरी रिमोट एक्सेस बंद करने से बाहरी पहुँच का जोखिम घटता है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/publications/protecting_your_networks_from_ransomware.pdf#page=5"
+        },
+        {
+          "q": [
+            "How can an organization make its response plan available when work systems are inaccessible?",
+            "काम के सिस्टम न खुलें तो संगठन अपनी घटना प्रतिक्रिया योजना कैसे उपलब्ध रख सकता है?"
+          ],
+          "o": [
+            [
+              "Keep it only on the work chat server",
+              "उसे सिर्फ़ कार्यस्थल के चैट सर्वर पर रखें"
+            ],
+            [
+              "Require access to the affected network to read it",
+              "उसे पढ़ने के लिए प्रभावित नेटवर्क से जुड़ना अनिवार्य करें"
+            ],
+            [
+              "Save it only in the work ticketing system",
+              "उसे सिर्फ़ कार्यालय के टिकटिंग सिस्टम में रखें"
+            ],
+            [
+              "Maintain an up-to-date offline copy",
+              "योजना की एक नवीनतम ऑफ़लाइन प्रति रखें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "An offline copy is available when normal systems are down or isolated.",
+            "नियमित सिस्टम ठप हों या नेटवर्क से अलग हों तो ऑफ़लाइन प्रति इस्तेमाल की जा सकती है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=6"
+        },
+        {
+          "q": [
+            "A company is preparing for a ransomware-related data leak. What should its incident communications plan include?",
+            "कंपनी रैनसमवेयर से जुड़े डेटा लीक की तैयारी कर रही है। सूचना देने की योजना में क्या शामिल होना चाहिए?"
+          ],
+          "o": [
+            [
+              "A rule to publish affected people's private data",
+              "प्रभावित लोगों का निजी डेटा सार्वजनिक करने का नियम"
+            ],
+            [
+              "A policy to wait for the attacker to write the notice",
+              "हमलावर के नोटिस लिखने तक इंतज़ार करने की नीति"
+            ],
+            [
+              "Procedures for notifying affected parties in line with applicable requirements",
+              "लागू नियमों के अनुसार प्रभावित लोगों को सूचना देने की प्रक्रिया"
+            ],
+            [
+              "Only instructions for changing computer passwords",
+              "सिर्फ़ कंप्यूटर के पासवर्ड बदलने के निर्देश"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Preparing notification procedures helps teams communicate appropriately during a breach.",
+            "सूचना देने की प्रक्रिया पहले से तय होने पर डेटा लीक के दौरान सही लोगों तक जानकारी पहुँचाई जा सकती है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/publications/CISA_Fact_Sheet-Protecting_Sensitive_and_Personal_Information_from_Ransomware-Caused_Data_Breaches-508C.pdf#page=3"
+        }
+      ],
+      "pass": 15
     }
   ]
 }

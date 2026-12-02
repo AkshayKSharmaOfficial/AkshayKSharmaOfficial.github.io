@@ -12,31 +12,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Test generation and preservation
-        run: |
-          node --check news-tools/daily-quiz.mjs
-          cp assets/quiz-data.js /tmp/old-quiz.js
-          node news-tools/daily-quiz.mjs --dry-run
-          node news-tools/daily-quiz.mjs
-          node --input-type=module <<'JS'
-          import fs from 'node:fs';
-          import assert from 'node:assert/strict';
-          import vm from 'node:vm';
-          function read(p) {
-            const s={window:{}};
-            vm.runInNewContext(fs.readFileSync(p,'utf8'),s);
-            return JSON.parse(JSON.stringify(s.window.AKS_QUIZ));
-          }
-          const old=read('/tmp/old-quiz.js'), current=read('assets/quiz-data.js');
-          for(const [id,q] of Object.entries(old.quizzes)) assert.deepEqual(current.quizzes[id],q);
-          const added=Object.keys(current.quizzes).filter(id=>!old.quizzes[id]);
-          assert.equal(added.length,1);
-          const id=added[0];
-          assert.equal(current.quizzes[id].questions.length,20);
-          assert.equal(current.quizzes[id].pass,15);
-          assert.ok(fs.readFileSync('quiz/'+id+'/index.html','utf8').includes('data-quiz="'+id+'"'));
-          assert.ok(fs.readFileSync('quiz/index.html','utf8').includes('../quiz/'+id+'/index.html'));
-          JS
-          sha256sum assets/quiz-data.js quiz/index.html > /tmp/quiz-checksums
-          node news-tools/daily-quiz.mjs
-          sha256sum -c /tmp/quiz-checksums
+      - run: node --test news-tools/tests/daily-quiz.test.mjs
