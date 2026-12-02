@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-02T18:30:56.427Z",
- "lastAttempt": "2026-12-02T18:30:56.427Z",
+ "lastSuccess": "2026-12-02T19:14:14.332Z",
+ "lastAttempt": "2026-12-02T19:14:14.332Z",
  "sources": [
   {
    "id": "thn",
@@ -10,8 +10,8 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T18:30:56.427Z",
-   "lastSuccess": "2026-12-02T18:30:56.427Z",
+   "checkedAt": "2026-12-02T19:14:14.332Z",
+   "lastSuccess": "2026-12-02T19:14:14.332Z",
    "etag": null,
    "lastModified": "Wed, 2 Dec 2026 17:34:50 GMT"
   },
@@ -19,25 +19,25 @@
    "id": "bleeping",
    "name": "BleepingComputer",
    "ok": true,
-   "count": 0,
+   "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T18:30:56.427Z",
-   "lastSuccess": "2026-12-02T18:30:56.427Z",
-   "etag": "1d4762f311c13c1dc175288edac3c644",
-   "lastModified": "Wed, 02 Dec 2026 18:28:57 GMT"
+   "checkedAt": "2026-12-02T19:14:14.332Z",
+   "lastSuccess": "2026-12-02T19:14:14.332Z",
+   "etag": "1ed2a6d7dbb50fdd6cd4026db689fd32",
+   "lastModified": "Wed, 02 Dec 2026 19:08:57 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T18:30:56.427Z",
-   "lastSuccess": "2026-12-02T18:30:56.427Z",
+   "checkedAt": "2026-12-02T19:14:14.332Z",
+   "lastSuccess": "2026-12-02T19:14:14.332Z",
    "etag": null,
-   "lastModified": "Wed, 02 Dec 2026 18:23:51 GMT"
+   "lastModified": "Wed, 02 Dec 2026 18:56:19 GMT"
   },
   {
    "id": "securityweek",
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T18:30:56.427Z",
-   "lastSuccess": "2026-12-02T18:30:56.427Z",
+   "checkedAt": "2026-12-02T19:14:14.332Z",
+   "lastSuccess": "2026-12-02T19:14:14.332Z",
    "etag": "\"f8752837e5823b6d39cb1b343f6ff213\"",
    "lastModified": "Wed, 02 Dec 2026 14:41:39 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T18:30:56.427Z",
-   "lastSuccess": "2026-12-02T18:30:56.427Z",
+   "checkedAt": "2026-12-02T19:14:14.332Z",
+   "lastSuccess": "2026-12-02T19:14:14.332Z",
    "etag": null,
-   "lastModified": "Wed, 02 Dec 2026 18:30:56 GMT"
+   "lastModified": "Wed, 02 Dec 2026 19:14:16 GMT"
   },
   {
    "id": "cisa",
@@ -70,8 +70,8 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T18:30:56.427Z",
-   "lastSuccess": "2026-12-02T18:30:56.427Z",
+   "checkedAt": "2026-12-02T19:14:14.332Z",
+   "lastSuccess": "2026-12-02T19:14:14.332Z",
    "etag": null,
    "lastModified": null
   }
