@@ -174,17 +174,32 @@
 
   /* ---------- save the result on the server (returns {id,date} or null if the server is unreachable) ---------- */
   function register() {
-    if (typeof fetch !== "function" || location.protocol.indexOf("http") !== 0) return Promise.resolve(null);
-    var ctl = typeof AbortController === "function" ? new AbortController() : null;
-    var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 10000);
-    return fetch("/api/certificate", {
-      method: "POST", headers: { "Content-Type": "application/json" }, signal: ctl ? ctl.signal : undefined,
-      body: JSON.stringify({ quizId: root.getAttribute("data-quiz"), name: name, phone: phone, score: score })
-    }).then(function (r) { return r.status === 201 ? r.json() : null; })
-      .then(function (j) { return j && /^AKS-\d{8}-[A-Z0-9]{6}$/.test(j.id) && !isNaN(new Date(j.date)) ? j : null; })
-      .catch(function () { return null; })
-      .then(function (v) { clearTimeout(timer); return v; });
-  }
+  var url = "https://script.google.com/macros/s/AKfycbwDiO4csGSpxUXkq8ZA7QsM4PhTFPtbCgWyC7464s5Ou84uWz10FGlZuAj-V1eAf4n9mg/exec";
+
+  return fetch(url, {
+    method: "POST",
+    headers: {
+      "Content-Type": "text/plain;charset=utf-8"
+    },
+    body: JSON.stringify({
+      name: name,
+      mobile: phone,
+      quizName: quiz.title[0],
+      score: score
+    })
+  })
+  .then(function (r) {
+    return r.json();
+  })
+  .then(function (j) {
+    return j && j.status === "success" &&
+      /^AKS-\d{8}-[A-Z0-9]{6}$/.test(j.id) &&
+      !isNaN(new Date(j.date)) ? j : null;
+  })
+  .catch(function () {
+    return null;
+  });
+}
 
   /* ---------- WhatsApp / LinkedIn / copy link ---------- */
   function wireShare(verifiedId) {
