@@ -10293,6 +10293,1833 @@
         }
       ],
       "pass": 15
+    },
+    {
+      "title": [
+        "Windows BitLocker and Recovery",
+        "Windows बिटलॉकर और रिकवरी"
+      ],
+      "questions": [
+        {
+          "q": [
+            "Which Windows feature protects data if someone removes and reads a locked encrypted drive?",
+            "कोई लॉक की गई एन्क्रिप्टेड ड्राइव निकालकर पढ़ना चाहे, तो Windows की कौन-सी सुविधा डेटा की रक्षा करती है?"
+          ],
+          "o": [
+            [
+              "File History",
+              "फ़ाइल हिस्ट्री"
+            ],
+            [
+              "Storage Sense",
+              "स्टोरेज सेंस"
+            ],
+            [
+              "BitLocker",
+              "बिटलॉकर"
+            ],
+            [
+              "Windows Search",
+              "Windows सर्च"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "BitLocker encrypts drive contents to protect data when the drive is offline or stolen.",
+            "बिटलॉकर ड्राइव की सामग्री एन्क्रिप्ट करता है ताकि ऑफ़लाइन या चोरी हुई ड्राइव का डेटा सुरक्षित रहे।"
+          ],
+          "source": "https://learn.microsoft.com/windows/security/information-protection/bitlocker/bitlocker-overview"
+        },
+        {
+          "q": [
+            "Which hardware component can help BitLocker detect offline changes to the startup environment?",
+            "बिटलॉकर को स्टार्टअप एनवायरनमेंट में ऑफ़लाइन बदलाव पकड़ने में कौन-सा हार्डवेयर घटक मदद करता है?"
+          ],
+          "o": [
+            [
+              "Network interface card",
+              "नेटवर्क इंटरफ़ेस कार्ड"
+            ],
+            [
+              "Trusted Platform Module",
+              "ट्रस्टेड प्लेटफ़ॉर्म मॉड्यूल"
+            ],
+            [
+              "Display adapter",
+              "डिस्प्ले अडैप्टर"
+            ],
+            [
+              "USB hub",
+              "USB हब"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "The TPM helps protect key material and can tie release of keys to expected startup measurements.",
+            "TPM कुंजियों की सुरक्षा करता है और तय स्टार्टअप माप मिलने पर उन्हें उपलब्ध करा सकता है।"
+          ],
+          "source": "https://learn.microsoft.com/windows/security/information-protection/bitlocker/bitlocker-overview"
+        },
+        {
+          "q": [
+            "Which optional BitLocker factor requires a user to enter a code before Windows starts normally?",
+            "बिटलॉकर का कौन-सा वैकल्पिक कारक Windows के सामान्य स्टार्टअप से पहले कोड माँगता है?"
+          ],
+          "o": [
+            [
+              "Startup PIN",
+              "स्टार्टअप PIN"
+            ],
+            [
+              "Screen saver timer",
+              "स्क्रीन सेवर टाइमर"
+            ],
+            [
+              "Network name",
+              "नेटवर्क का नाम"
+            ],
+            [
+              "Windows product edition",
+              "Windows का संस्करण"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "With the appropriate TPM and configuration, a startup PIN adds a preboot requirement.",
+            "उपयुक्त TPM और कॉन्फ़िगरेशन में स्टार्टअप PIN बूट से पहले की एक शर्त जोड़ता है।"
+          ],
+          "source": "https://learn.microsoft.com/windows/security/information-protection/bitlocker/bitlocker-overview"
+        },
+        {
+          "q": [
+            "Can BitLocker protect a Windows operating-system drive on a computer without a TPM?",
+            "क्या बिटलॉकर बिना TPM वाले कंप्यूटर की Windows ऑपरेटिंग सिस्टम ड्राइव सुरक्षित कर सकता है?"
+          ],
+          "o": [
+            [
+              "No, BitLocker never supports a drive without a TPM",
+              "नहीं, बिटलॉकर TPM के बिना कभी ड्राइव नहीं संभालता"
+            ],
+            [
+              "Yes, but only by switching off encryption",
+              "हाँ, लेकिन केवल एन्क्रिप्शन बंद करके"
+            ],
+            [
+              "Only if the drive is replaced with a network folder",
+              "केवल ड्राइव की जगह नेटवर्क फ़ोल्डर इस्तेमाल होने पर"
+            ],
+            [
+              "Yes, with an appropriate configuration such as a USB startup key",
+              "हाँ, USB स्टार्टअप कुंजी जैसी उपयुक्त सेटिंग के साथ"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Microsoft supports startup-key configurations for BitLocker operating-system drives without a TPM.",
+            "Microsoft बिना TPM वाली बिटलॉकर ऑपरेटिंग सिस्टम ड्राइव के लिए स्टार्टअप कुंजी की सेटिंग देता है।"
+          ],
+          "source": "https://learn.microsoft.com/windows/security/information-protection/bitlocker/bitlocker-overview"
+        },
+        {
+          "q": [
+            "What is Microsoft's name for BitLocker on a removable data drive?",
+            "हटाई जा सकने वाली डेटा ड्राइव पर बिटलॉकर का Microsoft नाम क्या है?"
+          ],
+          "o": [
+            [
+              "Windows Hello",
+              "Windows हेलो"
+            ],
+            [
+              "Secure Boot",
+              "सिक्योर बूट"
+            ],
+            [
+              "BitLocker To Go",
+              "बिटलॉकर टू गो"
+            ],
+            [
+              "Device Manager",
+              "डिवाइस मैनेजर"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "BitLocker To Go applies to removable storage such as USB flash drives and SD cards.",
+            "बिटलॉकर टू गो USB फ़्लैश ड्राइव और SD कार्ड जैसे हटाए जा सकने वाले स्टोरेज पर लागू होता है।"
+          ],
+          "source": "https://learn.microsoft.com/windows/security/information-protection/bitlocker/bitlocker-overview"
+        },
+        {
+          "q": [
+            "Which credential can unlock a BitLocker To Go drive when it was configured for certificate-based unlocking?",
+            "प्रमाणपत्र से अनलॉक होने के लिए सेट की गई बिटलॉकर टू गो ड्राइव कौन-से क्रेडेंशियल से खुल सकती है?"
+          ],
+          "o": [
+            [
+              "The serial number on the drive case",
+              "ड्राइव के केस पर सीरियल नंबर"
+            ],
+            [
+              "The configured certificate on a smart card",
+              "स्मार्ट कार्ड पर सेट प्रमाणपत्र"
+            ],
+            [
+              "The Windows desktop background name",
+              "Windows डेस्कटॉप के बैकग्राउंड का नाम"
+            ],
+            [
+              "The local Wi-Fi network name",
+              "स्थानीय Wi-Fi नेटवर्क का नाम"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Microsoft supports smart-card certificates as an unlock method for removable data drives.",
+            "Microsoft हटाई जा सकने वाली डेटा ड्राइव के लिए स्मार्ट कार्ड प्रमाणपत्र को अनलॉक तरीके के रूप में सपोर्ट करता है।"
+          ],
+          "source": "https://learn.microsoft.com/windows/security/information-protection/bitlocker/bitlocker-overview"
+        },
+        {
+          "q": [
+            "Which Windows editions expose the manual BitLocker Drive Encryption control described by Microsoft?",
+            "Microsoft के बताए मैनुअल BitLocker Drive Encryption नियंत्रण की सुविधा किन Windows संस्करणों में है?"
+          ],
+          "o": [
+            [
+              "Pro, Enterprise and Education",
+              "Pro, Enterprise और Education संस्करण"
+            ],
+            [
+              "Home only",
+              "केवल Home संस्करण"
+            ],
+            [
+              "Home and SE only",
+              "केवल Home और SE संस्करण"
+            ],
+            [
+              "Every edition through the same Control Panel applet",
+              "हर संस्करण में उसी Control Panel विकल्प से"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The manual drive-encryption applet is supported in those editions. Device Encryption is a separate option on eligible devices.",
+            "मैनुअल ड्राइव एन्क्रिप्शन वाला विकल्प इन्हीं संस्करणों में है। योग्य डिवाइस पर Device Encryption अलग विकल्प है।"
+          ],
+          "source": "https://support.microsoft.com/en-gb/windows/security/encryption/bitlocker-drive-encryption"
+        },
+        {
+          "q": [
+            "Where does the BitLocker Control Panel list additional drives that stay installed inside the computer?",
+            "कंप्यूटर के अंदर लगी अतिरिक्त ड्राइव बिटलॉकर Control Panel में कहाँ दिखती हैं?"
+          ],
+          "o": [
+            [
+              "Removable data drives",
+              "हटाई जा सकने वाली डेटा ड्राइव"
+            ],
+            [
+              "Printer devices",
+              "प्रिंटर डिवाइस"
+            ],
+            [
+              "Network adapters",
+              "नेटवर्क अडैप्टर"
+            ],
+            [
+              "Fixed data drives",
+              "स्थायी डेटा ड्राइव"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "BitLocker lists non-operating-system internal drives under Fixed data drives.",
+            "बिटलॉकर अंदर लगी गैर-ऑपरेटिंग सिस्टम ड्राइव को Fixed data drives में दिखाता है।"
+          ],
+          "source": "https://support.microsoft.com/en-gb/windows/security/encryption/bitlocker-drive-encryption"
+        },
+        {
+          "q": [
+            "What should you back up when enabling BitLocker manually on a drive?",
+            "ड्राइव पर बिटलॉकर मैनुअल रूप से चालू करते समय किसका बैकअप लें?"
+          ],
+          "o": [
+            [
+              "Only the drive icon",
+              "केवल ड्राइव आइकन"
+            ],
+            [
+              "The computer's screen resolution",
+              "कंप्यूटर का स्क्रीन रेज़ोल्यूशन"
+            ],
+            [
+              "The BitLocker recovery key",
+              "बिटलॉकर रिकवरी कुंजी"
+            ],
+            [
+              "Only the operating system edition name",
+              "केवल ऑपरेटिंग सिस्टम संस्करण का नाम"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Save the recovery key so it can be retrieved if the normal unlock method fails.",
+            "रिकवरी कुंजी सहेजें ताकि सामान्य अनलॉक तरीका विफल होने पर वह वापस मिल सके।"
+          ],
+          "source": "https://support.microsoft.com/en-gb/windows/security/encryption/bitlocker-drive-encryption"
+        },
+        {
+          "q": [
+            "What action in the BitLocker Control Panel decrypts a protected drive?",
+            "बिटलॉकर Control Panel में कौन-सी कार्रवाई सुरक्षित ड्राइव का एन्क्रिप्शन हटाती है?"
+          ],
+          "o": [
+            [
+              "Back up your recovery key",
+              "रिकवरी कुंजी का बैकअप लें"
+            ],
+            [
+              "Turn off BitLocker",
+              "बिटलॉकर बंद करें"
+            ],
+            [
+              "Suspend protection",
+              "सुरक्षा कुछ समय रोकें"
+            ],
+            [
+              "Change PIN",
+              "PIN बदलें"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Turning off BitLocker decrypts the drive. Suspending temporarily pauses protection without decrypting the drive.",
+            "बिटलॉकर बंद करने से ड्राइव डिक्रिप्ट होती है। सुरक्षा कुछ समय रोकने पर ड्राइव डिक्रिप्ट नहीं होती।"
+          ],
+          "source": "https://learn.microsoft.com/windows/security/information-protection/bitlocker/bitlocker-overview"
+        },
+        {
+          "q": [
+            "How long is the numeric key entered at a standard BitLocker recovery prompt?",
+            "सामान्य बिटलॉकर रिकवरी प्रॉम्प्ट में दर्ज की जाने वाली संख्यात्मक कुंजी कितनी लंबी है?"
+          ],
+          "o": [
+            [
+              "48 digits",
+              "48 अंक"
+            ],
+            [
+              "8 digits",
+              "8 अंक"
+            ],
+            [
+              "16 digits",
+              "16 अंक"
+            ],
+            [
+              "64 digits",
+              "64 अंक"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The recovery key entered to unlock the drive contains 48 digits.",
+            "ड्राइव अनलॉक करने के लिए दर्ज रिकवरी कुंजी में 48 अंक होते हैं।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key"
+        },
+        {
+          "q": [
+            "What should you match if a Microsoft account lists several BitLocker recovery keys?",
+            "Microsoft खाते में कई बिटलॉकर रिकवरी कुंजियाँ हों तो सही कुंजी खोजने के लिए क्या मिलाएँ?"
+          ],
+          "o": [
+            [
+              "The largest number in the key list",
+              "कुंजी सूची की सबसे बड़ी संख्या"
+            ],
+            [
+              "The device's last Wi-Fi password",
+              "डिवाइस का पिछला Wi-Fi पासवर्ड"
+            ],
+            [
+              "The age of the oldest account",
+              "सबसे पुराने खाते की उम्र"
+            ],
+            [
+              "The recovery key ID displayed by the locked device",
+              "लॉक हुए डिवाइस पर दिख रही रिकवरी कुंजी की ID"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The prompt's key ID identifies which recovery key to use.",
+            "प्रॉम्प्ट में दी कुंजी ID बताती है कि कौन-सी रिकवरी कुंजी इस्तेमाल करें।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key"
+        },
+        {
+          "q": [
+            "Where might a work-managed PC's BitLocker recovery key be held?",
+            "कार्यस्थल द्वारा प्रबंधित PC की बिटलॉकर रिकवरी कुंजी कहाँ हो सकती है?"
+          ],
+          "o": [
+            [
+              "In a public Windows update catalog",
+              "सार्वजनिक Windows अपडेट कैटलॉग में"
+            ],
+            [
+              "On the router's public status page",
+              "राउटर के सार्वजनिक स्टेटस पेज पर"
+            ],
+            [
+              "In the organization's account or with its IT support",
+              "संगठन के खाते में या उसकी IT सपोर्ट टीम के पास"
+            ],
+            [
+              "In any unrelated Microsoft account",
+              "किसी भी असंबंधित Microsoft खाते में"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "An organization may store the recovery key and handle requests through its IT support.",
+            "संगठन रिकवरी कुंजी रख सकता है और अपनी IT सपोर्ट टीम से अनुरोध संभाल सकता है।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key"
+        },
+        {
+          "q": [
+            "Can Microsoft Support recreate a BitLocker recovery key if it was lost and no backup is available?",
+            "बिटलॉकर रिकवरी कुंजी खो गई है और बैकअप नहीं मिलता। क्या Microsoft Support कुंजी दोबारा बना सकता है?"
+          ],
+          "o": [
+            [
+              "Yes, from the Windows product name",
+              "हाँ, Windows उत्पाद के नाम से"
+            ],
+            [
+              "No, it cannot recreate a lost recovery key",
+              "नहीं, वह खोई रिकवरी कुंजी दोबारा नहीं बना सकता"
+            ],
+            [
+              "Yes, from the computer's IP address",
+              "हाँ, कंप्यूटर के IP पते से"
+            ],
+            [
+              "Yes, after any Microsoft account signs in",
+              "हाँ, किसी भी Microsoft खाते के लॉगिन के बाद"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Microsoft Support cannot retrieve, provide or recreate a lost key.",
+            "Microsoft Support खोई कुंजी प्राप्त करके दे या दोबारा बना नहीं सकता।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key"
+        },
+        {
+          "q": [
+            "Can a change to PC hardware trigger a BitLocker recovery key prompt even if you did not forget your usual sign-in password?",
+            "क्या PC का हार्डवेयर बदलने से बिटलॉकर रिकवरी कुंजी माँग सकता है, भले ही आप सामान्य लॉगिन पासवर्ड न भूले हों?"
+          ],
+          "o": [
+            [
+              "Yes, a hardware change can trigger recovery",
+              "हाँ, हार्डवेयर बदलाव रिकवरी शुरू कर सकता है"
+            ],
+            [
+              "No, recovery occurs only after forgetting a website password",
+              "नहीं, रिकवरी केवल वेबसाइट पासवर्ड भूलने पर होती है"
+            ],
+            [
+              "Only if the computer has no operating system",
+              "केवल कंप्यूटर में ऑपरेटिंग सिस्टम न हो तो"
+            ],
+            [
+              "Only after a new printer is registered online",
+              "केवल नया प्रिंटर ऑनलाइन पंजीकृत होने के बाद"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "A startup environment change can prevent automatic unlocking and trigger recovery.",
+            "स्टार्टअप एनवायरनमेंट बदलने पर अपने आप अनलॉक रुक सकता है और रिकवरी शुरू हो सकती है।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key"
+        },
+        {
+          "q": [
+            "What is the consequence of resetting a locked Windows device as a last resort when no BitLocker key can be recovered?",
+            "बिटलॉकर कुंजी न मिले तो अंतिम उपाय के तौर पर लॉक Windows डिवाइस रीसेट करने का क्या परिणाम है?"
+          ],
+          "o": [
+            [
+              "The reset prints the old key and preserves every file",
+              "रीसेट पुरानी कुंजी प्रिंट करता है और हर फ़ाइल बचाता है"
+            ],
+            [
+              "The reset gives any user access to the encrypted volume with no data loss",
+              "रीसेट हर यूज़र को बिना डेटा खोए एन्क्रिप्टेड ड्राइव की पहुँच देता है"
+            ],
+            [
+              "The reset moves all existing files to a USB drive automatically",
+              "रीसेट सभी पुरानी फ़ाइलें अपने आप USB पर डाल देता है"
+            ],
+            [
+              "The reset removes the files on that device",
+              "रीसेट से उस डिवाइस की फ़ाइलें हट जाती हैं"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Microsoft warns that resetting in this recovery situation removes your files.",
+            "Microsoft के अनुसार इस रिकवरी स्थिति में रीसेट करने पर फ़ाइलें हट जाती हैं।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key"
+        },
+        {
+          "q": [
+            "Which Windows 11 release introduced a hint for the Microsoft account associated with a recovery key on the BitLocker recovery screen?",
+            "किस Windows 11 रिलीज़ में बिटलॉकर रिकवरी स्क्रीन पर कुंजी से जुड़े Microsoft खाते का संकेत शुरू हुआ?"
+          ],
+          "o": [
+            [
+              "Version 21H2",
+              "संस्करण 21H2"
+            ],
+            [
+              "Version 22H2",
+              "संस्करण 22H2"
+            ],
+            [
+              "Version 24H2",
+              "संस्करण 24H2"
+            ],
+            [
+              "Version 23H2",
+              "संस्करण 23H2"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Microsoft documents the recovery-screen account hint beginning with Windows 11 version 24H2.",
+            "Microsoft Windows 11 संस्करण 24H2 से रिकवरी स्क्रीन पर खाते का संकेत बताता है।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key"
+        },
+        {
+          "q": [
+            "Where can you find a recovery key backed up to your personal Microsoft account?",
+            "निजी Microsoft खाते में बैकअप की गई रिकवरी कुंजी कहाँ खोज सकते हैं?"
+          ],
+          "o": [
+            [
+              "In any public Microsoft forum post",
+              "किसी भी सार्वजनिक Microsoft फ़ोरम पोस्ट में"
+            ],
+            [
+              "On Microsoft's recovery key page after signing in to that account",
+              "उसी खाते में लॉगिन के बाद Microsoft के रिकवरी कुंजी पेज पर"
+            ],
+            [
+              "In the Windows Search results of an unrelated PC",
+              "किसी असंबंधित PC के Windows सर्च परिणामों में"
+            ],
+            [
+              "On the device manufacturer's promotional page",
+              "डिवाइस निर्माता के प्रचार पेज पर"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Sign in using the Microsoft account that holds the backup and match the key ID.",
+            "उस Microsoft खाते में लॉगिन करें जिसमें बैकअप है और कुंजी ID मिलाएँ।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key"
+        },
+        {
+          "q": [
+            "If Windows setup on a personal device was completed by another person, whose account might hold the BitLocker recovery key?",
+            "निजी डिवाइस का Windows सेटअप किसी दूसरे व्यक्ति ने किया था। बिटलॉकर रिकवरी कुंजी किसके खाते में हो सकती है?"
+          ],
+          "o": [
+            [
+              "The Microsoft account used by that person during setup",
+              "उस व्यक्ति द्वारा सेटअप में इस्तेमाल Microsoft खाता"
+            ],
+            [
+              "The last person who printed from that PC",
+              "उस PC से आखिरी प्रिंट करने वाला व्यक्ति"
+            ],
+            [
+              "The owner of the nearest wireless network",
+              "सबसे पास वाले वायरलेस नेटवर्क का मालिक"
+            ],
+            [
+              "Any guest on the same network",
+              "उसी नेटवर्क पर कोई भी अतिथि"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Microsoft notes that the key may be backed up to the account used by the person who set up the device or enabled encryption.",
+            "Microsoft के अनुसार कुंजी डिवाइस सेट करने या एन्क्रिप्शन चालू करने वाले व्यक्ति के खाते में सहेजी जा सकती है।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key"
+        },
+        {
+          "q": [
+            "What BitLocker action is temporary when a planned firmware update requires avoiding a recovery prompt?",
+            "तय फ़र्मवेयर अपडेट के दौरान रिकवरी प्रॉम्प्ट से बचना हो तो बिटलॉकर की कौन-सी कार्रवाई अस्थायी है?"
+          ],
+          "o": [
+            [
+              "Delete every recovery key before the update",
+              "अपडेट से पहले हर रिकवरी कुंजी मिटाएँ"
+            ],
+            [
+              "Turn off encryption permanently",
+              "एन्क्रिप्शन हमेशा के लिए बंद करें"
+            ],
+            [
+              "Clear the hardware TPM without checking recovery access",
+              "रिकवरी पहुँच जाँचे बिना हार्डवेयर TPM साफ़ करें"
+            ],
+            [
+              "Suspend protection and resume it after maintenance as appropriate",
+              "सुरक्षा अस्थायी रूप से रोकें और रखरखाव के बाद उचित रूप से फिर चालू करें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Microsoft documents suspending protection for planned changes that would otherwise trigger recovery.",
+            "Microsoft ऐसे तय बदलावों के लिए सुरक्षा अस्थायी तौर पर रोकने को बताता है जिनसे अन्यथा रिकवरी शुरू हो सकती है।"
+          ],
+          "source": "https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/bitlocker-use-bitlocker-recovery-password-viewer"
+        }
+      ],
+      "pass": 15
+    },
+    {
+      "title": [
+        "Android App Permissions and Play Protect",
+        "Android ऐप अनुमतियाँ और Play Protect"
+      ],
+      "questions": [
+        {
+          "q": [
+            "Where can you see every Android app allowed to access your calendar?",
+            "Android पर कैलेंडर की अनुमति वाले सभी ऐप कहाँ देख सकते हैं?"
+          ],
+          "o": [
+            [
+              "Play Store purchase history",
+              "Play Store की खरीद हिस्ट्री"
+            ],
+            [
+              "Wi-Fi network list",
+              "Wi-Fi नेटवर्क सूची"
+            ],
+            [
+              "Device storage totals",
+              "डिवाइस स्टोरेज का कुल आकार"
+            ],
+            [
+              "Permission manager, under Calendar",
+              "Permission manager में Calendar"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Permission manager lists apps by permission type.",
+            "Permission manager अनुमति के प्रकार के अनुसार ऐप दिखाता है।"
+          ],
+          "source": "https://support.google.com/android/answer/9431959"
+        },
+        {
+          "q": [
+            "A camera app should ask for access each time you use it. Which Android permission option best fits?",
+            "कैमरा ऐप हर बार इस्तेमाल पर अनुमति माँगे। कौन-सा Android विकल्प सही है?"
+          ],
+          "o": [
+            [
+              "Don't allow",
+              "अनुमति न दें"
+            ],
+            [
+              "Allow only while using the app",
+              "सिर्फ़ ऐप इस्तेमाल करते समय अनुमति दें"
+            ],
+            [
+              "Ask every time",
+              "हर बार पूछें"
+            ],
+            [
+              "Show notifications",
+              "नोटिफ़िकेशन दिखाएँ"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Ask every time makes the app request permission again for a later use.",
+            "हर बार पूछें विकल्प ऐप को बाद के इस्तेमाल पर फिर अनुमति माँगने देता है।"
+          ],
+          "source": "https://support.google.com/android/answer/9431959"
+        },
+        {
+          "q": [
+            "Among camera, microphone and location, which Android permission can be offered with an All the time setting?",
+            "कैमरा, माइक्रोफ़ोन और लोकेशन में किस Android अनुमति के लिए हर समय वाला विकल्प मिल सकता है?"
+          ],
+          "o": [
+            [
+              "Camera",
+              "कैमरा"
+            ],
+            [
+              "Location",
+              "लोकेशन"
+            ],
+            [
+              "Microphone",
+              "माइक्रोफ़ोन"
+            ],
+            [
+              "All three",
+              "तीनों"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Android's documented All the time option among these three applies to location.",
+            "इन तीनों में Android का हर समय वाला विकल्प लोकेशन पर लागू होता है।"
+          ],
+          "source": "https://support.google.com/android/answer/9431959"
+        },
+        {
+          "q": [
+            "What can Android do to permissions when an app is set to pause activity if unused?",
+            "बिना इस्तेमाल पर किसी ऐप की गतिविधि रोकने की सेटिंग चालू हो तो Android उसकी अनुमतियों के साथ क्या कर सकता है?"
+          ],
+          "o": [
+            [
+              "Automatically remove the app's permissions after inactivity",
+              "ऐप इस्तेमाल न होने पर उसकी अनुमतियाँ अपने आप हटा सकता है"
+            ],
+            [
+              "Grant the app every permission",
+              "ऐप को हर अनुमति दे सकता है"
+            ],
+            [
+              "Change permissions for unrelated users",
+              "असंबंधित यूज़र की अनुमतियाँ बदल सकता है"
+            ],
+            [
+              "Share its access with every app",
+              "उसकी पहुँच हर ऐप से साझा कर सकता है"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Unused-app controls can reset permissions to reduce unnecessary access.",
+            "बिना इस्तेमाल वाले ऐप की सेटिंग अनुमतियाँ रीसेट करके गैरज़रूरी पहुँच घटा सकती है।"
+          ],
+          "source": "https://support.google.com/android/answer/9431959"
+        },
+        {
+          "q": [
+            "Which Android permission can let an app find and connect to nearby devices?",
+            "कौन-सी Android अनुमति किसी ऐप को पास के डिवाइस खोजने और उनसे जुड़ने देती है?"
+          ],
+          "o": [
+            [
+              "Call logs",
+              "कॉल लॉग"
+            ],
+            [
+              "Calendar",
+              "कैलेंडर"
+            ],
+            [
+              "Microphone",
+              "माइक्रोफ़ोन"
+            ],
+            [
+              "Nearby devices",
+              "आसपास के डिवाइस"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Nearby devices permission covers finding and connecting to supported nearby devices.",
+            "आसपास के डिवाइस की अनुमति पास के सपोर्टेड डिवाइस खोजने और उनसे जुड़ने के लिए है।"
+          ],
+          "source": "https://support.google.com/android/answer/9431959"
+        },
+        {
+          "q": [
+            "Which Android permission allows an app to read or write the device's record of telephone calls?",
+            "कौन-सी Android अनुमति ऐप को फ़ोन कॉल का रिकॉर्ड पढ़ने या बदलने देती है?"
+          ],
+          "o": [
+            [
+              "Camera",
+              "कैमरा"
+            ],
+            [
+              "Calendar",
+              "कैलेंडर"
+            ],
+            [
+              "Call logs",
+              "कॉल लॉग"
+            ],
+            [
+              "Physical activity",
+              "शारीरिक गतिविधि"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Call log access concerns call history and differs from permission to make a call.",
+            "कॉल लॉग की पहुँच कॉल का इतिहास देखने से जुड़ी है। कॉल करने की अनुमति अलग है।"
+          ],
+          "source": "https://support.google.com/android/answer/9431959"
+        },
+        {
+          "q": [
+            "What can an Android app access with the Physical activity permission?",
+            "शारीरिक गतिविधि की अनुमति से Android ऐप किस जानकारी तक पहुँच सकता है?"
+          ],
+          "o": [
+            [
+              "A private Wi-Fi password",
+              "निजी Wi-Fi पासवर्ड"
+            ],
+            [
+              "Movement information such as step counts",
+              "कदमों की गिनती जैसी गतिविधि की जानकारी"
+            ],
+            [
+              "The SIM's billing records",
+              "SIM की बिलिंग जानकारी"
+            ],
+            [
+              "Every saved photo",
+              "हर सहेजी गई फ़ोटो"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Physical activity permission can expose data about walking, cycling and steps.",
+            "शारीरिक गतिविधि की अनुमति चलने, साइकिल चलाने और कदमों की जानकारी दे सकती है।"
+          ],
+          "source": "https://support.google.com/android/answer/9431959"
+        },
+        {
+          "q": [
+            "What does a green privacy indicator at the top right of a supported Android screen mean?",
+            "सपोर्टेड Android स्क्रीन के ऊपर दाईं ओर हरा गोपनीयता संकेत क्या बताता है?"
+          ],
+          "o": [
+            [
+              "An app is using the camera or microphone",
+              "कोई ऐप कैमरा या माइक्रोफ़ोन इस्तेमाल कर रहा है"
+            ],
+            [
+              "The last Play Protect scan completed",
+              "पिछला Play Protect स्कैन पूरा हुआ"
+            ],
+            [
+              "The device is using a VPN",
+              "डिवाइस VPN इस्तेमाल कर रहा है"
+            ],
+            [
+              "All permissions were denied",
+              "सभी अनुमतियाँ अस्वीकार हुईं"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The indicator appears during camera or microphone access.",
+            "कैमरा या माइक्रोफ़ोन इस्तेमाल के दौरान यह संकेत दिखता है।"
+          ],
+          "source": "https://support.google.com/android/answer/13532937"
+        },
+        {
+          "q": [
+            "How can you identify the service using the camera when Android shows its green privacy indicator?",
+            "Android हरा गोपनीयता संकेत दिखाए तो कैमरा इस्तेमाल करने वाली सेवा कैसे पहचानें?"
+          ],
+          "o": [
+            [
+              "Open Bluetooth pairing history",
+              "Bluetooth पेयरिंग हिस्ट्री खोलें"
+            ],
+            [
+              "Turn the display brightness up",
+              "स्क्रीन की रोशनी बढ़ाएँ"
+            ],
+            [
+              "Check the Do Not Disturb schedule",
+              "Do Not Disturb का शेड्यूल देखें"
+            ],
+            [
+              "Swipe down and tap the indicator",
+              "नीचे स्वाइप करें और संकेत पर टैप करें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Tapping the indicator shows which app or service is accessing the sensor.",
+            "संकेत पर टैप करने से सेंसर इस्तेमाल करने वाला ऐप या सेवा दिखती है।"
+          ],
+          "source": "https://support.google.com/android/answer/13532937"
+        },
+        {
+          "q": [
+            "Which Android control can temporarily block microphone access at the device level?",
+            "कौन-सा Android नियंत्रण डिवाइस स्तर पर माइक्रोफ़ोन की पहुँच कुछ समय के लिए रोक सकता है?"
+          ],
+          "o": [
+            [
+              "The selected ringtone",
+              "चुनी हुई रिंगटोन"
+            ],
+            [
+              "The display timeout setting",
+              "स्क्रीन टाइमआउट सेटिंग"
+            ],
+            [
+              "The microphone access tile in Quick Settings",
+              "Quick Settings में माइक्रोफ़ोन एक्सेस टाइल"
+            ],
+            [
+              "The Bluetooth device name",
+              "Bluetooth डिवाइस का नाम"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Supported devices offer a Quick Settings control for microphone access.",
+            "सपोर्टेड डिवाइस Quick Settings में माइक्रोफ़ोन की पहुँच का नियंत्रण देते हैं।"
+          ],
+          "source": "https://support.google.com/android/answer/13532937"
+        },
+        {
+          "q": [
+            "An app has permission to use your camera, but Android's device-wide camera access is off. What setting could explain why the camera fails?",
+            "ऐप को कैमरा अनुमति है, लेकिन Android में पूरे डिवाइस की कैमरा पहुँच बंद है। कैमरा न चलने का कारण कौन-सी सेटिंग हो सकती है?"
+          ],
+          "o": [
+            [
+              "The app's notification ringtone",
+              "ऐप की नोटिफ़िकेशन रिंगटोन"
+            ],
+            [
+              "The device-wide camera access switch",
+              "पूरे डिवाइस की कैमरा एक्सेस सेटिंग"
+            ],
+            [
+              "The keyboard's vibration setting",
+              "कीबोर्ड की वाइब्रेशन सेटिंग"
+            ],
+            [
+              "The Bluetooth pairing name",
+              "Bluetooth पेयरिंग का नाम"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Camera access can be blocked by the device control even when an app has its own grant.",
+            "ऐप को अलग अनुमति हो फिर भी डिवाइस का नियंत्रण कैमरा एक्सेस रोक सकता है।"
+          ],
+          "source": "https://support.google.com/android/answer/13532937"
+        },
+        {
+          "q": [
+            "Where in the Android Play Store can you check whether a device is Play Protect certified?",
+            "Android Play Store में डिवाइस का Play Protect प्रमाणन कहाँ जाँच सकते हैं?"
+          ],
+          "o": [
+            [
+              "Profile, Settings, then About",
+              "प्रोफ़ाइल में Settings, फिर About"
+            ],
+            [
+              "Profile, Payments, then Subscriptions",
+              "प्रोफ़ाइल में Payments, फिर Subscriptions"
+            ],
+            [
+              "Search history under My activity",
+              "My activity में सर्च हिस्ट्री"
+            ],
+            [
+              "The device's browser downloads",
+              "डिवाइस के ब्राउज़र डाउनलोड"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The About screen lists Play Protect certification status.",
+            "About स्क्रीन पर Play Protect प्रमाणन की स्थिति दिखती है।"
+          ],
+          "source": "https://support.google.com/googleplay/answer/2812853/"
+        },
+        {
+          "q": [
+            "What can Play Protect do when it identifies a potentially harmful app already on a device?",
+            "डिवाइस पर पहले से मौजूद संभावित हानिकारक ऐप मिलने पर Play Protect क्या कर सकता है?"
+          ],
+          "o": [
+            [
+              "Require every installed app to reset its password",
+              "हर इंस्टॉल ऐप का पासवर्ड रीसेट करा सकता है"
+            ],
+            [
+              "Send your app data to any website you visit",
+              "आपका ऐप डेटा किसी भी खोली गई वेबसाइट को भेज सकता है"
+            ],
+            [
+              "Turn off your screen lock permanently",
+              "स्क्रीन लॉक हमेशा के लिए बंद कर सकता है"
+            ],
+            [
+              "Warn you, disable the app or remove it automatically in some cases",
+              "चेतावनी दे सकता है, ऐप रोक सकता है या कुछ मामलों में खुद हटा सकता है"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Google documents warning, disabling and automatic removal as possible responses.",
+            "Google संभावित कार्रवाई के रूप में चेतावनी देना, ऐप रोकना और अपने आप हटाना बताता है।"
+          ],
+          "source": "https://support.google.com/googleplay/answer/2812853/"
+        },
+        {
+          "q": [
+            "Which Play Protect setting permits sending unknown apps to Google automatically for analysis?",
+            "Google को विश्लेषण के लिए अनजान ऐप अपने आप भेजने की अनुमति कौन-सी Play Protect सेटिंग देती है?"
+          ],
+          "o": [
+            [
+              "Show purchase history",
+              "खरीदारी का इतिहास दिखाएँ"
+            ],
+            [
+              "Manage subscriptions",
+              "सदस्यता प्रबंधित करें"
+            ],
+            [
+              "Improve harmful app detection",
+              "हानिकारक ऐप की पहचान बेहतर करें"
+            ],
+            [
+              "Auto-update over Wi-Fi only",
+              "सिर्फ़ Wi-Fi पर अपने आप अपडेट करें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "This option allows automatic submission of unknown apps for evaluation.",
+            "यह विकल्प जाँच के लिए अनजान ऐप अपने आप भेजने देता है।"
+          ],
+          "source": "https://support.google.com/googleplay/answer/2812853/"
+        },
+        {
+          "q": [
+            "Is Google Play Protect designed to check only apps downloaded from Google Play?",
+            "क्या Google Play Protect का काम केवल Google Play से डाउनलोड हुए ऐप जाँचना है?"
+          ],
+          "o": [
+            [
+              "Yes, because it cannot see installed apps",
+              "हाँ, क्योंकि यह इंस्टॉल ऐप नहीं देख सकता"
+            ],
+            [
+              "No, it can also check apps from other sources",
+              "नहीं, यह दूसरे स्रोतों के ऐप भी जाँच सकता है"
+            ],
+            [
+              "Yes, unless you change your SIM card",
+              "हाँ, जब तक आप SIM कार्ड न बदलें"
+            ],
+            [
+              "Only on phones that have never downloaded an APK",
+              "केवल उन फ़ोन पर जिन्होंने कभी APK डाउनलोड नहीं किया"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Play Protect can check apps from sources outside Google Play as well as apps from the store.",
+            "Play Protect स्टोर के ऐप और Google Play से बाहर के स्रोतों के ऐप दोनों की जाँच कर सकता है।"
+          ],
+          "source": "https://support.google.com/googleplay/answer/2812853/"
+        },
+        {
+          "q": [
+            "What should a developer do if Play Protect appears to have incorrectly flagged their app?",
+            "डेवलपर का ऐप Play Protect ने गलती से हानिकारक बताया हो तो क्या करना चाहिए?"
+          ],
+          "o": [
+            [
+              "Use Google's official appeal process",
+              "Google की आधिकारिक अपील प्रक्रिया इस्तेमाल करें"
+            ],
+            [
+              "Ask every user to disable scanning",
+              "हर यूज़र को स्कैनिंग बंद करने को कहें"
+            ],
+            [
+              "Publish a customer's recovery codes",
+              "ग्राहक के रिकवरी कोड प्रकाशित करें"
+            ],
+            [
+              "Switch the app's icon and ignore the warning",
+              "ऐप का आइकन बदलें और चेतावनी छोड़ दें"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Google provides an appeal path for apps believed to have been incorrectly flagged.",
+            "Google ऐसे ऐप के लिए अपील का तरीका देता है जिन्हें गलती से फ़्लैग किया गया माना जाता है।"
+          ],
+          "source": "https://support.google.com/googleplay/answer/2812853/"
+        },
+        {
+          "q": [
+            "Which Play Store menu opens the settings that control routine Play Protect scanning?",
+            "Play Store में नियमित Play Protect स्कैन की सेटिंग कौन-सा मेनू खोलता है?"
+          ],
+          "o": [
+            [
+              "Manage apps, then Storage",
+              "Manage apps में Storage"
+            ],
+            [
+              "Payments, then Budget",
+              "Payments में Budget"
+            ],
+            [
+              "Family, then Purchase approvals",
+              "Family में Purchase approvals"
+            ],
+            [
+              "Play Protect, then Settings",
+              "Play Protect में Settings"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The Play Protect page has its own Settings control for app scanning.",
+            "Play Protect पेज पर ऐप स्कैन करने के लिए अलग Settings नियंत्रण है।"
+          ],
+          "source": "https://support.google.com/googleplay/answer/2812853/"
+        },
+        {
+          "q": [
+            "What can an Android user change if they want to deny a single app permission to see their contacts?",
+            "अगर Android यूज़र किसी एक ऐप को संपर्क देखने से रोकना चाहे तो क्या बदल सकता है?"
+          ],
+          "o": [
+            [
+              "Reset all network settings",
+              "सभी नेटवर्क सेटिंग रीसेट करें"
+            ],
+            [
+              "Turn off automatic brightness",
+              "ऑटोमैटिक ब्राइटनेस बंद करें"
+            ],
+            [
+              "Set Contacts to Don't allow for that app",
+              "उस ऐप के लिए Contacts में अनुमति न दें चुनें"
+            ],
+            [
+              "Change their SIM PIN",
+              "अपना SIM PIN बदलें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Android lets you set individual permissions for each app.",
+            "Android हर ऐप की अलग-अलग अनुमतियाँ तय करने देता है।"
+          ],
+          "source": "https://support.google.com/android/answer/9431959"
+        },
+        {
+          "q": [
+            "What can be added if Android's camera access control is missing from Quick Settings?",
+            "Android के Quick Settings में कैमरा एक्सेस नियंत्रण न दिखे तो क्या जोड़ा जा सकता है?"
+          ],
+          "o": [
+            [
+              "A substitute web browser",
+              "कोई दूसरा वेब ब्राउज़र"
+            ],
+            [
+              "The camera access tile via Edit or Add",
+              "Edit या Add से कैमरा एक्सेस टाइल"
+            ],
+            [
+              "An app purchase receipt",
+              "ऐप खरीद की रसीद"
+            ],
+            [
+              "A SIM unlock code",
+              "SIM अनलॉक कोड"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "On supported devices, Quick Settings can be edited to include the camera tile.",
+            "सपोर्टेड डिवाइस पर Quick Settings में कैमरा टाइल जोड़ी जा सकती है।"
+          ],
+          "source": "https://support.google.com/android/answer/13532937"
+        },
+        {
+          "q": [
+            "Which Android app permission covers sending or checking SMS messages?",
+            "SMS भेजने या जाँचने के लिए Android ऐप की कौन-सी अनुमति है?"
+          ],
+          "o": [
+            [
+              "SMS permission",
+              "SMS अनुमति"
+            ],
+            [
+              "Contacts permission",
+              "संपर्क की अनुमति"
+            ],
+            [
+              "Location permission",
+              "लोकेशन अनुमति"
+            ],
+            [
+              "Nearby devices permission",
+              "आसपास के डिवाइस की अनुमति"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "SMS access is a separate permission from Contacts and other data types.",
+            "SMS की पहुँच संपर्क और दूसरे डेटा प्रकारों से अलग अनुमति है।"
+          ],
+          "source": "https://support.google.com/android/answer/9431959"
+        }
+      ],
+      "pass": 15
+    },
+    {
+      "title": [
+        "NIST Privacy Framework and Engineering",
+        "NIST गोपनीयता फ़्रेमवर्क और इंजीनियरिंग"
+      ],
+      "questions": [
+        {
+          "q": [
+            "Can a system that works exactly as designed still create privacy risk under the NIST Privacy Framework?",
+            "क्या ठीक अपने डिज़ाइन के अनुसार काम करने वाला सिस्टम भी NIST Privacy Framework में गोपनीयता जोखिम पैदा कर सकता है?"
+          ],
+          "o": [
+            [
+              "Yes, intended processing can cause problems for people",
+              "हाँ, तय डेटा प्रोसेसिंग से भी लोगों को समस्या हो सकती है"
+            ],
+            [
+              "No, only a breach creates risk",
+              "नहीं, सिर्फ़ डेटा सेंध से जोखिम होता है"
+            ],
+            [
+              "Only if the system has no network access",
+              "केवल जब सिस्टम की नेटवर्क पहुँच न हो"
+            ],
+            [
+              "Only if administrators cannot sign in",
+              "केवल जब एडमिन लॉगिन न कर सकें"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Intended processing can, for example, make people feel monitored.",
+            "तय डेटा प्रोसेसिंग से भी लोगों को लग सकता है कि उन पर निगरानी हो रही है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "What creates the overlap between privacy and cybersecurity risks in NIST's model?",
+            "NIST मॉडल में गोपनीयता और साइबर सुरक्षा जोखिम कब एक-दूसरे से जुड़ते हैं?"
+          ],
+          "o": [
+            [
+              "A coding team changes its project name",
+              "कोडिंग टीम प्रोजेक्ट का नाम बदलती है"
+            ],
+            [
+              "A privacy notice is translated into another language",
+              "गोपनीयता सूचना का दूसरी भाषा में अनुवाद होता है"
+            ],
+            [
+              "All personal data processing ends",
+              "सारा निजी डेटा प्रोसेस करना बंद हो जाता है"
+            ],
+            [
+              "A security incident also causes privacy problems for individuals",
+              "सुरक्षा घटना से लोगों के लिए गोपनीयता की समस्या भी होती है"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Unauthorized access to personal records can be both a security incident and a privacy event.",
+            "निजी रिकॉर्ड की अनधिकृत पहुँच सुरक्षा घटना और गोपनीयता समस्या दोनों हो सकती है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "Which privacy engineering objective is about helping users anticipate how a system processes their data?",
+            "यूज़र पहले से समझ सकें कि सिस्टम उनका डेटा कैसे प्रोसेस करेगा, यह किस गोपनीयता इंजीनियरिंग उद्देश्य में आता है?"
+          ],
+          "o": [
+            [
+              "Manageability",
+              "प्रबंधन की क्षमता"
+            ],
+            [
+              "Disassociability",
+              "पहचान से अलग रखने की क्षमता"
+            ],
+            [
+              "Predictability",
+              "पूर्वानुमेयता"
+            ],
+            [
+              "Availability",
+              "उपलब्धता"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Predictability helps people form reliable expectations about processing.",
+            "पूर्वानुमेयता लोगों को डेटा प्रोसेसिंग के बारे में भरोसेमंद अपेक्षाएँ बनाने में मदद करती है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "Which privacy engineering objective supports selectively disclosing, correcting or deleting individual data elements?",
+            "अलग-अलग डेटा तत्व को चुनकर साझा करना, ठीक करना या हटाना किस गोपनीयता इंजीनियरिंग उद्देश्य से जुड़ा है?"
+          ],
+          "o": [
+            [
+              "Predictability",
+              "पूर्वानुमेयता"
+            ],
+            [
+              "Manageability",
+              "प्रबंधन की क्षमता"
+            ],
+            [
+              "Disassociability",
+              "पहचान से अलग रखने की क्षमता"
+            ],
+            [
+              "Availability",
+              "उपलब्धता"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Manageability is the ability to exercise fine-grained control over data.",
+            "प्रबंधन की क्षमता का मतलब डेटा पर बारीकी से नियंत्रण रखना है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "Which privacy engineering objective is served when records are processed without linking them to a person or device beyond operational needs?",
+            "काम के लिए ज़रूरी सीमा से आगे रिकॉर्ड को व्यक्ति या डिवाइस से जोड़े बिना प्रोसेस करना किस लक्ष्य से जुड़ा है?"
+          ],
+          "o": [
+            [
+              "Disassociability",
+              "पहचान से अलग रखने की क्षमता"
+            ],
+            [
+              "Predictability",
+              "पूर्वानुमेयता"
+            ],
+            [
+              "Manageability",
+              "प्रबंधन की क्षमता"
+            ],
+            [
+              "Availability",
+              "उपलब्धता"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Disassociability limits unnecessary association between processing and identifiable people or devices.",
+            "पहचान से अलग रखने की क्षमता प्रोसेसिंग और पहचाने जा सकने वाले लोगों या डिवाइस के बीच गैरज़रूरी संबंध घटाती है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "Which Privacy Framework 1.0 function focuses on understanding the privacy risks arising from data processing?",
+            "डेटा प्रोसेसिंग से पैदा गोपनीयता जोखिम समझना Privacy Framework 1.0 के किस फ़ंक्शन का काम है?"
+          ],
+          "o": [
+            [
+              "Govern-P",
+              "Govern-P, शासन"
+            ],
+            [
+              "Communicate-P",
+              "Communicate-P, संवाद"
+            ],
+            [
+              "Protect-P",
+              "Protect-P, सुरक्षा"
+            ],
+            [
+              "Identify-P",
+              "Identify-P, पहचान"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Identify-P develops the organizational understanding needed to assess those risks.",
+            "Identify-P ऐसे जोखिमों का आकलन करने की संगठन की समझ बढ़ाता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "Which Privacy Framework 1.0 function establishes structures for making and overseeing privacy risk decisions?",
+            "गोपनीयता जोखिम के फ़ैसले लेने और उनकी निगरानी की व्यवस्था बनाना Privacy Framework 1.0 के किस फ़ंक्शन में आता है?"
+          ],
+          "o": [
+            [
+              "Identify-P",
+              "Identify-P, पहचान"
+            ],
+            [
+              "Control-P",
+              "Control-P, नियंत्रण"
+            ],
+            [
+              "Govern-P",
+              "Govern-P, शासन"
+            ],
+            [
+              "Communicate-P",
+              "Communicate-P, संवाद"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Govern-P covers the organization's governance structure and risk priorities.",
+            "Govern-P संगठन की शासन व्यवस्था और जोखिम प्राथमिकताएँ शामिल करता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "Which Privacy Framework 1.0 function focuses on giving people practical controls over how data is processed?",
+            "लोगों को डेटा प्रोसेसिंग के तरीके पर व्यावहारिक नियंत्रण देना Privacy Framework 1.0 के किस फ़ंक्शन में आता है?"
+          ],
+          "o": [
+            [
+              "Identify-P",
+              "Identify-P, पहचान"
+            ],
+            [
+              "Control-P",
+              "Control-P, नियंत्रण"
+            ],
+            [
+              "Govern-P",
+              "Govern-P, शासन"
+            ],
+            [
+              "Protect-P",
+              "Protect-P, सुरक्षा"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Control-P connects privacy risk management to mechanisms for managing data processing.",
+            "Control-P गोपनीयता जोखिम प्रबंधन को डेटा प्रोसेसिंग नियंत्रित करने वाले उपायों से जोड़ता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "Which Privacy Framework 1.0 function covers helping people understand an organization's data processing practices?",
+            "संगठन की डेटा प्रोसेसिंग प्रक्रियाएँ लोगों को समझाने का काम Privacy Framework 1.0 के किस फ़ंक्शन में आता है?"
+          ],
+          "o": [
+            [
+              "Communicate-P",
+              "Communicate-P, संवाद"
+            ],
+            [
+              "Identify-P",
+              "Identify-P, पहचान"
+            ],
+            [
+              "Control-P",
+              "Control-P, नियंत्रण"
+            ],
+            [
+              "Protect-P",
+              "Protect-P, सुरक्षा"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Communicate-P addresses dialogue and awareness about processing.",
+            "Communicate-P डेटा प्रोसेसिंग पर संवाद और जागरूकता से जुड़ा है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "Which Privacy Framework 1.0 function addresses safeguards against cybersecurity-related privacy events?",
+            "साइबर सुरक्षा से जुड़ी गोपनीयता समस्याओं से बचाव Privacy Framework 1.0 के किस फ़ंक्शन में आता है?"
+          ],
+          "o": [
+            [
+              "Govern-P",
+              "Govern-P, शासन"
+            ],
+            [
+              "Identify-P",
+              "Identify-P, पहचान"
+            ],
+            [
+              "Communicate-P",
+              "Communicate-P, संवाद"
+            ],
+            [
+              "Protect-P",
+              "Protect-P, सुरक्षा"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Protect-P addresses safeguards for security-related privacy events.",
+            "Protect-P सुरक्षा घटनाओं से होने वाली गोपनीयता समस्याओं के बचाव उपायों से जुड़ा है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "In a data inventory, how do data elements differ from the purpose of a data action?",
+            "डेटा सूची में डेटा तत्व और डेटा कार्रवाई के उद्देश्य में क्या अंतर है?"
+          ],
+          "o": [
+            [
+              "Elements only describe data center locations",
+              "तत्व सिर्फ़ डेटा सेंटर की जगह बताते हैं"
+            ],
+            [
+              "Purpose records only the data owner's name",
+              "उद्देश्य सिर्फ़ डेटा मालिक का नाम दर्ज करता है"
+            ],
+            [
+              "Elements are the fields used, while the purpose is why they are used",
+              "तत्व इस्तेमाल होने वाले फ़ील्ड हैं और उद्देश्य उन्हें इस्तेमाल करने का कारण है"
+            ],
+            [
+              "The terms both mean the filename",
+              "दोनों का मतलब फ़ाइल का नाम है"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The framework tracks the specific fields processed separately from purposes.",
+            "फ़्रेमवर्क प्रोसेस किए जाने वाले खास फ़ील्ड और उनके उद्देश्य अलग दर्ज करता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "Why record if processing takes place internally, in the cloud or with a vendor?",
+            "यह क्यों दर्ज करें कि डेटा प्रोसेसिंग अंदर, क्लाउड या किसी विक्रेता के पास हो रही है?"
+          ],
+          "o": [
+            [
+              "To avoid listing the type of data processed",
+              "प्रोसेस किए जा रहे डेटा का प्रकार दर्ज करने से बचने के लिए"
+            ],
+            [
+              "To identify the processing environment when assessing privacy risk",
+              "गोपनीयता जोखिम जाँचते समय प्रोसेसिंग एनवायरनमेंट पहचानने के लिए"
+            ],
+            [
+              "To assume third-party processing creates no risk",
+              "यह मानने के लिए कि बाहरी प्रोसेसिंग में कोई जोखिम नहीं"
+            ],
+            [
+              "To replace contracting with vendors",
+              "विक्रेताओं से अनुबंध की जगह लेने के लिए"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Identifying processing environments helps explain where the data is handled.",
+            "प्रोसेसिंग एनवायरनमेंट पहचानने से पता चलता है कि डेटा कहाँ संभाला जाता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "In a privacy inventory, why distinguish categories such as customers and employees?",
+            "गोपनीयता सूची में ग्राहक और कर्मचारी जैसी श्रेणियाँ अलग क्यों दर्ज करें?"
+          ],
+          "o": [
+            [
+              "To identify which groups of people have data processed",
+              "पहचानने के लिए कि किन समूहों का डेटा प्रोसेस होता है"
+            ],
+            [
+              "To replace data mapping entirely",
+              "डेटा मैपिंग पूरी तरह हटाने के लिए"
+            ],
+            [
+              "To treat every person as a system operator",
+              "हर व्यक्ति को सिस्टम ऑपरेटर मानने के लिए"
+            ],
+            [
+              "To assume that all groups share identical concerns",
+              "मानने के लिए कि हर समूह की चिंता एक जैसी है"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "An inventory includes categories of individuals affected by the processing.",
+            "सूची में प्रोसेसिंग से जुड़े लोगों की श्रेणियाँ शामिल होती हैं।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "What should a data processing map show about external service providers who handle records?",
+            "रिकॉर्ड संभालने वाले बाहरी सेवा प्रदाताओं के बारे में डेटा प्रोसेसिंग मैप को क्या दिखाना चाहिए?"
+          ],
+          "o": [
+            [
+              "Their logos without any role information",
+              "बिना कोई भूमिका बताए उनके लोगो"
+            ],
+            [
+              "Only their most recent invoice totals",
+              "सिर्फ़ उनके आखिरी बिल की कुल रकम"
+            ],
+            [
+              "Their company slogans",
+              "उनकी कंपनी के नारे"
+            ],
+            [
+              "Their roles and interactions with the systems that process data",
+              "डेटा प्रोसेस करने वाले सिस्टम से उनकी भूमिका और इंटरैक्शन"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "A data map connects the actions and fields to the entities and systems involved.",
+            "डेटा मैप कार्रवाइयों और फ़ील्ड को शामिल पक्षों और सिस्टम से जोड़ता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "Which aspect of data analytics should be examined for bias during privacy risk assessment?",
+            "गोपनीयता जोखिम आकलन में डेटा एनालिटिक्स के किस हिस्से में पक्षपात जाँचना चाहिए?"
+          ],
+          "o": [
+            [
+              "Only the page title",
+              "केवल पेज का शीर्षक"
+            ],
+            [
+              "Only the tool's brand name",
+              "केवल टूल का ब्रांड नाम"
+            ],
+            [
+              "Both its inputs and its outputs",
+              "इसके इनपुट और आउटपुट दोनों"
+            ],
+            [
+              "Only the final chart colors",
+              "केवल अंतिम चार्ट के रंग"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Bias assessment considers the data entering analysis and the results it produces.",
+            "पक्षपात की जाँच में विश्लेषण का इनपुट डेटा और उससे निकले नतीजे दोनों देखते हैं।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "What information helps prioritize risks from a problematic data action?",
+            "किसी समस्याजनक डेटा कार्रवाई के जोखिमों की प्राथमिकता तय करने में कौन-सी जानकारी मदद करती है?"
+          ],
+          "o": [
+            [
+              "The alphabetical order of affected data labels",
+              "प्रभावित डेटा लेबल का वर्णमाला क्रम"
+            ],
+            [
+              "The likelihood and impact of problems for people",
+              "लोगों के लिए समस्या की संभावना और असर"
+            ],
+            [
+              "The number of letters in the product name",
+              "उत्पाद के नाम के अक्षरों की संख्या"
+            ],
+            [
+              "The presentation order of the privacy notice",
+              "गोपनीयता सूचना का प्रस्तुति क्रम"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "NIST uses the action, the likelihood of problems and the impact to prioritize risk.",
+            "NIST कार्रवाई, समस्या की संभावना और असर से जोखिम की प्राथमिकता तय करता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "How can an organization formally require a processor to meet its privacy program objectives?",
+            "संगठन डेटा प्रोसेसर से अपने गोपनीयता कार्यक्रम के लक्ष्य पूरे करने की औपचारिक माँग कैसे कर सकता है?"
+          ],
+          "o": [
+            [
+              "Include appropriate measures in the processor's contract",
+              "प्रोसेसर के अनुबंध में उपयुक्त उपाय शामिल करें"
+            ],
+            [
+              "Rely only on the processor's advertising",
+              "सिर्फ़ प्रोसेसर के विज्ञापन पर भरोसा करें"
+            ],
+            [
+              "Remove the processor from the data map",
+              "डेटा मैप से प्रोसेसर हटाएँ"
+            ],
+            [
+              "Use only an internal discussion after the contract is signed",
+              "अनुबंध के बाद केवल अंदरूनी चर्चा करें"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Contract terms can implement privacy measures across the processing ecosystem.",
+            "अनुबंध की शर्तें डेटा प्रोसेसिंग से जुड़े पक्षों में गोपनीयता उपाय लागू कर सकती हैं।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "What can check whether a third-party processor continues to meet agreed privacy obligations?",
+            "बाहरी डेटा प्रोसेसर तय गोपनीयता शर्तें अब भी पूरी कर रहा है या नहीं, कैसे जाँच सकते हैं?"
+          ],
+          "o": [
+            [
+              "The date the vendor registered its logo",
+              "विक्रेता के लोगो पंजीकरण की तारीख"
+            ],
+            [
+              "The number of images on its homepage",
+              "उसके होमपेज पर तस्वीरों की संख्या"
+            ],
+            [
+              "A count of social media followers",
+              "सोशल मीडिया फ़ॉलोअर की गिनती"
+            ],
+            [
+              "Periodic audits or other documented evaluations",
+              "समय-समय पर ऑडिट या अन्य लिखित मूल्यांकन"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Routine evaluations give evidence about whether commitments are met.",
+            "नियमित मूल्यांकन से शर्तें पूरी हो रही हैं या नहीं, इसका प्रमाण मिलता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "What is one reason to create separate privacy profiles for an employee system and a consumer product?",
+            "कर्मचारी सिस्टम और ग्राहक उत्पाद के लिए अलग गोपनीयता प्रोफ़ाइल बनाने का एक कारण क्या है?"
+          ],
+          "o": [
+            [
+              "NIST prohibits profiles that serve different teams",
+              "NIST अलग टीमों वाली प्रोफ़ाइल की अनुमति नहीं देता"
+            ],
+            [
+              "Both must always process identical data",
+              "दोनों को हमेशा एक जैसा डेटा प्रोसेस करना चाहिए"
+            ],
+            [
+              "The groups, processing and desired privacy outcomes can differ",
+              "समूह, प्रोसेसिंग और अपेक्षित गोपनीयता नतीजे अलग हो सकते हैं"
+            ],
+            [
+              "A profile can document only one individual",
+              "प्रोफ़ाइल केवल एक व्यक्ति का रिकॉर्ड रख सकती है"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Profiles can be tailored to the roles, systems and categories of individuals involved.",
+            "प्रोफ़ाइल शामिल भूमिकाओं, सिस्टम और लोगों की श्रेणियों के अनुसार बनाई जा सकती हैं।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        },
+        {
+          "q": [
+            "Is NIST Privacy Framework Version 1.0 intended to apply only within a single technology sector or jurisdiction?",
+            "क्या NIST Privacy Framework Version 1.0 केवल एक तकनीकी क्षेत्र या अधिकार क्षेत्र के लिए बना है?"
+          ],
+          "o": [
+            [
+              "Yes, it applies only to mobile banking",
+              "हाँ, यह केवल मोबाइल बैंकिंग पर लागू होता है"
+            ],
+            [
+              "No, it is designed to be adaptable across both",
+              "नहीं, यह दोनों में अलग-अलग ज़रूरतों के अनुसार ढल सकता है"
+            ],
+            [
+              "Yes, but only to government-run search engines",
+              "हाँ, लेकिन केवल सरकारी सर्च इंजन पर"
+            ],
+            [
+              "Yes, one specific industry is mandatory",
+              "हाँ, एक खास उद्योग अनिवार्य है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "The framework is voluntary and does not assume one sector, technology or jurisdiction.",
+            "फ़्रेमवर्क स्वैच्छिक है और किसी एक क्षेत्र, तकनीक या अधिकार क्षेत्र तक सीमित नहीं है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf"
+        }
+      ],
+      "pass": 15
     }
   ]
 }
