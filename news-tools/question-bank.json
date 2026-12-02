@@ -12120,6 +12120,1224 @@
         }
       ],
       "pass": 15
+    },
+    {
+      "title": [
+        "OAuth 2.0 Authorization and Token Security",
+        "OAuth 2.0 अनुमति और टोकन सुरक्षा"
+      ],
+      "questions": [
+        {
+          "q": [
+            "In OAuth 2.0, which role hosts protected data and checks an access token before serving it?",
+            "OAuth 2.0 में कौन-सी भूमिका सुरक्षित डेटा रखती है और उसे देने से पहले एक्सेस टोकन जाँचती है?"
+          ],
+          "o": [
+            [
+              "Resource owner",
+              "संसाधन मालिक"
+            ],
+            [
+              "Resource server",
+              "संसाधन सर्वर"
+            ],
+            [
+              "OAuth client",
+              "OAuth क्लाइंट"
+            ],
+            [
+              "Authorization server",
+              "अनुमति देने वाला सर्वर"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "The resource server enforces access when requests reach the protected resource.",
+            "संसाधन सर्वर सुरक्षित संसाधन के अनुरोध आने पर पहुँच की शर्तें लागू करता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc6749"
+        },
+        {
+          "q": [
+            "In OAuth 2.0, which role issues a token to a client after authorization has been obtained?",
+            "OAuth 2.0 में अनुमति मिलने के बाद क्लाइंट को टोकन कौन जारी करता है?"
+          ],
+          "o": [
+            [
+              "Authorization server",
+              "अनुमति देने वाला सर्वर"
+            ],
+            [
+              "Resource owner",
+              "संसाधन मालिक"
+            ],
+            [
+              "OAuth client",
+              "OAuth क्लाइंट"
+            ],
+            [
+              "DNS resolver",
+              "DNS रिज़ॉल्वर"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Issuing tokens is the authorization server's responsibility.",
+            "टोकन जारी करना अनुमति देने वाले सर्वर की ज़िम्मेदारी है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc6749"
+        },
+        {
+          "q": [
+            "Which OAuth role can grant access to a protected resource it controls?",
+            "कौन-सी OAuth भूमिका अपने नियंत्रण वाले सुरक्षित संसाधन की पहुँच दे सकती है?"
+          ],
+          "o": [
+            [
+              "Transport proxy",
+              "ट्रांसपोर्ट प्रॉक्सी"
+            ],
+            [
+              "DNS resolver",
+              "DNS रिज़ॉल्वर"
+            ],
+            [
+              "Credential store",
+              "क्रेडेंशियल स्टोर"
+            ],
+            [
+              "Resource owner",
+              "संसाधन मालिक"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The resource owner is the entity capable of granting access.",
+            "संसाधन मालिक वह पक्ष है जो पहुँच की अनुमति दे सकता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc6749"
+        },
+        {
+          "q": [
+            "Which OAuth credential normally goes to the protected API with a resource request?",
+            "संसाधन के अनुरोध के साथ कौन-सा OAuth क्रेडेंशियल आम तौर पर सुरक्षित API को भेजा जाता है?"
+          ],
+          "o": [
+            [
+              "Refresh token",
+              "रिफ़्रेश टोकन"
+            ],
+            [
+              "Client registration record",
+              "क्लाइंट पंजीकरण रिकॉर्ड"
+            ],
+            [
+              "Access token",
+              "एक्सेस टोकन"
+            ],
+            [
+              "The user's original password",
+              "यूज़र का मूल पासवर्ड"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The client presents an access token to obtain a protected resource.",
+            "क्लाइंट सुरक्षित संसाधन पाने के लिए एक्सेस टोकन देता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc6749"
+        },
+        {
+          "q": [
+            "Which token is intended to obtain a new access token from the authorization server?",
+            "अनुमति देने वाले सर्वर से नया एक्सेस टोकन लेने के लिए कौन-सा टोकन होता है?"
+          ],
+          "o": [
+            [
+              "Access token audience",
+              "एक्सेस टोकन का तय प्राप्तकर्ता"
+            ],
+            [
+              "Refresh token",
+              "रिफ़्रेश टोकन"
+            ],
+            [
+              "Resource server name",
+              "संसाधन सर्वर का नाम"
+            ],
+            [
+              "DNS validation key",
+              "DNS सत्यापन कुंजी"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "A refresh token can be presented to the token endpoint for new access tokens.",
+            "नए एक्सेस टोकन लेने के लिए रिफ़्रेश टोकन टोकन एंडपॉइंट को दिया जा सकता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc6749"
+        },
+        {
+          "q": [
+            "What does an OAuth scope describe when requesting delegated access?",
+            "किसी की ओर से पहुँच माँगते समय OAuth scope क्या बताता है?"
+          ],
+          "o": [
+            [
+              "The requested extent of access",
+              "माँगी गई पहुँच की सीमा"
+            ],
+            [
+              "The user's physical screen size",
+              "यूज़र की स्क्रीन का आकार"
+            ],
+            [
+              "The format of DNS responses",
+              "DNS जवाबों का फ़ॉर्मैट"
+            ],
+            [
+              "The length of the underlying password",
+              "मूल पासवर्ड की लंबाई"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Scope conveys what access is requested or granted in an authorization.",
+            "स्कोप बताता है कि अनुमति में कौन-सी पहुँच माँगी या दी गई है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc6749"
+        },
+        {
+          "q": [
+            "Which OAuth client classification applies when the application cannot keep its client credentials confidential?",
+            "जब ऐप अपने क्लाइंट क्रेडेंशियल गोपनीय नहीं रख सकता, तो वह किस OAuth क्लाइंट श्रेणी में आता है?"
+          ],
+          "o": [
+            [
+              "Confidential client",
+              "गोपनीय क्लाइंट"
+            ],
+            [
+              "Resource owner",
+              "संसाधन मालिक"
+            ],
+            [
+              "Trusted Platform Module",
+              "ट्रस्टेड प्लेटफ़ॉर्म मॉड्यूल"
+            ],
+            [
+              "Public client",
+              "सार्वजनिक क्लाइंट"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Code distributed to users may not be able to protect an embedded shared credential.",
+            "यूज़र को दिए गए कोड में रखा साझा क्रेडेंशियल सुरक्षित रह पाए, यह ज़रूरी नहीं।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc6749"
+        },
+        {
+          "q": [
+            "In the authorization code flow, what does a client exchange at the token endpoint?",
+            "ऑथराइज़ेशन कोड फ़्लो में क्लाइंट टोकन एंडपॉइंट पर किसका आदान-प्रदान करता है?"
+          ],
+          "o": [
+            [
+              "A user's password for a DNS record",
+              "DNS रिकॉर्ड के लिए यूज़र पासवर्ड"
+            ],
+            [
+              "A resource URL for a signing key",
+              "हस्ताक्षर कुंजी के लिए संसाधन URL"
+            ],
+            [
+              "An authorization code for tokens",
+              "टोकन के लिए ऑथराइज़ेशन कोड"
+            ],
+            [
+              "A server log for a new app name",
+              "नए ऐप नाम के लिए सर्वर लॉग"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The temporary authorization code is redeemed at the authorization server's token endpoint.",
+            "अस्थायी ऑथराइज़ेशन कोड को अनुमति सर्वर के टोकन एंडपॉइंट पर भुनाया जाता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc6749"
+        },
+        {
+          "q": [
+            "What does PKCE bind to the OAuth authorization code exchange?",
+            "PKCE OAuth ऑथराइज़ेशन कोड के आदान-प्रदान को किससे जोड़ता है?"
+          ],
+          "o": [
+            [
+              "Proof that the user knows the DNS zone",
+              "प्रमाण कि यूज़र DNS ज़ोन जानता है"
+            ],
+            [
+              "Proof that the redeemer knows the original verifier",
+              "प्रमाण कि कोड इस्तेमाल करने वाले को मूल वेरिफ़ायर पता है"
+            ],
+            [
+              "The size of the login window",
+              "लॉगिन विंडो का आकार"
+            ],
+            [
+              "The color of a security alert",
+              "सुरक्षा अलर्ट का रंग"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "The code challenge commits the client to a verifier checked during token exchange.",
+            "कोड चैलेंज क्लाइंट को उस वेरिफ़ायर से बाँधता है जिसे टोकन एक्सचेंज के दौरान जाँचा जाता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc7636"
+        },
+        {
+          "q": [
+            "Which PKCE challenge method uses SHA-256?",
+            "कौन-सा PKCE चैलेंज तरीका SHA-256 इस्तेमाल करता है?"
+          ],
+          "o": [
+            [
+              "S256",
+              "S256 तरीका"
+            ],
+            [
+              "plain",
+              "plain तरीका"
+            ],
+            [
+              "RS256",
+              "RS256 एल्गोरिदम"
+            ],
+            [
+              "HS512",
+              "HS512 एल्गोरिदम"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "S256 derives a challenge from the verifier using SHA-256.",
+            "S256 वेरिफ़ायर से चैलेंज बनाने के लिए SHA-256 इस्तेमाल करता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc7636"
+        },
+        {
+          "q": [
+            "Outside the native-app localhost port exception, how should an OAuth server compare a supplied redirect URI with registered values?",
+            "नेटिव ऐप की localhost पोर्ट वाली छूट छोड़कर, OAuth सर्वर दिए हुए रीडायरेक्ट URI को दर्ज मानों से कैसे मिलाए?"
+          ],
+          "o": [
+            [
+              "Comparison of only the first character",
+              "केवल पहले अक्षर का मिलान"
+            ],
+            [
+              "Comparison of only the file extension",
+              "केवल फ़ाइल एक्सटेंशन का मिलान"
+            ],
+            [
+              "Approval of any URI with the same organization name",
+              "उसी संगठन के नाम वाला कोई भी URI मंज़ूर करना"
+            ],
+            [
+              "Exact string comparison",
+              "पूरे टेक्स्ट का सटीक मिलान"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "RFC 9700 calls for exact matching, with a documented localhost port exception for native apps.",
+            "RFC 9700 सटीक मिलान कहता है। नेटिव ऐप के localhost पोर्ट के लिए दस्तावेज़ में अलग छूट है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc9700"
+        },
+        {
+          "q": [
+            "Which older grant does RFC 9700 say must not be used because it exposes the user's password to the client?",
+            "RFC 9700 किस पुराने grant का उपयोग मना करता है क्योंकि उसमें यूज़र का पासवर्ड क्लाइंट को मिलता है?"
+          ],
+          "o": [
+            [
+              "Authorization code grant",
+              "ऑथराइज़ेशन कोड grant"
+            ],
+            [
+              "Client credentials grant",
+              "क्लाइंट क्रेडेंशियल grant"
+            ],
+            [
+              "Resource owner password credentials grant",
+              "संसाधन मालिक के पासवर्ड वाला grant"
+            ],
+            [
+              "Refresh token grant",
+              "रिफ़्रेश टोकन grant"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The password grant requires clients to handle the user's primary credentials.",
+            "पासवर्ड grant में क्लाइंट को यूज़र के मुख्य क्रेडेंशियल संभालने पड़ते हैं।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc9700"
+        },
+        {
+          "q": [
+            "Why should OAuth clients generally avoid the implicit grant?",
+            "OAuth क्लाइंट को आम तौर पर implicit grant से क्यों बचना चाहिए?"
+          ],
+          "o": [
+            [
+              "It works only when an app has no internet",
+              "यह तभी काम करता है जब ऐप के पास इंटरनेट न हो"
+            ],
+            [
+              "It exposes access tokens in the authorization response and increases leakage risk",
+              "इससे ऑथराइज़ेशन जवाब में एक्सेस टोकन आता है और लीक का जोखिम बढ़ता है"
+            ],
+            [
+              "It cannot return any access token",
+              "यह कोई एक्सेस टोकन लौटा ही नहीं सकता"
+            ],
+            [
+              "It requires every client to publish its signing key",
+              "इसमें हर क्लाइंट की हस्ताक्षर कुंजी प्रकाशित करनी पड़ती है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Returning access tokens through the authorization response increases exposure to leakage and replay.",
+            "ऑथराइज़ेशन जवाब से एक्सेस टोकन लौटाने पर लीक और गलत दोबारा इस्तेमाल का जोखिम बढ़ता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc9700"
+        },
+        {
+          "q": [
+            "What does refresh-token rotation do on a successful refresh?",
+            "सफल रिफ़्रेश पर रिफ़्रेश टोकन रोटेशन क्या करता है?"
+          ],
+          "o": [
+            [
+              "Issues a replacement and invalidates the previous refresh token",
+              "नया टोकन जारी करता है और पुराना रिफ़्रेश टोकन अमान्य करता है"
+            ],
+            [
+              "Keeps every past token valid permanently",
+              "सभी पुराने टोकन हमेशा वैध रखता है"
+            ],
+            [
+              "Replaces the user's real password",
+              "यूज़र का असली पासवर्ड बदलता है"
+            ],
+            [
+              "Changes the website's DNS provider",
+              "वेबसाइट का DNS प्रदाता बदलता है"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "A subsequent use of an invalidated refresh token can signal reuse and trigger defensive action.",
+            "अमान्य रिफ़्रेश टोकन का फिर इस्तेमाल दोबारा उपयोग का संकेत दे सकता है और सुरक्षा कार्रवाई शुरू कर सकता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc9700"
+        },
+        {
+          "q": [
+            "What can a sender-constrained access token require besides the token value itself?",
+            "सेंडर से बँधे एक्सेस टोकन में टोकन के मान के अलावा क्या माँगा जा सकता है?"
+          ],
+          "o": [
+            [
+              "A change to the user's display name",
+              "यूज़र के दिखाई देने वाले नाम में बदलाव"
+            ],
+            [
+              "A screenshot of the API documentation",
+              "API दस्तावेज़ का स्क्रीनशॉट"
+            ],
+            [
+              "A new public DNS registration",
+              "नया सार्वजनिक DNS पंजीकरण"
+            ],
+            [
+              "Proof of possession of an associated key",
+              "संबंधित कुंजी अपने पास होने का प्रमाण"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Sender constraints reduce the usefulness of a copied token without the associated key.",
+            "सेंडर से बाँधने पर संबंधित कुंजी के बिना कॉपी किए टोकन का उपयोग कठिन हो जाता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc9700"
+        },
+        {
+          "q": [
+            "What does restricting an OAuth access token's audience limit?",
+            "OAuth एक्सेस टोकन का audience सीमित करने से क्या सीमित होता है?"
+          ],
+          "o": [
+            [
+              "Which browsers can display the application's name",
+              "कौन-से ब्राउज़र ऐप का नाम दिखा सकते हैं"
+            ],
+            [
+              "Which users may set a password on their device",
+              "कौन-से यूज़र डिवाइस पर पासवर्ड लगा सकते हैं"
+            ],
+            [
+              "Which resource servers are meant to accept the token",
+              "किन संसाधन सर्वरों के लिए टोकन स्वीकार करना तय है"
+            ],
+            [
+              "How many files an authorization server stores",
+              "अनुमति सर्वर कितनी फ़ाइलें रखता है"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "A resource server checks whether the token was issued for its audience before accepting it.",
+            "स्वीकार करने से पहले संसाधन सर्वर देखता है कि टोकन उसके लिए जारी हुआ है या नहीं।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc9700"
+        },
+        {
+          "q": [
+            "RFC 9700 advises against open redirects on client and authorization-server endpoints. What defines an open redirect?",
+            "RFC 9700 क्लाइंट और अनुमति सर्वर के एंडपॉइंट पर ओपन रीडायरेक्ट से बचने को कहता है। ओपन रीडायरेक्ट किसे कहते हैं?"
+          ],
+          "o": [
+            [
+              "Redirecting only to a fixed, approved address",
+              "सिर्फ़ तय मंज़ूर पते पर भेजना"
+            ],
+            [
+              "Redirecting to arbitrary destinations based on untrusted input",
+              "अविश्वसनीय इनपुट के आधार पर किसी भी गंतव्य पर भेज देना"
+            ],
+            [
+              "Returning an error for a malformed request",
+              "गलत अनुरोध पर त्रुटि लौटाना"
+            ],
+            [
+              "Displaying the application privacy notice",
+              "ऐप की गोपनीयता सूचना दिखाना"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Rejecting unapproved redirect destinations helps protect OAuth flows.",
+            "बिना मंज़ूरी के रीडायरेक्ट गंतव्य अस्वीकार करने से OAuth फ़्लो की सुरक्षा होती है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc9700"
+        },
+        {
+          "q": [
+            "Why should an access token grant only the privileges needed by the client?",
+            "एक्सेस टोकन में क्लाइंट की ज़रूरत भर के अधिकार क्यों दें?"
+          ],
+          "o": [
+            [
+              "To limit harm if the token leaks or is misused",
+              "टोकन लीक या गलत इस्तेमाल होने पर नुकसान सीमित करने के लिए"
+            ],
+            [
+              "To allow it to work on all services",
+              "ताकि यह सभी सेवाओं पर काम करे"
+            ],
+            [
+              "To eliminate all need for resource server checks",
+              "संसाधन सर्वर की सभी जाँचें हटाने के लिए"
+            ],
+            [
+              "To prevent every user from granting permission",
+              "हर यूज़र को अनुमति देने से रोकने के लिए"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Narrow permissions reduce the actions possible with a compromised token.",
+            "कम अनुमतियों से उजागर टोकन द्वारा की जा सकने वाली कार्रवाइयाँ सीमित रहती हैं।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc9700"
+        },
+        {
+          "q": [
+            "When an OAuth refresh token has gone unused for a long time, what lifecycle action does RFC 9700 recommend?",
+            "OAuth रिफ़्रेश टोकन लंबे समय से इस्तेमाल न हो तो RFC 9700 उसके जीवनकाल के लिए क्या सलाह देता है?"
+          ],
+          "o": [
+            [
+              "Expand its permissions automatically",
+              "अपने आप उसकी अनुमतियाँ बढ़ाएँ"
+            ],
+            [
+              "Publish it with an expiration notice",
+              "मियाद की सूचना के साथ उसे प्रकाशित करें"
+            ],
+            [
+              "Give it to all registered clients",
+              "सभी पंजीकृत क्लाइंट को दे दें"
+            ],
+            [
+              "Expire it after an appropriate period of inactivity",
+              "उचित निष्क्रिय अवधि के बाद उसकी मियाद खत्म करें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Inactivity expiry limits the lifetime of refresh tokens that are no longer needed.",
+            "निष्क्रियता पर मियाद खत्म करने से बिना ज़रूरत वाले रिफ़्रेश टोकन का जीवनकाल सीमित होता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc9700"
+        },
+        {
+          "q": [
+            "When is the OAuth client credentials grant suitable?",
+            "OAuth client credentials grant कब उपयुक्त है?"
+          ],
+          "o": [
+            [
+              "When a user sends their password to a public client",
+              "जब यूज़र सार्वजनिक क्लाइंट को पासवर्ड भेजता है"
+            ],
+            [
+              "When a browser needs to clear old cookies",
+              "जब ब्राउज़र को पुरानी कुकी मिटानी हों"
+            ],
+            [
+              "When a confidential client acts on its own behalf",
+              "जब गोपनीय क्लाइंट अपनी ओर से काम करता है"
+            ],
+            [
+              "When a mail server verifies a DKIM signature",
+              "जब मेल सर्वर DKIM हस्ताक्षर जाँचता है"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "RFC 6749 limits the client credentials grant to confidential clients.",
+            "RFC 6749 client credentials grant को गोपनीय क्लाइंट तक सीमित रखता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc6749"
+        }
+      ],
+      "pass": 15
+    },
+    {
+      "title": [
+        "HTTP Cookie and Session Security",
+        "HTTP कुकी और सेशन सुरक्षा"
+      ],
+      "questions": [
+        {
+          "q": [
+            "Which HTTP response header instructs a browser to store a cookie?",
+            "कौन-सा HTTP रिस्पॉन्स हेडर ब्राउज़र को कुकी सहेजने को कहता है?"
+          ],
+          "o": [
+            [
+              "Cookie",
+              "Cookie हेडर"
+            ],
+            [
+              "Referer",
+              "Referer हेडर"
+            ],
+            [
+              "Set-Cookie",
+              "Set-Cookie हेडर"
+            ],
+            [
+              "Content-Type",
+              "Content-Type हेडर"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The server uses Set-Cookie in its response to create or update a cookie.",
+            "सर्वर कुकी बनाने या अपडेट करने के लिए जवाब में Set-Cookie देता है।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+        },
+        {
+          "q": [
+            "Which HTTP request header carries applicable stored cookies back to a server?",
+            "कौन-सा HTTP अनुरोध हेडर लागू सहेजी कुकी सर्वर को वापस भेजता है?"
+          ],
+          "o": [
+            [
+              "Set-Cookie",
+              "Set-Cookie हेडर"
+            ],
+            [
+              "Cookie",
+              "Cookie हेडर"
+            ],
+            [
+              "Location",
+              "Location हेडर"
+            ],
+            [
+              "Content-Length",
+              "Content-Length हेडर"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Browsers include eligible cookies in the request's Cookie header.",
+            "ब्राउज़र योग्य कुकी अनुरोध के Cookie हेडर में शामिल करते हैं।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+        },
+        {
+          "q": [
+            "Which cookie attribute prevents page scripts from reading it through document.cookie?",
+            "कुकी का कौन-सा गुण पेज स्क्रिप्ट को document.cookie से उसे पढ़ने से रोकता है?"
+          ],
+          "o": [
+            [
+              "HttpOnly",
+              "HttpOnly गुण"
+            ],
+            [
+              "Secure",
+              "Secure गुण"
+            ],
+            [
+              "Path",
+              "Path गुण"
+            ],
+            [
+              "Max-Age",
+              "Max-Age गुण"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "HttpOnly blocks direct access from JavaScript cookie APIs.",
+            "HttpOnly JavaScript की कुकी API से सीधी पहुँच रोकता है।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+        },
+        {
+          "q": [
+            "Which attribute normally limits a cookie to requests sent over HTTPS?",
+            "कौन-सा गुण आम तौर पर कुकी को HTTPS से भेजे अनुरोधों तक सीमित करता है?"
+          ],
+          "o": [
+            [
+              "Domain",
+              "Domain गुण"
+            ],
+            [
+              "HttpOnly",
+              "HttpOnly गुण"
+            ],
+            [
+              "Expires",
+              "Expires गुण"
+            ],
+            [
+              "Secure",
+              "Secure गुण"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Secure protects the cookie from being sent over ordinary unencrypted HTTP, with a documented localhost exception.",
+            "Secure कुकी को सामान्य बिना एन्क्रिप्शन वाले HTTP पर भेजने से बचाता है। localhost के लिए अलग छूट है।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+        },
+        {
+          "q": [
+            "Can a browser still attach an HttpOnly cookie to an eligible request initiated by JavaScript?",
+            "JavaScript से शुरू हुए योग्य अनुरोध में ब्राउज़र HttpOnly कुकी फिर भी जोड़ सकता है?"
+          ],
+          "o": [
+            [
+              "No, HttpOnly disables all browser requests",
+              "नहीं, HttpOnly सारे ब्राउज़र अनुरोध बंद करता है"
+            ],
+            [
+              "Only when the cookie has expired",
+              "केवल कुकी की मियाद खत्म होने पर"
+            ],
+            [
+              "Yes, HttpOnly prevents script access to the value but does not prevent eligible requests from carrying it",
+              "हाँ, HttpOnly स्क्रिप्ट को मान पढ़ने से रोकता है लेकिन योग्य अनुरोध में कुकी जुड़ सकती है"
+            ],
+            [
+              "Only if JavaScript reads the cookie value first",
+              "केवल JavaScript पहले कुकी का मान पढ़े तो"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The browser's network handling can still use an HttpOnly cookie even though scripts cannot directly read it.",
+            "स्क्रिप्ट सीधे न पढ़ सके फिर भी ब्राउज़र नेटवर्क अनुरोध में HttpOnly कुकी इस्तेमाल कर सकता है।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie"
+        },
+        {
+          "q": [
+            "Which options describe SameSite values a developer can explicitly set?",
+            "डेवलपर अपने आप कौन-से SameSite मान सेट कर सकता है?"
+          ],
+          "o": [
+            [
+              "Public, Shared and Private",
+              "Public, Shared और Private मान"
+            ],
+            [
+              "Strict, Lax and None",
+              "Strict, Lax और None मान"
+            ],
+            [
+              "Allow, Deny and Report",
+              "Allow, Deny और Report मान"
+            ],
+            [
+              "Host, Domain and Path",
+              "Host, Domain और Path मान"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "The three SameSite values control the cookie's inclusion in cross-site contexts.",
+            "तीन SameSite मान नियंत्रित करते हैं कि दूसरी साइट के संदर्भ में कुकी शामिल होगी या नहीं।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie"
+        },
+        {
+          "q": [
+            "Which cookie attribute must accompany SameSite=None in modern browsers?",
+            "आधुनिक ब्राउज़र में SameSite=None के साथ कौन-सा कुकी गुण चाहिए?"
+          ],
+          "o": [
+            [
+              "Secure",
+              "Secure गुण"
+            ],
+            [
+              "Path=/login",
+              "Path=/login गुण"
+            ],
+            [
+              "Max-Age=0",
+              "Max-Age=0 गुण"
+            ],
+            [
+              "Domain=localhost",
+              "Domain=localhost गुण"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Browsers require Secure with SameSite=None.",
+            "ब्राउज़र SameSite=None के साथ Secure माँगते हैं।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie"
+        },
+        {
+          "q": [
+            "Which explicit SameSite setting generally sends the cookie only in same-site contexts?",
+            "कौन-सी स्पष्ट SameSite सेटिंग आम तौर पर कुकी केवल उसी साइट के संदर्भ में भेजती है?"
+          ],
+          "o": [
+            [
+              "Lax",
+              "Lax सेटिंग"
+            ],
+            [
+              "None",
+              "None सेटिंग"
+            ],
+            [
+              "Partitioned",
+              "Partitioned गुण"
+            ],
+            [
+              "Strict",
+              "Strict सेटिंग"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Strict is the mode that limits attachment to same-site requests.",
+            "Strict कुकी जोड़ने को उसी साइट के अनुरोधों तक सीमित करता है।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie"
+        },
+        {
+          "q": [
+            "Compared with Strict, which common case can allow an explicitly SameSite=Lax cookie to be sent on a cross-site request?",
+            "Strict की तुलना में कौन-सी आम स्थिति में स्पष्ट SameSite=Lax कुकी दूसरी साइट के संदर्भ वाले अनुरोध में भेजी जा सकती है?"
+          ],
+          "o": [
+            [
+              "Every embedded cross-site image request",
+              "दूसरी साइट की हर एम्बेडेड इमेज का अनुरोध"
+            ],
+            [
+              "Every background cross-site POST",
+              "बैकग्राउंड में दूसरी साइट का हर POST"
+            ],
+            [
+              "A top-level navigation using a safe method such as GET",
+              "GET जैसे सुरक्षित मेथड से मुख्य पेज पर जाना"
+            ],
+            [
+              "Any request path ending in HTML",
+              "HTML पर खत्म होने वाले किसी भी पाथ का अनुरोध"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Lax permits certain top-level navigations that Strict would exclude.",
+            "Lax मुख्य पेज के कुछ नेविगेशन की अनुमति देता है जिन्हें Strict रोकता है।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie"
+        },
+        {
+          "q": [
+            "When an HTTP cookie has both Max-Age and Expires, which takes precedence?",
+            "HTTP कुकी में Max-Age और Expires दोनों हों तो कौन पहले लागू होता है?"
+          ],
+          "o": [
+            [
+              "Expires",
+              "Expires गुण"
+            ],
+            [
+              "Max-Age",
+              "Max-Age गुण"
+            ],
+            [
+              "Path",
+              "Path गुण"
+            ],
+            [
+              "Domain",
+              "Domain गुण"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Max-Age supplies a duration and takes precedence when both are present.",
+            "Max-Age एक अवधि बताता है और दोनों होने पर वही पहले लागू होता है।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+        },
+        {
+          "q": [
+            "How can a server direct a browser to immediately delete a specific cookie?",
+            "सर्वर ब्राउज़र को कोई खास कुकी तुरंत मिटाने के लिए कैसे कह सकता है?"
+          ],
+          "o": [
+            [
+              "Set it again with matching scope and Max-Age=0",
+              "उसी दायरे में कुकी को Max-Age=0 के साथ फिर सेट करें"
+            ],
+            [
+              "Set its value to a longer string",
+              "उसका मान और लंबा करें"
+            ],
+            [
+              "Return the same key with a later expiration",
+              "उसी कुंजी की मियाद आगे बढ़ाकर लौटाएँ"
+            ],
+            [
+              "Keep the cookie and change the page title",
+              "कुकी रखें और पेज शीर्षक बदलें"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Deleting a specified cookie requires matching its name and scope and expiring it.",
+            "तय कुकी मिटाने के लिए उसी नाम और दायरे की कुकी की मियाद खत्म करनी होती है।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+        },
+        {
+          "q": [
+            "What distinguishes an HTTP session cookie from a persistent cookie at creation?",
+            "बनाते समय HTTP सेशन कुकी और स्थायी कुकी में क्या अंतर है?"
+          ],
+          "o": [
+            [
+              "A session cookie must specify a year-long expiration",
+              "सेशन कुकी में साल भर की मियाद ज़रूरी है"
+            ],
+            [
+              "A persistent cookie cannot use HTTPS",
+              "स्थायी कुकी HTTPS इस्तेमाल नहीं कर सकती"
+            ],
+            [
+              "A persistent cookie is never sent in requests",
+              "स्थायी कुकी अनुरोध में कभी नहीं भेजी जाती"
+            ],
+            [
+              "A session cookie omits both Expires and Max-Age",
+              "सेशन कुकी में Expires और Max-Age दोनों नहीं होते"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Without expiry attributes, the browser treats the cookie as a session cookie.",
+            "मियाद वाले गुण न हों तो ब्राउज़र उसे सेशन कुकी मानता है।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+        },
+        {
+          "q": [
+            "Why might a session cookie still exist after restarting a browser?",
+            "ब्राउज़र दोबारा शुरू करने पर सेशन कुकी अब भी क्यों रह सकती है?"
+          ],
+          "o": [
+            [
+              "HTTPS always makes every cookie permanent",
+              "HTTPS हर कुकी हमेशा स्थायी बनाता है"
+            ],
+            [
+              "A cookie named session can never be removed",
+              "session नाम की कुकी कभी मिट नहीं सकती"
+            ],
+            [
+              "The browser can restore the previous session",
+              "ब्राउज़र पिछला सेशन बहाल कर सकता है"
+            ],
+            [
+              "All cookies are copied to the operating system login",
+              "सभी कुकी ऑपरेटिंग सिस्टम लॉगिन में कॉपी होती हैं"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Session restore may bring session cookies back with the browser session.",
+            "सेशन रिस्टोर ब्राउज़र के सेशन के साथ सेशन कुकी वापस ला सकता है।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+        },
+        {
+          "q": [
+            "What scope does omitting the Domain attribute normally give a cookie?",
+            "Domain गुण न रखने पर कुकी का सामान्य दायरा क्या होता है?"
+          ],
+          "o": [
+            [
+              "Every subdomain automatically",
+              "अपने आप सभी सबडोमेन"
+            ],
+            [
+              "The exact host that set it",
+              "ठीक वही होस्ट जिसने इसे सेट किया"
+            ],
+            [
+              "Every website on the internet",
+              "इंटरनेट की हर वेबसाइट"
+            ],
+            [
+              "Only the user's internet provider",
+              "केवल यूज़र का इंटरनेट प्रदाता"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Without Domain the browser treats it as a host-only cookie.",
+            "Domain के बिना ब्राउज़र कुकी को केवल उसी होस्ट के लिए मानता है।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie"
+        },
+        {
+          "q": [
+            "What does the Path attribute primarily control?",
+            "Path गुण मुख्य रूप से क्या नियंत्रित करता है?"
+          ],
+          "o": [
+            [
+              "Which request URL paths match the cookie",
+              "कौन-से अनुरोध URL पाथ कुकी से मेल खाते हैं"
+            ],
+            [
+              "The set of cryptographic keys used by TLS",
+              "TLS में उपयोग होने वाली क्रिप्टोग्राफ़िक कुंजियाँ"
+            ],
+            [
+              "Whether the device is authenticated by a fingerprint",
+              "क्या डिवाइस उँगली के निशान से प्रमाणित है"
+            ],
+            [
+              "How many redirects an app can make",
+              "ऐप कितने रीडायरेक्ट कर सकता है"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Path scopes automatic attachment by URL path. It is not a security boundary by itself.",
+            "Path तय करता है कि किस URL पाथ पर कुकी अपने आप जुड़ेगी। अपने आप यह पूरी सुरक्षा सीमा नहीं है।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie"
+        },
+        {
+          "q": [
+            "What combination is required for a cookie with the __Host- prefix in supporting browsers?",
+            "सपोर्टेड ब्राउज़र में __Host- प्रीफ़िक्स वाली कुकी के लिए कौन-सी शर्तें चाहिए?"
+          ],
+          "o": [
+            [
+              "Only HttpOnly with a parent Domain",
+              "केवल HttpOnly और मूल Domain"
+            ],
+            [
+              "SameSite=None without Secure",
+              "Secure के बिना SameSite=None"
+            ],
+            [
+              "A custom path and a public suffix as Domain",
+              "कस्टम पाथ और Domain में सार्वजनिक सफ़िक्स"
+            ],
+            [
+              "Secure, Path=/ and no Domain attribute",
+              "Secure, Path=/ और Domain गुण नहीं"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The prefix requires host-only scope and Path=/, plus Secure from a secure page.",
+            "प्रीफ़िक्स के लिए केवल उसी होस्ट का दायरा, Path=/ और सुरक्षित पेज से Secure चाहिए।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie"
+        },
+        {
+          "q": [
+            "Why issue a new session identifier after successful authentication?",
+            "सफल प्रमाणीकरण के बाद नई सेशन ID क्यों जारी करें?"
+          ],
+          "o": [
+            [
+              "To overwrite DNS routing",
+              "DNS रूटिंग बदलने के लिए"
+            ],
+            [
+              "To remove every login requirement",
+              "हर लॉगिन आवश्यकता हटाने के लिए"
+            ],
+            [
+              "To reduce session fixation risk",
+              "सेशन फ़िक्सेशन का जोखिम घटाने के लिए"
+            ],
+            [
+              "To let other users share the same session",
+              "ताकि दूसरे यूज़र वही सेशन साझा करें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "A fresh session identifier prevents relying on a pre-login value for the signed-in session.",
+            "नई सेशन ID से लॉगिन के बाद पुराने लॉगिन-पूर्व मान पर निर्भरता खत्म होती है।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+        },
+        {
+          "q": [
+            "Which response header can ask supported browsers to clear stored cookies for the registrable domain?",
+            "कौन-सा रिस्पॉन्स हेडर सपोर्टेड ब्राउज़र को पंजीकृत डोमेन की सहेजी कुकी मिटाने को कह सकता है?"
+          ],
+          "o": [
+            [
+              "Accept-Encoding with gzip",
+              "gzip वाला Accept-Encoding"
+            ],
+            [
+              "Clear-Site-Data with the cookies directive",
+              "cookies डायरेक्टिव वाला Clear-Site-Data"
+            ],
+            [
+              "Content-Type with text/plain",
+              "text/plain वाला Content-Type"
+            ],
+            [
+              "Location with the current URL",
+              "मौजूदा URL वाला Location"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "The cookies directive of Clear-Site-Data can clear cookies across the domain and its subdomains.",
+            "Clear-Site-Data का cookies डायरेक्टिव डोमेन और सबडोमेन की कुकी मिटा सकता है।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+        },
+        {
+          "q": [
+            "Which extra cookie attribute is required when setting a Partitioned cookie?",
+            "Partitioned कुकी सेट करते समय कौन-सा अतिरिक्त गुण ज़रूरी है?"
+          ],
+          "o": [
+            [
+              "Secure",
+              "Secure गुण"
+            ],
+            [
+              "Expires",
+              "Expires गुण"
+            ],
+            [
+              "Domain",
+              "Domain गुण"
+            ],
+            [
+              "HttpOnly",
+              "HttpOnly गुण"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Supporting browsers require Secure when the Partitioned attribute is used.",
+            "सपोर्ट वाले ब्राउज़र Partitioned गुण के साथ Secure माँगते हैं।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie"
+        },
+        {
+          "q": [
+            "Which Clear-Site-Data directive requests clearing localStorage and IndexedDB for the origin?",
+            "कौन-सा Clear-Site-Data डायरेक्टिव उस ओरिजिन का localStorage और IndexedDB साफ़ करने को कहता है?"
+          ],
+          "o": [
+            [
+              "cookies",
+              "cookies डायरेक्टिव"
+            ],
+            [
+              "cache",
+              "cache डायरेक्टिव"
+            ],
+            [
+              "clientHints",
+              "clientHints डायरेक्टिव"
+            ],
+            [
+              "storage",
+              "storage डायरेक्टिव"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The storage directive applies to origin storage such as localStorage and IndexedDB.",
+            "storage डायरेक्टिव localStorage और IndexedDB जैसे ओरिजिन स्टोरेज पर लागू होता है।"
+          ],
+          "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Clear-Site-Data"
+        }
+      ],
+      "pass": 15
     }
   ]
 }
