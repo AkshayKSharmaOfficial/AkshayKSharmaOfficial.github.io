@@ -7248,6 +7248,1224 @@
         }
       ],
       "pass": 15
+    },
+    {
+      "title": [
+        "Email Domain Authentication",
+        "ईमेल डोमेन प्रमाणीकरण"
+      ],
+      "questions": [
+        {
+          "q": [
+            "What does SPF check about a mail server sending for a domain?",
+            "SPF किसी डोमेन की ओर से मेल भेजने वाले सर्वर की क्या जाँच करता है?"
+          ],
+          "o": [
+            [
+              "Whether the mail body is encrypted",
+              "क्या मेल का संदेश एन्क्रिप्टेड है"
+            ],
+            [
+              "Whether the sending IP address is authorized for the checked domain",
+              "क्या भेजने वाले का IP पता जाँचे जा रहे डोमेन के लिए अधिकृत है"
+            ],
+            [
+              "Whether the sender has a mailbox password",
+              "क्या भेजने वाले के मेलबॉक्स का पासवर्ड है"
+            ],
+            [
+              "Whether the attachment is free of malware",
+              "क्या अटैचमेंट मैलवेयर से मुक्त है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "SPF evaluates the connecting server's IP against the domain's published rules.",
+            "SPF जुड़े सर्वर के IP की तुलना डोमेन के प्रकाशित नियमों से करता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc7208"
+        },
+        {
+          "q": [
+            "Which sender identity does SPF normally check for a message with a nonempty SMTP reverse path?",
+            "SMTP रिवर्स पाथ खाली न होने पर SPF आम तौर पर भेजने वाले की कौन-सी पहचान जाँचता है?"
+          ],
+          "o": [
+            [
+              "The domain in SMTP MAIL FROM",
+              "SMTP MAIL FROM में दिया डोमेन"
+            ],
+            [
+              "The display name in the message",
+              "संदेश में दिखने वाला नाम"
+            ],
+            [
+              "The Reply-To mailbox only",
+              "केवल Reply-To मेलबॉक्स"
+            ],
+            [
+              "The first domain mentioned in the body",
+              "संदेश में लिखा पहला डोमेन"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "SPF checks the SMTP envelope identity, which can differ from the visible From address.",
+            "SPF SMTP एनवेलप की पहचान जाँचता है, जो दिखाई देने वाले From पते से अलग हो सकती है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc7208"
+        },
+        {
+          "q": [
+            "What DNS record type publishes an SPF policy?",
+            "SPF नीति किस प्रकार के DNS रिकॉर्ड में प्रकाशित होती है?"
+          ],
+          "o": [
+            [
+              "MX",
+              "MX रिकॉर्ड"
+            ],
+            [
+              "AAAA",
+              "AAAA रिकॉर्ड"
+            ],
+            [
+              "PTR",
+              "PTR रिकॉर्ड"
+            ],
+            [
+              "TXT",
+              "TXT रिकॉर्ड"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "An SPF policy is published as a DNS TXT record.",
+            "SPF नीति DNS TXT रिकॉर्ड के रूप में प्रकाशित की जाती है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc7208"
+        },
+        {
+          "q": [
+            "What does an SPF policy ending in -all say about senders that matched no earlier mechanism?",
+            "जिस SPF नीति के अंत में -all है, उसमें पहले किसी नियम से मेल न खाने वाले भेजने वालों के लिए क्या नतीजा है?"
+          ],
+          "o": [
+            [
+              "SPF pass",
+              "SPF जाँच सफल"
+            ],
+            [
+              "SPF neutral",
+              "SPF का तटस्थ नतीजा"
+            ],
+            [
+              "SPF fail",
+              "SPF जाँच विफल"
+            ],
+            [
+              "SPF temporary error",
+              "SPF की अस्थायी त्रुटि"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The all mechanism matches what remains, and the minus qualifier yields fail.",
+            "all बाकी बचे मामलों से मेल खाता है और माइनस चिह्न जाँच विफल बताता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc7208"
+        },
+        {
+          "q": [
+            "What does SPF return when its limit for DNS-querying terms is exceeded?",
+            "DNS क्वेरी वाले नियमों की सीमा पार होने पर SPF क्या नतीजा देता है?"
+          ],
+          "o": [
+            [
+              "Pass",
+              "Pass, सफल"
+            ],
+            [
+              "Permerror",
+              "Permerror, स्थायी त्रुटि"
+            ],
+            [
+              "Neutral",
+              "Neutral, तटस्थ"
+            ],
+            [
+              "Softfail",
+              "Softfail, नरम विफलता"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "RFC 7208 limits DNS-querying terms and specifies a permanent error if exceeded.",
+            "RFC 7208 DNS क्वेरी वाले नियमों की सीमा तय करता है और सीमा पार होने पर स्थायी त्रुटि बताता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc7208"
+        },
+        {
+          "q": [
+            "What does the SPF include mechanism return as a match for a referenced domain?",
+            "जिस दूसरे डोमेन को SPF include में दिया गया है, उसका कौन-सा परिणाम include नियम से मेल खाता है?"
+          ],
+          "o": [
+            [
+              "Pass from the referenced SPF evaluation",
+              "संदर्भित SPF जाँच का Pass परिणाम"
+            ],
+            [
+              "Any SPF result at all",
+              "SPF का कोई भी परिणाम"
+            ],
+            [
+              "A permanent error from the referenced evaluation",
+              "संदर्भित जाँच की स्थायी त्रुटि"
+            ],
+            [
+              "Absence of a referenced SPF record",
+              "संदर्भित SPF रिकॉर्ड न मिलना"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The include mechanism matches if evaluating the referenced policy returns pass.",
+            "संदर्भित नीति की जाँच में Pass आने पर include नियम मेल खाता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc7208"
+        },
+        {
+          "q": [
+            "What part of DKIM lets the receiver verify that signed parts survived transit with their signature intact?",
+            "DKIM में प्राप्तकर्ता कैसे जाँचता है कि हस्ताक्षर किए हिस्से रास्ते में अपने हस्ताक्षर के अनुरूप रहे?"
+          ],
+          "o": [
+            [
+              "A private key written into the message",
+              "संदेश में लिखी निजी कुंजी"
+            ],
+            [
+              "A publicly visible signature image",
+              "सार्वजनिक तौर पर दिखने वाली हस्ताक्षर की तस्वीर"
+            ],
+            [
+              "An SPF record showing the recipient's IP",
+              "प्राप्तकर्ता का IP दिखाने वाला SPF रिकॉर्ड"
+            ],
+            [
+              "A cryptographic signature verified with the domain's public key",
+              "डोमेन की सार्वजनिक कुंजी से जाँचा गया क्रिप्टोग्राफ़िक हस्ताक्षर"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "DKIM lets a verifier use the domain's public key to check the sender's signature.",
+            "DKIM में सत्यापनकर्ता डोमेन की सार्वजनिक कुंजी से भेजने वाले का हस्ताक्षर जाँच सकता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc6376"
+        },
+        {
+          "q": [
+            "In a DKIM-Signature header, what does the d= tag identify?",
+            "DKIM-Signature हेडर में d= टैग किसकी पहचान बताता है?"
+          ],
+          "o": [
+            [
+              "The receiving device",
+              "प्राप्त करने वाला डिवाइस"
+            ],
+            [
+              "The delivery delay",
+              "मेल पहुँचने में हुई देरी"
+            ],
+            [
+              "The signing domain",
+              "हस्ताक्षर करने वाला डोमेन"
+            ],
+            [
+              "The attachment filename",
+              "अटैचमेंट का फ़ाइल नाम"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The verifier combines the signing domain and selector to find the public key.",
+            "सत्यापनकर्ता सार्वजनिक कुंजी ढूँढने के लिए हस्ताक्षर वाला डोमेन और सिलेक्टर उपयोग करता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc6376"
+        },
+        {
+          "q": [
+            "What does a DKIM selector let a domain do?",
+            "DKIM सिलेक्टर किसी डोमेन को क्या करने देता है?"
+          ],
+          "o": [
+            [
+              "Select a recipient's account password",
+              "प्राप्तकर्ता के खाते का पासवर्ड चुनना"
+            ],
+            [
+              "Distinguish different public keys for the same signing domain",
+              "एक ही हस्ताक्षर डोमेन की अलग-अलग सार्वजनिक कुंजियाँ पहचानना"
+            ],
+            [
+              "Read the recipient's contact list",
+              "प्राप्तकर्ता के संपर्क पढ़ना"
+            ],
+            [
+              "Choose the content of a subscriber's inbox",
+              "सब्सक्राइबर के इनबॉक्स का कॉन्टेंट चुनना"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Distinct selectors let multiple keys coexist, including while rotating signing keys.",
+            "अलग सिलेक्टर की मदद से एक से अधिक कुंजियाँ साथ रह सकती हैं, जैसे कुंजी बदलते समय।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc6376"
+        },
+        {
+          "q": [
+            "What does bh= carry in a DKIM signature header?",
+            "DKIM हस्ताक्षर हेडर में bh= क्या रखता है?"
+          ],
+          "o": [
+            [
+              "A hash of the canonicalized signed body content",
+              "मानक रूप में बदले हस्ताक्षरित संदेश का हैश"
+            ],
+            [
+              "The receiver's IP address",
+              "प्राप्तकर्ता का IP पता"
+            ],
+            [
+              "The sender's private signing key",
+              "भेजने वाले की निजी हस्ताक्षर कुंजी"
+            ],
+            [
+              "A copy of the recipient's reply",
+              "प्राप्तकर्ता के जवाब की प्रति"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The body hash lets the verifier compare the received body content with what was signed.",
+            "बॉडी हैश से सत्यापनकर्ता मिले संदेश की सामग्री को हस्ताक्षरित सामग्री से मिला सकता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc6376"
+        },
+        {
+          "q": [
+            "Does a valid DKIM signature encrypt the message contents?",
+            "क्या वैध DKIM हस्ताक्षर संदेश की सामग्री एन्क्रिप्ट करता है?"
+          ],
+          "o": [
+            [
+              "Yes, it hides the message from every relay",
+              "हाँ, यह हर रिले से संदेश छिपाता है"
+            ],
+            [
+              "Yes, but only for messages with attachments",
+              "हाँ, लेकिन सिर्फ़ अटैचमेंट वाले संदेशों के लिए"
+            ],
+            [
+              "Only if the recipient uses a different domain",
+              "केवल जब प्राप्तकर्ता दूसरे डोमेन का उपयोग करे"
+            ],
+            [
+              "No, it supports authentication and integrity checks",
+              "नहीं, यह प्रमाणीकरण और सामग्री की अखंडता की जाँच में मदद करता है"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Signing and content encryption serve different purposes. DKIM signs rather than encrypts.",
+            "हस्ताक्षर और सामग्री एन्क्रिप्शन के अलग उद्देश्य हैं। DKIM हस्ताक्षर करता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc6376"
+        },
+        {
+          "q": [
+            "Why can a mailing list's footer change make a DKIM check fail?",
+            "मेलिंग लिस्ट द्वारा फ़ुटर जोड़ने से DKIM जाँच क्यों विफल हो सकती है?"
+          ],
+          "o": [
+            [
+              "It always deletes the original DNS zone",
+              "यह हमेशा मूल DNS ज़ोन मिटा देता है"
+            ],
+            [
+              "A footer changes the sender's private key",
+              "फ़ुटर भेजने वाले की निजी कुंजी बदल देता है"
+            ],
+            [
+              "It changes signed message body content",
+              "इससे हस्ताक्षरित संदेश की सामग्री बदल जाती है"
+            ],
+            [
+              "Recipients cannot verify any message with a footer",
+              "प्राप्तकर्ता फ़ुटर वाले किसी भी संदेश की जाँच नहीं कर सकते"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Changing covered body content can cause the receiver's hash to differ from the signed value.",
+            "सुरक्षित हिस्से की सामग्री बदलने से प्राप्तकर्ता के हैश और हस्ताक्षर वाले मान में अंतर आ सकता है।"
+          ],
+          "source": "https://support.google.com/mail/answer/175365"
+        },
+        {
+          "q": [
+            "Why can email forwarding upset an SPF check for the original envelope domain?",
+            "ईमेल फ़ॉरवर्डिंग से मूल एनवेलप डोमेन की SPF जाँच क्यों बिगड़ सकती है?"
+          ],
+          "o": [
+            [
+              "Forwarding necessarily replaces all DNS records",
+              "फ़ॉरवर्डिंग में सभी DNS रिकॉर्ड बदलना अनिवार्य है"
+            ],
+            [
+              "The forwarder's connecting IP may not be authorized by that domain",
+              "फ़ॉरवर्ड करने वाले का IP उस डोमेन से अधिकृत नहीं हो सकता"
+            ],
+            [
+              "An SPF check requires every message be read first",
+              "SPF जाँच के लिए हर संदेश पहले पढ़ना ज़रूरी है"
+            ],
+            [
+              "SPF accepts only attachments sent without forwarding",
+              "SPF केवल बिना फ़ॉरवर्ड किए भेजे अटैचमेंट स्वीकार करता है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "The next receiver sees the forwarding server's IP, which may not appear in the original SPF policy.",
+            "अगले प्राप्तकर्ता को फ़ॉरवर्डिंग सर्वर का IP दिखता है, जो मूल SPF नीति में शामिल नहीं हो सकता।"
+          ],
+          "source": "https://support.google.com/mail/answer/175365"
+        },
+        {
+          "q": [
+            "What domain does DMARC alignment compare authenticated domains against?",
+            "DMARC का डोमेन मिलान प्रमाणित डोमेन की तुलना किससे करता है?"
+          ],
+          "o": [
+            [
+              "The domain in the visible From header",
+              "दिखने वाले From हेडर का डोमेन"
+            ],
+            [
+              "The recipient's company domain",
+              "प्राप्तकर्ता की कंपनी का डोमेन"
+            ],
+            [
+              "The linked website with the longest name",
+              "सबसे लंबे नाम वाली लिंक की वेबसाइट"
+            ],
+            [
+              "The first attachment's filename extension",
+              "पहले अटैचमेंट के फ़ाइल नाम का एक्सटेंशन"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "DMARC ties authentication to the author domain presented in From.",
+            "DMARC प्रमाणीकरण को From में दिखाए गए लेखक के डोमेन से जोड़ता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc9989"
+        },
+        {
+          "q": [
+            "If SPF fails but a valid DKIM signature aligns with the author domain, can DMARC pass?",
+            "SPF विफल हो लेकिन वैध DKIM हस्ताक्षर का डोमेन लेखक के डोमेन से मेल खाए, तो क्या DMARC पास हो सकता है?"
+          ],
+          "o": [
+            [
+              "No, both SPF and DKIM must always pass",
+              "नहीं, SPF और DKIM दोनों का पास होना हमेशा ज़रूरी है"
+            ],
+            [
+              "Only if there is no From header",
+              "केवल जब From हेडर न हो"
+            ],
+            [
+              "Only if the sender uses the recipient's domain",
+              "केवल जब भेजने वाला प्राप्तकर्ता के डोमेन का उपयोग करे"
+            ],
+            [
+              "Yes, aligned DKIM can satisfy DMARC on its own",
+              "हाँ, मेल खाने वाला DKIM अकेले भी DMARC की शर्त पूरी कर सकता है"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "One passing authentication method with appropriate alignment can satisfy DMARC.",
+            "सही डोमेन मिलान के साथ प्रमाणीकरण का एक सफल तरीका भी DMARC की शर्त पूरी कर सकता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc9989"
+        },
+        {
+          "q": [
+            "What does strict DMARC identifier alignment require?",
+            "सख्त DMARC पहचानकर्ता मिलान में क्या ज़रूरी है?"
+          ],
+          "o": [
+            [
+              "The same first letter in each domain",
+              "दोनों डोमेन का पहला अक्षर एक हो"
+            ],
+            [
+              "Both domains have at least two subdomains",
+              "दोनों डोमेन के कम से कम दो सबडोमेन हों"
+            ],
+            [
+              "An exact match of the domains being compared",
+              "तुलना किए जा रहे डोमेन बिल्कुल एक जैसे हों"
+            ],
+            [
+              "Both domains use the same email display name",
+              "दोनों डोमेन का ईमेल में दिखाई देने वाला नाम एक हो"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Strict mode compares the full domain names for equality.",
+            "सख्त मोड पूरे डोमेन नामों की समानता की जाँच करता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc9989"
+        },
+        {
+          "q": [
+            "What does p=none request when a message fails DMARC?",
+            "संदेश DMARC में विफल हो तो p=none क्या अनुरोध करता है?"
+          ],
+          "o": [
+            [
+              "Reject all failing messages at once",
+              "सभी विफल संदेश तुरंत अस्वीकार करें"
+            ],
+            [
+              "No specific message disposition based on that DMARC policy",
+              "उस DMARC नीति के आधार पर संदेश के लिए कोई खास कार्रवाई नहीं"
+            ],
+            [
+              "Always deliver to the inbox regardless of other filters",
+              "दूसरे फ़िल्टर की परवाह किए बिना हमेशा इनबॉक्स में डालें"
+            ],
+            [
+              "Disable SPF validation for the domain",
+              "डोमेन के लिए SPF जाँच बंद करें"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "A none policy does not request quarantine or rejection. Other receiver checks still apply.",
+            "none नीति क्वारंटीन या अस्वीकार करने को नहीं कहती। प्राप्तकर्ता की दूसरी जाँचें फिर भी लागू होती हैं।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc9989"
+        },
+        {
+          "q": [
+            "Which DMARC policy asks the receiver to treat failing mail as suspicious, for example by placing it in spam?",
+            "कौन-सी DMARC नीति विफल मेल को संदिग्ध मानने के लिए कहती है, जैसे उसे स्पैम में रखना?"
+          ],
+          "o": [
+            [
+              "quarantine",
+              "quarantine, अलग रखना"
+            ],
+            [
+              "none",
+              "none, खास कार्रवाई नहीं"
+            ],
+            [
+              "reject",
+              "reject, अस्वीकार करना"
+            ],
+            [
+              "relaxed",
+              "relaxed, ढीला मिलान"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Quarantine signals that failing mail should receive suspicious handling.",
+            "quarantine संकेत देता है कि विफल मेल को संदिग्ध के रूप में संभाला जाए।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc9989"
+        },
+        {
+          "q": [
+            "Which DMARC tag can specify a separate policy for existing subdomains when the parent policy applies?",
+            "मूल डोमेन की नीति लागू होने पर मौजूदा सबडोमेन के लिए अलग नीति कौन-सा DMARC टैग तय कर सकता है?"
+          ],
+          "o": [
+            [
+              "rua",
+              "rua टैग"
+            ],
+            [
+              "adkim",
+              "adkim टैग"
+            ],
+            [
+              "v",
+              "v टैग"
+            ],
+            [
+              "sp",
+              "sp टैग"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The sp tag can set the policy for existing subdomains subject to the parent record.",
+            "sp टैग मूल रिकॉर्ड के दायरे में आने वाले मौजूदा सबडोमेन की नीति तय कर सकता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc9989"
+        },
+        {
+          "q": [
+            "Which DMARC tag requests aggregate reports at a specified reporting destination?",
+            "कौन-सा DMARC टैग तय पते पर समेकित रिपोर्ट भेजने का अनुरोध करता है?"
+          ],
+          "o": [
+            [
+              "aspf",
+              "aspf टैग"
+            ],
+            [
+              "sp",
+              "sp टैग"
+            ],
+            [
+              "rua",
+              "rua टैग"
+            ],
+            [
+              "p",
+              "p टैग"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The rua tag lists destinations for aggregate feedback about DMARC results.",
+            "rua टैग DMARC परिणामों की समेकित रिपोर्ट के पते बताता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc9989"
+        }
+      ],
+      "pass": 15
+    },
+    {
+      "title": [
+        "iPhone Theft Protection and Safety Check",
+        "iPhone की चोरी से सुरक्षा और Safety Check"
+      ],
+      "questions": [
+        {
+          "q": [
+            "What threat is Apple's Stolen Device Protection specifically designed to address?",
+            "Apple की Stolen Device Protection खास तौर पर किस खतरे से बचाती है?"
+          ],
+          "o": [
+            [
+              "Your charger stops supplying power",
+              "चार्जर बिजली देना बंद कर दे"
+            ],
+            [
+              "A website slows down during an update",
+              "अपडेट के दौरान वेबसाइट धीमी हो जाए"
+            ],
+            [
+              "Someone steals your iPhone and knows its passcode",
+              "कोई आपका iPhone चुरा ले और उसका पासकोड जानता हो"
+            ],
+            [
+              "Your mobile carrier changes its logo",
+              "मोबाइल कंपनी अपना लोगो बदल दे"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Extra checks protect sensitive settings even if a thief knows the device passcode.",
+            "अतिरिक्त जाँच संवेदनशील सेटिंग बचाती है, भले ही चोर को डिवाइस का पासकोड पता हो।"
+          ],
+          "source": "https://support.apple.com/en-in/120340"
+        },
+        {
+          "q": [
+            "What does the iPhone's Stolen Device Protection Security Delay normally require for a sensitive change when it applies?",
+            "संवेदनशील बदलाव पर iPhone की Stolen Device Protection की Security Delay लागू हो तो सामान्यतः क्या करना होता है?"
+          ],
+          "o": [
+            [
+              "Two passcode attempts without waiting",
+              "बिना इंतज़ार दो बार पासकोड देना"
+            ],
+            [
+              "Biometric authentication, an hour wait and another biometric check",
+              "बायोमेट्रिक जाँच, एक घंटे का इंतज़ार और फिर बायोमेट्रिक जाँच"
+            ],
+            [
+              "A single check of the billing address",
+              "बिलिंग पते की एक बार जाँच"
+            ],
+            [
+              "An Apple Wallet payment",
+              "Apple Wallet से भुगतान"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Certain changes require two successful biometric checks separated by a delay.",
+            "कुछ बदलावों में तय इंतज़ार के अंतर पर दो सफल बायोमेट्रिक जाँच होती हैं।"
+          ],
+          "source": "https://support.apple.com/en-in/120340"
+        },
+        {
+          "q": [
+            "Which option applies Stolen Device Protection's additional checks even at familiar locations?",
+            "कौन-सा विकल्प परिचित जगह पर भी Stolen Device Protection की अतिरिक्त जाँच लागू करता है?"
+          ],
+          "o": [
+            [
+              "Always",
+              "हमेशा"
+            ],
+            [
+              "Away from Familiar Locations",
+              "परिचित जगहों से दूर"
+            ],
+            [
+              "Lost Mode",
+              "लॉस्ट मोड"
+            ],
+            [
+              "Emergency Reset",
+              "आपातकालीन रीसेट"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Always applies the additional checks regardless of location.",
+            "हमेशा वाला विकल्प जगह चाहे जो हो, अतिरिक्त जाँच लागू करता है।"
+          ],
+          "source": "https://support.apple.com/en-in/120340"
+        },
+        {
+          "q": [
+            "When Apple requires Face ID or Touch ID without a fallback for a Stolen Device Protection action, can you substitute the device passcode?",
+            "Stolen Device Protection किसी कार्रवाई में बिना दूसरे विकल्प Face ID या Touch ID माँगे तो क्या डिवाइस पासकोड दे सकते हैं?"
+          ],
+          "o": [
+            [
+              "Yes, by entering the passcode twice",
+              "हाँ, पासकोड दो बार देकर"
+            ],
+            [
+              "Yes, by entering the SIM PIN instead",
+              "हाँ, SIM PIN देकर"
+            ],
+            [
+              "Yes, by waiting for Auto-Lock",
+              "हाँ, Auto-Lock होने तक इंतज़ार करके"
+            ],
+            [
+              "No, that step requires biometrics",
+              "नहीं, उस चरण में बायोमेट्रिक जाँच चाहिए"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "For these protected actions, a device passcode cannot replace the required biometric check.",
+            "ऐसी सुरक्षित कार्रवाइयों में डिवाइस पासकोड ज़रूरी बायोमेट्रिक जाँच की जगह नहीं ले सकता।"
+          ],
+          "source": "https://support.apple.com/en-in/120340"
+        },
+        {
+          "q": [
+            "Which account security setting is required to use Stolen Device Protection?",
+            "Stolen Device Protection इस्तेमाल करने के लिए खाते की कौन-सी सुरक्षा सेटिंग चाहिए?"
+          ],
+          "o": [
+            [
+              "Email forwarding for the Apple Account",
+              "Apple खाते के लिए ईमेल फ़ॉरवर्डिंग"
+            ],
+            [
+              "A public Apple Account recovery email",
+              "सार्वजनिक Apple खाता रिकवरी ईमेल"
+            ],
+            [
+              "Two-factor authentication for the Apple Account",
+              "Apple खाते पर दो-कारक प्रमाणीकरण"
+            ],
+            [
+              "An app-specific password for every Apple app",
+              "हर Apple ऐप के लिए अलग ऐप पासवर्ड"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Apple requires account two-factor authentication before turning on this device protection.",
+            "यह सुरक्षा चालू करने से पहले Apple खाते पर दो-कारक प्रमाणीकरण होना चाहिए।"
+          ],
+          "source": "https://support.apple.com/en-in/120340"
+        },
+        {
+          "q": [
+            "What happens if you try to turn off Find My while Stolen Device Protection is enabled?",
+            "Stolen Device Protection चालू रहते हुए Find My बंद करने की कोशिश करें तो क्या होगा?"
+          ],
+          "o": [
+            [
+              "Both settings turn off automatically",
+              "दोनों सेटिंग अपने आप बंद हो जाती हैं"
+            ],
+            [
+              "Find My cannot be turned off while the protection is enabled",
+              "यह सुरक्षा चालू रहते Find My बंद नहीं किया जा सकता"
+            ],
+            [
+              "Only the device language changes",
+              "केवल डिवाइस की भाषा बदलती है"
+            ],
+            [
+              "The account deletes all saved passwords",
+              "खाता सभी सहेजे पासवर्ड मिटाता है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Find My must stay on while Stolen Device Protection is enabled.",
+            "Stolen Device Protection चालू रहने पर Find My चालू रहना चाहिए।"
+          ],
+          "source": "https://support.apple.com/en-in/120340"
+        },
+        {
+          "q": [
+            "You plan to rely on Stolen Device Protection if your iPhone is stolen. When must you enable it?",
+            "iPhone चोरी होने पर Stolen Device Protection का लाभ लेना है। इसे कब चालू करना चाहिए?"
+          ],
+          "o": [
+            [
+              "Before the iPhone is lost or stolen",
+              "iPhone खोने या चोरी होने से पहले"
+            ],
+            [
+              "Only after the first theft alert",
+              "चोरी का पहला अलर्ट आने के बाद ही"
+            ],
+            [
+              "After the thief changes the device passcode",
+              "चोर द्वारा डिवाइस पासकोड बदलने के बाद"
+            ],
+            [
+              "Only when submitting a replacement claim",
+              "केवल नया डिवाइस पाने का दावा भेजते समय"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The feature must already be active before the loss happens.",
+            "डिवाइस खोने से पहले यह सुविधा सक्रिय होनी चाहिए।"
+          ],
+          "source": "https://support.apple.com/en-in/120340"
+        },
+        {
+          "q": [
+            "What can happen to the Stolen Device Protection setting when you restore a replacement iPhone from iCloud Backup?",
+            "iCloud बैकअप से नया iPhone बहाल करने पर Stolen Device Protection सेटिंग का क्या हो सकता है?"
+          ],
+          "o": [
+            [
+              "It is always disabled permanently",
+              "यह हमेशा के लिए बंद हो जाती है"
+            ],
+            [
+              "It becomes a separate account password",
+              "यह खाते का अलग पासवर्ड बन जाती है"
+            ],
+            [
+              "It automatically deletes the backup",
+              "यह अपने आप बैकअप मिटाती है"
+            ],
+            [
+              "It can be restored along with other device settings",
+              "यह दूसरी डिवाइस सेटिंग के साथ बहाल हो सकती है"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Apple restores the setting with device settings, though familiar locations may take time to be recognized.",
+            "Apple इसे डिवाइस सेटिंग के साथ बहाल करता है, हालाँकि परिचित जगहों की पहचान में समय लग सकता है।"
+          ],
+          "source": "https://support.apple.com/en-in/120340"
+        },
+        {
+          "q": [
+            "Which existing setup is needed to mark an iPhone as lost using Find My?",
+            "Find My से iPhone को खोया हुआ बताने के लिए कौन-सी सेटिंग पहले से चाहिए?"
+          ],
+          "o": [
+            [
+              "A new text message plan bought after the loss",
+              "खोने के बाद नया SMS प्लान खरीदा हो"
+            ],
+            [
+              "An image of the Apple logo on the lock screen",
+              "लॉक स्क्रीन पर Apple लोगो की तस्वीर हो"
+            ],
+            [
+              "Find My enabled before the phone went missing",
+              "फ़ोन खोने से पहले Find My चालू हो"
+            ],
+            [
+              "A credit freeze on the owner's report",
+              "मालिक की क्रेडिट रिपोर्ट पर फ़्रीज़ लगा हो"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Find My needs to be set up before a missing device can be marked as lost.",
+            "खोए डिवाइस को मार्क करने के लिए Find My पहले सेट होना चाहिए।"
+          ],
+          "source": "https://support.apple.com/en-in/guide/iphone/-iph7cc193cfc/ios"
+        },
+        {
+          "q": [
+            "What can Lost Mode display to someone who finds the device?",
+            "डिवाइस पाने वाले व्यक्ति को Lost Mode क्या दिखा सकता है?"
+          ],
+          "o": [
+            [
+              "A list of your account passwords",
+              "आपके खाते के पासवर्ड की सूची"
+            ],
+            [
+              "A message with contact details you choose",
+              "आपके चुने संपर्क विवरण वाला संदेश"
+            ],
+            [
+              "Your recent bank transactions",
+              "आपके हाल के बैंक लेनदेन"
+            ],
+            [
+              "Your private photo library",
+              "आपकी निजी फ़ोटो लाइब्रेरी"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "A custom message can tell a finder how to contact you without unlocking the device.",
+            "कस्टम संदेश डिवाइस खोले बिना उसे पाने वाले को संपर्क का तरीका बता सकता है।"
+          ],
+          "source": "https://support.apple.com/en-in/guide/iphone/-iph7cc193cfc/ios"
+        },
+        {
+          "q": [
+            "What can happen to payment cards on an eligible iPhone when it is marked as lost?",
+            "योग्य iPhone को खोया हुआ मार्क करने पर उसके पेमेंट कार्ड का क्या हो सकता है?"
+          ],
+          "o": [
+            [
+              "The cards are suspended on the device",
+              "डिवाइस पर कार्ड निलंबित हो जाते हैं"
+            ],
+            [
+              "The cards become usable without unlocking",
+              "बिना अनलॉक किए कार्ड इस्तेमाल हो जाते हैं"
+            ],
+            [
+              "The cards are transferred to the next caller",
+              "कार्ड अगले कॉलर को भेज दिए जाते हैं"
+            ],
+            [
+              "The cards are shown in the lost message",
+              "खोने वाले संदेश में कार्ड दिखाए जाते हैं"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Lost Mode suspends payment cards and some other services on applicable devices.",
+            "Lost Mode लागू डिवाइस पर पेमेंट कार्ड और कुछ दूसरी सेवाएँ निलंबित करता है।"
+          ],
+          "source": "https://support.apple.com/en-in/guide/iphone/-iph7cc193cfc/ios"
+        },
+        {
+          "q": [
+            "If a missing iPhone is offline when you request a remote erase, when does the erase begin?",
+            "खोया iPhone रिमोट इरेज़ का अनुरोध करते समय ऑफ़लाइन है। डेटा मिटना कब शुरू होता है?"
+          ],
+          "o": [
+            [
+              "Immediately even without a connection",
+              "बिना कनेक्शन भी तुरंत"
+            ],
+            [
+              "Only after you cancel the request",
+              "केवल अनुरोध रद्द करने के बाद"
+            ],
+            [
+              "Only if you change your Apple Account name",
+              "केवल Apple खाते का नाम बदलने पर"
+            ],
+            [
+              "The next time it comes online",
+              "अगली बार जब वह ऑनलाइन हो"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "An offline device starts the requested erase when it next connects.",
+            "ऑफ़लाइन डिवाइस अगली बार कनेक्ट होने पर माँगी गई मिटाने की प्रक्रिया शुरू करता है।"
+          ],
+          "source": "https://support.apple.com/en-in/101593"
+        },
+        {
+          "q": [
+            "Why keep a stolen iPhone in your Find My list even after a remote erase?",
+            "रिमोट इरेज़ करने के बाद भी चोरी हुए iPhone को Find My सूची में क्यों रखें?"
+          ],
+          "o": [
+            [
+              "Keeping it restores all deleted data automatically",
+              "रखने से मिटा डेटा अपने आप लौट आएगा"
+            ],
+            [
+              "The list cannot hold an erased device",
+              "सूची मिटाया गया डिवाइस रख ही नहीं सकती"
+            ],
+            [
+              "Removing it would remove Activation Lock",
+              "सूची से हटाने पर Activation Lock हट जाएगा"
+            ],
+            [
+              "Removing it blocks the device from ever being sold",
+              "हटाने से डिवाइस आगे कभी बेचा नहीं जा सकेगा"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Keeping it in Find My retains Activation Lock, which makes unauthorized reuse harder.",
+            "Find My में रखने से Activation Lock बना रहता है और बिना अनुमति दोबारा इस्तेमाल करना कठिन होता है।"
+          ],
+          "source": "https://support.apple.com/en-in/101593"
+        },
+        {
+          "q": [
+            "Why reserve remote erase for when other recovery options have been tried?",
+            "दूसरे रिकवरी विकल्प आज़माने के बाद ही रिमोट इरेज़ क्यों इस्तेमाल करें?"
+          ],
+          "o": [
+            [
+              "Lost Mode cannot work before remote erase",
+              "रिमोट इरेज़ से पहले Lost Mode काम नहीं कर सकता"
+            ],
+            [
+              "Erasing the device cannot be undone",
+              "डिवाइस का डेटा मिटाने की कार्रवाई वापस नहीं हो सकती"
+            ],
+            [
+              "Remote erase increases local storage capacity",
+              "रिमोट इरेज़ से स्थानीय स्टोरेज की क्षमता बढ़ती है"
+            ],
+            [
+              "Every erase request reveals your password",
+              "हर इरेज़ अनुरोध आपका पासवर्ड उजागर करता है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Remote erase is irreversible, so try to locate and secure the device first when practical.",
+            "रिमोट इरेज़ वापस नहीं हो सकता, इसलिए संभव हो तो पहले डिवाइस ढूँढकर सुरक्षित करने की कोशिश करें।"
+          ],
+          "source": "https://support.apple.com/en-in/101593"
+        },
+        {
+          "q": [
+            "Where is the Safety Check feature located on iPhone?",
+            "iPhone पर Safety Check सुविधा कहाँ मिलती है?"
+          ],
+          "o": [
+            [
+              "Settings, then Privacy & Security",
+              "Settings में Privacy & Security"
+            ],
+            [
+              "Settings, then Wallpaper",
+              "Settings में Wallpaper"
+            ],
+            [
+              "The Phone app's keypad",
+              "Phone ऐप का कीपैड"
+            ],
+            [
+              "Safari's bookmarks library",
+              "Safari की बुकमार्क सूची"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Apple places Safety Check in the iPhone privacy and security settings.",
+            "Apple ने Safety Check iPhone की गोपनीयता और सुरक्षा सेटिंग में रखा है।"
+          ],
+          "source": "https://support.apple.com/en-in/guide/personal-safety/ips2aad835e1/web"
+        },
+        {
+          "q": [
+            "Which Safety Check option is intended for quickly stopping sharing in an emergency?",
+            "आपात स्थिति में शेयरिंग जल्दी रोकने के लिए Safety Check का कौन-सा विकल्प है?"
+          ],
+          "o": [
+            [
+              "Manage Sharing & Access",
+              "शेयरिंग और पहुँच प्रबंधित करें"
+            ],
+            [
+              "Reset Network Settings",
+              "नेटवर्क सेटिंग रीसेट करें"
+            ],
+            [
+              "Auto-Lock",
+              "ऑटो लॉक"
+            ],
+            [
+              "Emergency Reset",
+              "आपातकालीन रीसेट"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Emergency Reset is intended for quickly stopping sharing covered by Safety Check.",
+            "आपातकालीन रीसेट का उद्देश्य Safety Check के दायरे वाली शेयरिंग जल्दी रोकना है।"
+          ],
+          "source": "https://support.apple.com/en-in/guide/personal-safety/ips2aad835e1/web"
+        },
+        {
+          "q": [
+            "Which Safety Check option lets you review individual people and apps before making selective changes?",
+            "कौन-सा Safety Check विकल्प चुनिंदा बदलाव करने से पहले अलग-अलग लोगों और ऐप की समीक्षा करने देता है?"
+          ],
+          "o": [
+            [
+              "Emergency Reset",
+              "आपातकालीन रीसेट"
+            ],
+            [
+              "Erase All Content and Settings",
+              "सारी सामग्री और सेटिंग मिटाएँ"
+            ],
+            [
+              "Manage Sharing & Access",
+              "शेयरिंग और पहुँच प्रबंधित करें"
+            ],
+            [
+              "Send Last Location",
+              "अंतिम लोकेशन भेजें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Manage Sharing & Access provides a guided review of who and what can access shared information.",
+            "शेयरिंग और पहुँच प्रबंधन दिखाता है कि साझा जानकारी किस व्यक्ति या ऐप को उपलब्ध है।"
+          ],
+          "source": "https://support.apple.com/en-in/guide/personal-safety/ips2aad835e1/web"
+        },
+        {
+          "q": [
+            "Can Safety Check review every sharing setting in your social media accounts?",
+            "क्या Safety Check आपके सोशल मीडिया खातों की हर शेयरिंग सेटिंग देख सकता है?"
+          ],
+          "o": [
+            [
+              "Yes, it reviews every setting on every connected service",
+              "हाँ, यह हर जुड़ी सेवा की हर सेटिंग देखता है"
+            ],
+            [
+              "No, check external accounts separately",
+              "नहीं, बाहरी खातों को अलग से जाँचें"
+            ],
+            [
+              "Only if your iPhone is in Lost Mode",
+              "केवल जब iPhone Lost Mode में हो"
+            ],
+            [
+              "Only while a remote erase is pending",
+              "केवल जब रिमोट इरेज़ बाकी हो"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Apple identifies social media sharing as outside the scope of what Safety Check can review or change.",
+            "Apple के अनुसार सोशल मीडिया शेयरिंग Safety Check की समीक्षा या बदलाव के दायरे से बाहर है।"
+          ],
+          "source": "https://support.apple.com/en-in/guide/personal-safety/ips2aad835e1/web"
+        },
+        {
+          "q": [
+            "After stopping sharing with someone using Safety Check, how can you share the same information with them again if you choose?",
+            "Safety Check से किसी व्यक्ति के साथ शेयरिंग रोकने के बाद चाहें तो वही जानकारी उसके साथ फिर कैसे साझा करें?"
+          ],
+          "o": [
+            [
+              "Open the relevant app or service and share the information again",
+              "संबंधित ऐप या सेवा खोलकर जानकारी फिर साझा करें"
+            ],
+            [
+              "Wait until sharing restarts automatically overnight",
+              "रात में शेयरिंग अपने आप चालू होने तक रुकें"
+            ],
+            [
+              "Turn off every device passcode",
+              "हर डिवाइस का पासकोड बंद करें"
+            ],
+            [
+              "Erase the device's backup",
+              "डिवाइस का बैकअप मिटाएँ"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Sharing can be restarted through the app or service where the information was originally shared.",
+            "जिस ऐप या सेवा से जानकारी साझा हुई थी, वहीं से शेयरिंग फिर शुरू की जा सकती है।"
+          ],
+          "source": "https://support.apple.com/en-in/guide/personal-safety/ips2aad835e1/web"
+        },
+        {
+          "q": [
+            "Which Settings section contains the Stolen Device Protection control on an iPhone with Face ID?",
+            "Face ID वाले iPhone में Stolen Device Protection का विकल्प Settings के किस हिस्से में मिलता है?"
+          ],
+          "o": [
+            [
+              "Privacy & Security, then Safety Check",
+              "Privacy & Security में Safety Check"
+            ],
+            [
+              "Accessibility, then VoiceOver",
+              "Accessibility में VoiceOver"
+            ],
+            [
+              "Display & Brightness",
+              "डिस्प्ले और ब्राइटनेस"
+            ],
+            [
+              "Face ID & Passcode",
+              "Face ID और पासकोड"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "On Face ID models, this theft-protection setting is under Face ID & Passcode.",
+            "Face ID वाले मॉडल में चोरी से सुरक्षा की यह सेटिंग Face ID और पासकोड के तहत है।"
+          ],
+          "source": "https://support.apple.com/en-in/120340"
+        }
+      ],
+      "pass": 15
     }
   ]
 }
