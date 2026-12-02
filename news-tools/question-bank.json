@@ -8466,6 +8466,1833 @@
         }
       ],
       "pass": 15
+    },
+    {
+      "title": [
+        "DNS Security and Protective DNS",
+        "DNS सुरक्षा और Protective DNS"
+      ],
+      "questions": [
+        {
+          "q": [
+            "Which property does DNSSEC add to DNS records?",
+            "DNSSEC DNS रिकॉर्ड में कौन-सी सुरक्षा जोड़ता है?"
+          ],
+          "o": [
+            [
+              "Private browsing history",
+              "निजी ब्राउज़िंग हिस्ट्री"
+            ],
+            [
+              "Password recovery",
+              "पासवर्ड रिकवरी"
+            ],
+            [
+              "Automatic web content encryption",
+              "वेब सामग्री का स्वचालित एन्क्रिप्शन"
+            ],
+            [
+              "Proof of data origin and integrity",
+              "डेटा के स्रोत और अखंडता का प्रमाण"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Signatures let a validating resolver check where DNS data came from and whether it changed.",
+            "हस्ताक्षर से रिज़ॉल्वर DNS डेटा का स्रोत और उसमें बदलाव की जाँच कर सकता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc4033"
+        },
+        {
+          "q": [
+            "Does DNSSEC itself encrypt the domain names in your DNS queries?",
+            "क्या DNSSEC खुद DNS क्वेरी में दिए डोमेन नाम एन्क्रिप्ट करता है?"
+          ],
+          "o": [
+            [
+              "Yes, whenever a zone contains signatures",
+              "हाँ, जब भी ज़ोन में हस्ताक्षर हों"
+            ],
+            [
+              "Yes, but only for IPv4",
+              "हाँ, लेकिन केवल IPv4 के लिए"
+            ],
+            [
+              "No, query confidentiality requires a separate mechanism",
+              "नहीं, क्वेरी गोपनीय रखने के लिए अलग तरीका चाहिए"
+            ],
+            [
+              "Yes, when the record is a TXT record",
+              "हाँ, जब रिकॉर्ड TXT हो"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "DNSSEC authenticates data. Encrypted DNS transports address query confidentiality.",
+            "DNSSEC डेटा प्रमाणित करता है। एन्क्रिप्टेड DNS ट्रांसपोर्ट क्वेरी की गोपनीयता संभालते हैं।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc4033"
+        },
+        {
+          "q": [
+            "Which DNSSEC record contains the signature for a set of DNS records?",
+            "DNS रिकॉर्ड के एक समूह का हस्ताक्षर कौन-सा DNSSEC रिकॉर्ड रखता है?"
+          ],
+          "o": [
+            [
+              "DNSKEY",
+              "DNSKEY कुंजी रिकॉर्ड"
+            ],
+            [
+              "RRSIG",
+              "RRSIG हस्ताक्षर रिकॉर्ड"
+            ],
+            [
+              "DS",
+              "DS डेलीगेशन रिकॉर्ड"
+            ],
+            [
+              "MX",
+              "MX मेल सर्वर रिकॉर्ड"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "The RRSIG carries a signature associated with the record set it covers.",
+            "RRSIG उस रिकॉर्ड समूह का हस्ताक्षर रखता है जिस पर वह लागू होता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc4033"
+        },
+        {
+          "q": [
+            "Where is a zone's public DNSSEC verification key published?",
+            "ज़ोन की सार्वजनिक DNSSEC सत्यापन कुंजी कहाँ प्रकाशित होती है?"
+          ],
+          "o": [
+            [
+              "A DNSKEY record",
+              "DNSKEY रिकॉर्ड में"
+            ],
+            [
+              "An MX record",
+              "MX रिकॉर्ड में"
+            ],
+            [
+              "A browser's private browsing cache",
+              "ब्राउज़र के निजी ब्राउज़िंग कैश में"
+            ],
+            [
+              "The visitor's Wi-Fi password",
+              "विज़िटर के Wi-Fi पासवर्ड में"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Validating resolvers use public keys published in DNSKEY records to verify signatures.",
+            "रिज़ॉल्वर हस्ताक्षर जाँचने के लिए DNSKEY में प्रकाशित सार्वजनिक कुंजियाँ उपयोग करते हैं।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc4033"
+        },
+        {
+          "q": [
+            "What is the purpose of a Delegation Signer record in a parent DNS zone?",
+            "मूल DNS ज़ोन में Delegation Signer रिकॉर्ड का उद्देश्य क्या है?"
+          ],
+          "o": [
+            [
+              "Store the child's website password",
+              "चाइल्ड वेबसाइट का पासवर्ड रखना"
+            ],
+            [
+              "List the child's email subscribers",
+              "चाइल्ड के ईमेल सब्सक्राइबर की सूची रखना"
+            ],
+            [
+              "Force all clients onto the same browser",
+              "सभी क्लाइंट को एक ही ब्राउज़र इस्तेमाल कराना"
+            ],
+            [
+              "Link the parent's chain of trust to the child zone's key",
+              "मूल ज़ोन की भरोसे की शृंखला को चाइल्ड ज़ोन की कुंजी से जोड़ना"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The DS record identifies a child DNSKEY using a digest, connecting parent and child validation.",
+            "DS रिकॉर्ड डाइजेस्ट से चाइल्ड DNSKEY की पहचान करता है और दोनों ज़ोन का सत्यापन जोड़ता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc4033"
+        },
+        {
+          "q": [
+            "What does authenticated denial of existence let a DNSSEC validator verify?",
+            "प्रमाणित अनुपस्थिति DNSSEC वैलिडेटर को क्या जाँचने देती है?"
+          ],
+          "o": [
+            [
+              "That the whole internet is offline",
+              "कि पूरा इंटरनेट बंद है"
+            ],
+            [
+              "That every hostname has a website",
+              "कि हर होस्टनेम की वेबसाइट है"
+            ],
+            [
+              "That particular DNS data does not exist in the signed zone",
+              "कि खास DNS डेटा हस्ताक्षरित ज़ोन में मौजूद नहीं है"
+            ],
+            [
+              "That the DNS operator deleted its passwords",
+              "कि DNS ऑपरेटर ने पासवर्ड मिटा दिए"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "DNSSEC can authenticate evidence that a requested name or record does not exist.",
+            "DNSSEC ऐसे प्रमाण सत्यापित कर सकता है जो बताते हैं कि माँगा गया नाम या रिकॉर्ड मौजूद नहीं है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc4033"
+        },
+        {
+          "q": [
+            "What does the AD bit in a validating resolver's response indicate about DNS data?",
+            "वैलिडेटिंग रिज़ॉल्वर के जवाब में AD बिट DNS डेटा के बारे में क्या बताती है?"
+          ],
+          "o": [
+            [
+              "The data is compressed using HTTPS",
+              "डेटा HTTPS से कम्प्रेस है"
+            ],
+            [
+              "The resolver indicates the relevant DNS data is authentic",
+              "रिज़ॉल्वर संबंधित DNS डेटा को प्रमाणित बताता है"
+            ],
+            [
+              "The browser removed all advertisements",
+              "ब्राउज़र ने सभी विज्ञापन हटा दिए"
+            ],
+            [
+              "The response is limited to email addresses",
+              "जवाब केवल ईमेल पतों तक सीमित है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "AD means Authenticated Data. Trust in the flag depends on trusting the resolver and the path to it.",
+            "AD का मतलब प्रमाणित डेटा है। इस संकेत पर भरोसा रिज़ॉल्वर और उस तक कनेक्शन पर भरोसे पर निर्भर है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc4033"
+        },
+        {
+          "q": [
+            "What does a security-aware resolver signal by setting the DNSSEC OK bit in a query?",
+            "क्वेरी में DNSSEC OK बिट सेट करने पर सुरक्षा समझने वाला रिज़ॉल्वर क्या संकेत देता है?"
+          ],
+          "o": [
+            [
+              "It wants to receive DNSSEC records in the response",
+              "वह जवाब में DNSSEC रिकॉर्ड पाना चाहता है"
+            ],
+            [
+              "It knows the website owner personally",
+              "वह वेबसाइट मालिक को व्यक्तिगत रूप से जानता है"
+            ],
+            [
+              "It requests mail delivery confirmation",
+              "वह मेल पहुँचने की पुष्टि माँगता है"
+            ],
+            [
+              "It has disabled every DNS check",
+              "उसने हर DNS जाँच बंद कर दी है"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The DNSSEC OK bit signals willingness to receive DNSSEC resource records.",
+            "DNSSEC OK बिट बताती है कि रिज़ॉल्वर DNSSEC संसाधन रिकॉर्ड लेना चाहता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc4033"
+        },
+        {
+          "q": [
+            "Where does a validating resolver start its DNSSEC chain of trust?",
+            "वैलिडेटिंग रिज़ॉल्वर DNSSEC की भरोसे की शृंखला कहाँ से शुरू करता है?"
+          ],
+          "o": [
+            [
+              "A random answer from another website",
+              "किसी दूसरी वेबसाइट का मनमाना जवाब"
+            ],
+            [
+              "The requesting user's profile image",
+              "अनुरोध करने वाले यूज़र की प्रोफ़ाइल तस्वीर"
+            ],
+            [
+              "The cache's newest unsigned record",
+              "कैश का सबसे नया बिना हस्ताक्षर का रिकॉर्ड"
+            ],
+            [
+              "A configured trust anchor",
+              "कॉन्फ़िगर किया गया ट्रस्ट एंकर"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "A trust anchor supplies a starting point for validating signatures and delegations.",
+            "ट्रस्ट एंकर हस्ताक्षर और डेलीगेशन का सत्यापन शुरू करने का आधार देता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc4033"
+        },
+        {
+          "q": [
+            "Can a DNSSEC-validated domain still host harmful content?",
+            "क्या DNSSEC से सत्यापित डोमेन फिर भी हानिकारक सामग्री होस्ट कर सकता है?"
+          ],
+          "o": [
+            [
+              "No, signed records make every page safe",
+              "नहीं, हस्ताक्षरित रिकॉर्ड हर पेज सुरक्षित बनाते हैं"
+            ],
+            [
+              "Only if the domain has no public key",
+              "केवल अगर डोमेन की सार्वजनिक कुंजी नहीं है"
+            ],
+            [
+              "Yes, valid DNS data does not assess page content",
+              "हाँ, वैध DNS डेटा पेज की सामग्री की जाँच नहीं करता"
+            ],
+            [
+              "Only if the visitor uses a private window",
+              "केवल अगर विज़िटर निजी विंडो इस्तेमाल करे"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "DNSSEC establishes authenticity of DNS data, while page safety is a different concern.",
+            "DNSSEC DNS डेटा की प्रामाणिकता जाँचता है। पेज की सुरक्षा अलग विषय है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc4033"
+        },
+        {
+          "q": [
+            "What does DoT stand for in encrypted DNS transport?",
+            "एन्क्रिप्टेड DNS ट्रांसपोर्ट में DoT का पूरा नाम क्या है?"
+          ],
+          "o": [
+            [
+              "DNS over plain text",
+              "सादे टेक्स्ट के ऊपर DNS"
+            ],
+            [
+              "DNS over TLS",
+              "TLS के ऊपर DNS"
+            ],
+            [
+              "Domain ownership transfer",
+              "डोमेन का स्वामित्व स्थानांतरण"
+            ],
+            [
+              "Data origin tagging",
+              "डेटा स्रोत टैगिंग"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "DoT uses TLS to protect DNS traffic between the client and resolver.",
+            "DoT क्लाइंट और रिज़ॉल्वर के बीच DNS ट्रैफ़िक की सुरक्षा के लिए TLS इस्तेमाल करता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc7858"
+        },
+        {
+          "q": [
+            "What is the default TCP port for DNS over TLS under RFC 7858?",
+            "RFC 7858 के अनुसार DNS over TLS का डिफ़ॉल्ट TCP पोर्ट क्या है?"
+          ],
+          "o": [
+            [
+              "Port 853",
+              "पोर्ट 853"
+            ],
+            [
+              "Port 53",
+              "पोर्ट 53"
+            ],
+            [
+              "Port 25",
+              "पोर्ट 25"
+            ],
+            [
+              "Port 110",
+              "पोर्ट 110"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "DoT uses port 853 by default unless the client and server agree on a different suitable port.",
+            "क्लाइंट और सर्वर किसी दूसरे उपयुक्त पोर्ट पर सहमत न हों तो DoT डिफ़ॉल्ट रूप से पोर्ट 853 इस्तेमाल करता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc7858"
+        },
+        {
+          "q": [
+            "After connecting to a server on its DoT port, what does the client initiate before sending DNS messages?",
+            "सर्वर के DoT पोर्ट से जुड़ने के बाद DNS संदेश भेजने से पहले क्लाइंट क्या शुरू करता है?"
+          ],
+          "o": [
+            [
+              "An unencrypted DNS zone transfer",
+              "बिना एन्क्रिप्शन का DNS ज़ोन ट्रांसफ़र"
+            ],
+            [
+              "An email session",
+              "ईमेल सेशन"
+            ],
+            [
+              "A file-sharing login",
+              "फ़ाइल शेयरिंग लॉगिन"
+            ],
+            [
+              "A TLS handshake",
+              "TLS हैंडशेक"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The first protocol exchange on a DoT connection establishes TLS.",
+            "DoT कनेक्शन पर पहला प्रोटोकॉल आदान-प्रदान TLS स्थापित करता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc7858"
+        },
+        {
+          "q": [
+            "Should a DoT endpoint accept cleartext DNS messages on the port it uses for DoT?",
+            "क्या DoT एंडपॉइंट अपने DoT पोर्ट पर बिना एन्क्रिप्शन वाले DNS संदेश स्वीकार करे?"
+          ],
+          "o": [
+            [
+              "Yes, if the first TLS attempt fails",
+              "हाँ, अगर पहली TLS कोशिश विफल हो"
+            ],
+            [
+              "Yes, if the message is short",
+              "हाँ, अगर संदेश छोटा हो"
+            ],
+            [
+              "No, that port is reserved for encrypted DNS transport",
+              "नहीं, वह पोर्ट एन्क्रिप्टेड DNS ट्रांसपोर्ट के लिए है"
+            ],
+            [
+              "Yes, unless a TXT record is requested",
+              "हाँ, जब तक TXT रिकॉर्ड न माँगा जाए"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "RFC 7858 prohibits mixing cleartext DNS with DoT on the same designated port.",
+            "RFC 7858 एक ही तय पोर्ट पर बिना एन्क्रिप्शन वाला DNS और DoT मिलाने की अनुमति नहीं देता।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc7858"
+        },
+        {
+          "q": [
+            "Which protocol carries DNS messages in DoH?",
+            "DoH में DNS संदेश कौन-सा प्रोटोकॉल ले जाता है?"
+          ],
+          "o": [
+            [
+              "SMTP",
+              "SMTP प्रोटोकॉल"
+            ],
+            [
+              "HTTPS",
+              "HTTPS प्रोटोकॉल"
+            ],
+            [
+              "FTP",
+              "FTP प्रोटोकॉल"
+            ],
+            [
+              "SSH",
+              "SSH प्रोटोकॉल"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "DNS over HTTPS carries DNS queries and responses through HTTPS exchanges.",
+            "DNS over HTTPS क्वेरी और जवाब HTTPS के ज़रिए भेजता है।"
+          ],
+          "source": "https://datatracker.ietf.org/doc/html/rfc8484"
+        },
+        {
+          "q": [
+            "What does CISA's Protective DNS compare a request against to decide whether it matches a known threat?",
+            "ज्ञात खतरे से मेल देखने के लिए CISA की Protective DNS अनुरोध की तुलना किससे करती है?"
+          ],
+          "o": [
+            [
+              "Threat intelligence indicators",
+              "खतरों की जानकारी वाले संकेतकों से"
+            ],
+            [
+              "A directory of employee salaries",
+              "कर्मचारियों की वेतन सूची से"
+            ],
+            [
+              "An archive of printer settings",
+              "प्रिंटर सेटिंग के आर्काइव से"
+            ],
+            [
+              "The latest publicly traded stock prices",
+              "शेयरों के ताज़ा सार्वजनिक दाम से"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Protective DNS compares requests with threat indicators from feeds used by the service.",
+            "Protective DNS अपनी सेवा में इस्तेमाल स्रोतों के खतरा संकेतकों से अनुरोध का मिलान करती है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2024-08/Protective%20DNS%20FAQ%20-%20August%202024.pdf#page=2"
+        },
+        {
+          "q": [
+            "What can CISA's Protective DNS do when a requested domain matches a threat indicator?",
+            "अनुरोध किया डोमेन खतरे के संकेतक से मेल खाए तो CISA की Protective DNS क्या कर सकती है?"
+          ],
+          "o": [
+            [
+              "Reinstall the requesting device's operating system",
+              "अनुरोध करने वाले डिवाइस का ऑपरेटिंग सिस्टम फिर डाल सकती है"
+            ],
+            [
+              "Change the owner's Apple Account password",
+              "मालिक के Apple खाते का पासवर्ड बदल सकती है"
+            ],
+            [
+              "Physically disconnect every network cable",
+              "हर नेटवर्क केबल भौतिक रूप से अलग कर सकती है"
+            ],
+            [
+              "Block or redirect the DNS response and send an alert",
+              "DNS जवाब रोक या मोड़ सकती है और अलर्ट भेज सकती है"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Filtering the DNS response can prevent the expected destination from resolving and generate a signal for responders.",
+            "DNS जवाब फ़िल्टर करने से अपेक्षित गंतव्य का पता मिलने से रोका जा सकता है और प्रतिक्रिया टीम को सूचना मिलती है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2024-08/Protective%20DNS%20FAQ%20-%20August%202024.pdf#page=2"
+        },
+        {
+          "q": [
+            "What can a participating agency use Protective DNS log records for?",
+            "कोई सहभागी एजेंसी Protective DNS लॉग किस काम में ले सकती है?"
+          ],
+          "o": [
+            [
+              "Recovering all user passwords",
+              "सभी यूज़र पासवर्ड वापस पाने में"
+            ],
+            [
+              "Reconstructing every local document",
+              "हर स्थानीय दस्तावेज़ दोबारा बनाने में"
+            ],
+            [
+              "Investigating suspicious DNS activity",
+              "संदिग्ध DNS गतिविधि की जाँच में"
+            ],
+            [
+              "Authorizing payroll changes",
+              "वेतन बदलाव मंज़ूर करने में"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "DNS event logs provide evidence for analysis and can inform incident response.",
+            "DNS घटना लॉग विश्लेषण के लिए प्रमाण देते हैं और घटना प्रतिक्रिया में मदद कर सकते हैं।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2024-08/Protective%20DNS%20FAQ%20-%20August%202024.pdf#page=2"
+        },
+        {
+          "q": [
+            "Can agencies using CISA's Protective DNS configure their own policies in addition to its baseline protections?",
+            "क्या CISA की Protective DNS उपयोग करने वाली एजेंसियाँ उसकी मूल सुरक्षा के साथ अपनी नीतियाँ भी सेट कर सकती हैं?"
+          ],
+          "o": [
+            [
+              "No, agency settings cannot be changed",
+              "नहीं, एजेंसी सेटिंग बदली नहीं जा सकती"
+            ],
+            [
+              "Yes, the management application supports agency-specific policies",
+              "हाँ, प्रबंधन ऐप एजेंसी की अलग नीतियाँ स्वीकार करता है"
+            ],
+            [
+              "Only by deleting all DNS logs first",
+              "केवल पहले सारे DNS लॉग मिटाकर"
+            ],
+            [
+              "Only for devices without a network",
+              "सिर्फ़ बिना नेटवर्क वाले डिवाइस के लिए"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "The service lets agencies add organization-specific policies beyond the shared baseline.",
+            "सेवा एजेंसियों को साझा मूल सुरक्षा के अलावा संगठन की अपनी नीतियाँ जोड़ने देती है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2024-08/Protective%20DNS%20FAQ%20-%20August%202024.pdf#page=3"
+        },
+        {
+          "q": [
+            "Must CISA's Protective DNS replace an agency's internal caching resolvers?",
+            "क्या CISA की Protective DNS को किसी एजेंसी के अपने कैशिंग रिज़ॉल्वर बदलने पड़ते हैं?"
+          ],
+          "o": [
+            [
+              "No, the upstream service complements internal DNS infrastructure",
+              "नहीं, ऊपर की सेवा एजेंसी के अपने DNS ढाँचे के साथ काम करती है"
+            ],
+            [
+              "Yes, an agency must delete every local DNS service",
+              "हाँ, एजेंसी को हर स्थानीय DNS सेवा मिटानी होगी"
+            ],
+            [
+              "Only if the agency uses hostnames",
+              "केवल अगर एजेंसी होस्टनेम इस्तेमाल करे"
+            ],
+            [
+              "Only if the logs are retained for analysis",
+              "केवल अगर विश्लेषण के लिए लॉग रखे जाते हों"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The CISA resolver is deployed upstream and works with existing internal DNS protections.",
+            "CISA रिज़ॉल्वर ऊपर की ओर लगाया जाता है और मौजूदा अंदरूनी DNS सुरक्षा के साथ काम करता है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2024-08/Protective%20DNS%20FAQ%20-%20August%202024.pdf#page=2"
+        }
+      ],
+      "pass": 15
+    },
+    {
+      "title": [
+        "Security Logging and Investigation",
+        "सुरक्षा लॉगिंग और जाँच"
+      ],
+      "questions": [
+        {
+          "q": [
+            "Which log source can show whether a particular document was downloaded from a managed repository?",
+            "प्रबंधित दस्तावेज़ भंडार से कोई खास फ़ाइल डाउनलोड हुई या नहीं, यह कौन-सा लॉग दिखा सकता है?"
+          ],
+          "o": [
+            [
+              "The repository's document access audit log",
+              "दस्तावेज़ भंडार का एक्सेस ऑडिट लॉग"
+            ],
+            [
+              "The DNS resolver cache only",
+              "केवल DNS रिज़ॉल्वर कैश"
+            ],
+            [
+              "The DHCP lease history only",
+              "केवल DHCP लीज़ हिस्ट्री"
+            ],
+            [
+              "A printer supply report",
+              "प्रिंटर की सप्लाई रिपोर्ट"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Document audit events can identify who accessed or downloaded a file.",
+            "दस्तावेज़ ऑडिट इवेंट बता सकते हैं कि फ़ाइल किसने खोली या डाउनलोड की।"
+          ],
+          "source": "https://www.ncsc.gov.uk/guidance/introduction-logging-security-purposes"
+        },
+        {
+          "q": [
+            "Which log source helps identify out-of-hours remote connections to the corporate network?",
+            "कार्यालय समय के बाहर कंपनी नेटवर्क से जुड़े रिमोट कनेक्शन पहचानने में कौन-सा लॉग मदद करता है?"
+          ],
+          "o": [
+            [
+              "Code review comments",
+              "कोड समीक्षा के कमेंट"
+            ],
+            [
+              "Only the document's revision history",
+              "केवल दस्तावेज़ का संशोधन इतिहास"
+            ],
+            [
+              "Printer ink counters",
+              "प्रिंटर स्याही के काउंटर"
+            ],
+            [
+              "VPN or remote access logs",
+              "VPN या रिमोट एक्सेस लॉग"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Remote access logs can record user identities, times and originating IP addresses.",
+            "रिमोट एक्सेस लॉग यूज़र की पहचान, समय और कनेक्शन का IP पता दर्ज कर सकते हैं।"
+          ],
+          "source": "https://www.ncsc.gov.uk/guidance/introduction-logging-security-purposes"
+        },
+        {
+          "q": [
+            "Which service's historical logs can tie an assigned internal IP address to a device's MAC address?",
+            "किस सेवा के पुराने लॉग दिए गए अंदरूनी IP पते को डिवाइस के MAC पते से जोड़ सकते हैं?"
+          ],
+          "o": [
+            [
+              "SMTP",
+              "SMTP सेवा"
+            ],
+            [
+              "NTP",
+              "NTP सेवा"
+            ],
+            [
+              "DHCP",
+              "DHCP सेवा"
+            ],
+            [
+              "A public social network",
+              "सार्वजनिक सोशल नेटवर्क"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "A DHCP lease records which device was assigned an address at the relevant time.",
+            "DHCP लीज़ दर्ज करती है कि संबंधित समय में पता किस डिवाइस को दिया गया था।"
+          ],
+          "source": "https://www.ncsc.gov.uk/guidance/introduction-logging-security-purposes"
+        },
+        {
+          "q": [
+            "Why record address translation details when collecting network boundary logs?",
+            "नेटवर्क की सीमा पर लॉग लेते समय पता बदलने, यानी NAT, की जानकारी क्यों दर्ज करें?"
+          ],
+          "o": [
+            [
+              "To remove the need for a clock",
+              "घड़ी की ज़रूरत खत्म करने के लिए"
+            ],
+            [
+              "To associate externally visible traffic with an internal address",
+              "बाहर दिखने वाले ट्रैफ़िक को अंदरूनी पते से जोड़ने के लिए"
+            ],
+            [
+              "To reveal the document title in every packet",
+              "हर पैकेट में दस्तावेज़ का शीर्षक दिखाने के लिए"
+            ],
+            [
+              "To turn off access controls automatically",
+              "अपने आप एक्सेस नियंत्रण बंद करने के लिए"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "NAT changes the visible address, so translation records can help attribute network activity.",
+            "NAT दिखने वाला पता बदलता है। उसका रिकॉर्ड नेटवर्क गतिविधि का स्रोत पहचानने में मदद करता है।"
+          ],
+          "source": "https://www.ncsc.gov.uk/guidance/introduction-logging-security-purposes"
+        },
+        {
+          "q": [
+            "Which log source can show connections to a suspicious IP address at a network boundary?",
+            "नेटवर्क की सीमा पर संदिग्ध IP पते से कनेक्शन कौन-सा लॉग दिखा सकता है?"
+          ],
+          "o": [
+            [
+              "Firewall connection or network flow logs",
+              "फ़ायरवॉल कनेक्शन या नेटवर्क फ़्लो लॉग"
+            ],
+            [
+              "Only the email subject archive",
+              "केवल ईमेल विषय का आर्काइव"
+            ],
+            [
+              "An asset purchase spreadsheet",
+              "संपत्ति खरीद की स्प्रेडशीट"
+            ],
+            [
+              "A PDF access log from an offline computer",
+              "ऑफ़लाइन कंप्यूटर का PDF एक्सेस लॉग"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Connection records can contain source and destination addresses relevant to the investigation.",
+            "कनेक्शन रिकॉर्ड में जाँच के लिए उपयोगी स्रोत और गंतव्य पते हो सकते हैं।"
+          ],
+          "source": "https://www.ncsc.gov.uk/guidance/introduction-logging-security-purposes"
+        },
+        {
+          "q": [
+            "What URL detail is normally missing from a plain DNS query log?",
+            "सामान्य DNS क्वेरी लॉग में URL की कौन-सी जानकारी आम तौर पर नहीं होती?"
+          ],
+          "o": [
+            [
+              "The queried domain name",
+              "क्वेरी में माँगा गया डोमेन नाम"
+            ],
+            [
+              "The query timestamp if logging includes it",
+              "लॉग में दर्ज होने पर क्वेरी का समय"
+            ],
+            [
+              "The type of DNS query if logged",
+              "दर्ज होने पर DNS क्वेरी का प्रकार"
+            ],
+            [
+              "The full path of the page visited",
+              "खोले गए पेज का पूरा पाथ"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "DNS lookups concern names. They do not include the web page path or full URL.",
+            "DNS लुकअप नामों से संबंधित हैं। उनमें वेब पेज का पाथ या पूरा URL नहीं होता।"
+          ],
+          "source": "https://www.ncsc.gov.uk/guidance/introduction-logging-security-purposes"
+        },
+        {
+          "q": [
+            "What source can help determine whether a suspicious binary ran on a managed laptop?",
+            "प्रबंधित लैपटॉप पर संदिग्ध प्रोग्राम चला था या नहीं, कौन-सा स्रोत बताने में मदद कर सकता है?"
+          ],
+          "o": [
+            [
+              "A credit bureau alert",
+              "क्रेडिट ब्यूरो का अलर्ट"
+            ],
+            [
+              "The support team's leave calendar",
+              "सपोर्ट टीम की छुट्टी का कैलेंडर"
+            ],
+            [
+              "Host process-creation events",
+              "डिवाइस पर प्रोग्राम शुरू होने के इवेंट"
+            ],
+            [
+              "Only the names of local Wi-Fi networks",
+              "केवल स्थानीय Wi-Fi नेटवर्क के नाम"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Host monitoring can record execution events and details about the program that started.",
+            "होस्ट मॉनिटरिंग प्रोग्राम चलने की घटना और शुरू हुए प्रोग्राम की जानकारी दर्ज कर सकती है।"
+          ],
+          "source": "https://www.ncsc.gov.uk/guidance/introduction-logging-security-purposes"
+        },
+        {
+          "q": [
+            "Which log source can help find who received a message with the same subject as a reported phishing email?",
+            "रिपोर्ट किए गए फ़िशिंग ईमेल जैसे विषय वाला संदेश किसे मिला, यह कौन-सा लॉग बता सकता है?"
+          ],
+          "o": [
+            [
+              "DHCP address assignments",
+              "DHCP द्वारा दिए गए पते"
+            ],
+            [
+              "Email server or mail security gateway logs",
+              "ईमेल सर्वर या मेल सुरक्षा गेटवे के लॉग"
+            ],
+            [
+              "Local disk temperature logs",
+              "स्थानीय डिस्क तापमान के लॉग"
+            ],
+            [
+              "The users' physical badge register only",
+              "केवल यूज़र का प्रवेश कार्ड रिकॉर्ड"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Mail system event records can include message subjects and delivery information.",
+            "मेल सिस्टम इवेंट रिकॉर्ड में ईमेल का विषय और डिलीवरी की जानकारी हो सकती है।"
+          ],
+          "source": "https://www.ncsc.gov.uk/guidance/introduction-logging-security-purposes"
+        },
+        {
+          "q": [
+            "Why might an organization's web proxy logs miss a request from a managed device?",
+            "संगठन के वेब प्रॉक्सी लॉग में प्रबंधित डिवाइस का अनुरोध क्यों छूट सकता है?"
+          ],
+          "o": [
+            [
+              "The device sent the request on a path that bypassed the proxy",
+              "डिवाइस ने अनुरोध ऐसे रास्ते से भेजा जो प्रॉक्सी से नहीं गुज़रा"
+            ],
+            [
+              "The device used a display with a different resolution",
+              "डिवाइस की स्क्रीन का रेज़ोल्यूशन अलग था"
+            ],
+            [
+              "Every HTTP request is logged by a printer instead",
+              "हर HTTP अनुरोध इसके बजाय प्रिंटर दर्ज करता है"
+            ],
+            [
+              "The website included a long page title",
+              "वेबसाइट के पेज का शीर्षक लंबा था"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "A proxy can observe only requests that actually go through it.",
+            "प्रॉक्सी केवल उन्हीं अनुरोधों को देख सकती है जो उससे होकर जाते हैं।"
+          ],
+          "source": "https://www.ncsc.gov.uk/guidance/introduction-logging-security-purposes"
+        },
+        {
+          "q": [
+            "Which inventory helps responders identify a server's business role and responsible owner?",
+            "कौन-सी सूची प्रतिक्रिया टीम को सर्वर की व्यावसायिक भूमिका और ज़िम्मेदार मालिक पहचानने में मदद करती है?"
+          ],
+          "o": [
+            [
+              "A list of all bookmarked pages",
+              "सभी बुकमार्क किए पेज की सूची"
+            ],
+            [
+              "A spreadsheet of unverified social accounts",
+              "असत्यापित सोशल खातों की स्प्रेडशीट"
+            ],
+            [
+              "A cache of old email attachments",
+              "पुराने ईमेल अटैचमेंट का कैश"
+            ],
+            [
+              "A current configuration management database",
+              "अप-टू-डेट कॉन्फ़िगरेशन प्रबंधन डेटाबेस"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "A CMDB can link assets to their role, ownership and expected behavior.",
+            "CMDB संपत्तियों को उनकी भूमिका, मालिक और अपेक्षित व्यवहार से जोड़ सकती है।"
+          ],
+          "source": "https://www.ncsc.gov.uk/guidance/introduction-logging-security-purposes"
+        },
+        {
+          "q": [
+            "Which records help determine when a firewall rule was changed?",
+            "फ़ायरवॉल का नियम कब बदला गया, यह जानने में कौन-से रिकॉर्ड मदद करते हैं?"
+          ],
+          "o": [
+            [
+              "Only web browser bookmarks",
+              "केवल वेब ब्राउज़र बुकमार्क"
+            ],
+            [
+              "A snapshot of the user's wallpaper",
+              "यूज़र के वॉलपेपर का स्नैपशॉट"
+            ],
+            [
+              "Administrative configuration audit logs",
+              "एडमिन कॉन्फ़िगरेशन के ऑडिट लॉग"
+            ],
+            [
+              "DNS records for an unrelated domain",
+              "असंबंधित डोमेन के DNS रिकॉर्ड"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Administrative events can record configuration changes and their timestamps.",
+            "एडमिन इवेंट कॉन्फ़िगरेशन में बदलाव और उनका समय दर्ज कर सकते हैं।"
+          ],
+          "source": "https://www.ncsc.gov.uk/guidance/introduction-logging-security-purposes"
+        },
+        {
+          "q": [
+            "Why should a team synchronize clocks across logged systems?",
+            "टीम को लॉग दर्ज करने वाले सिस्टम की घड़ियाँ क्यों मिलानी चाहिए?"
+          ],
+          "o": [
+            [
+              "To give every event the same identifier",
+              "हर घटना को एक ही पहचान संख्या देने के लिए"
+            ],
+            [
+              "To correlate events from different systems in the right order",
+              "अलग सिस्टम की घटनाएँ सही क्रम में जोड़ने के लिए"
+            ],
+            [
+              "To hide login history from investigators",
+              "जाँचकर्ताओं से लॉगिन हिस्ट्री छिपाने के लिए"
+            ],
+            [
+              "To reduce all retention periods to zero",
+              "हर लॉग की रखने की अवधि शून्य करने के लिए"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Consistent timestamps make it easier to reconstruct a timeline from multiple sources.",
+            "एक जैसे समय मानक से कई स्रोतों की समयरेखा बनाना आसान होता है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/publications/AA22-137A-Weak_Security_Controls_and_Practices_Routinely_Exploited_for_Initial_Access.pdf#page=4"
+        },
+        {
+          "q": [
+            "What trade-off should an organization consider when deciding how long to retain security logs?",
+            "सुरक्षा लॉग कितने समय रखें, यह तय करने में संगठन किस संतुलन पर विचार करे?"
+          ],
+          "o": [
+            [
+              "Investigation needs, storage costs and privacy",
+              "जाँच की ज़रूरत, स्टोरेज खर्च और गोपनीयता"
+            ],
+            [
+              "Logo colors and brand font only",
+              "केवल लोगो के रंग और ब्रांड फ़ॉन्ट"
+            ],
+            [
+              "Only the names of DNS zones",
+              "केवल DNS ज़ोन के नाम"
+            ],
+            [
+              "Only the working hours of the help desk",
+              "केवल हेल्पडेस्क का काम करने का समय"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Longer history can aid investigations, but logs consume storage and may contain sensitive information.",
+            "ज़्यादा पुराना रिकॉर्ड जाँच में मदद करता है, पर लॉग जगह लेते हैं और उनमें संवेदनशील जानकारी हो सकती है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/publications/AA22-137A-Weak_Security_Controls_and_Practices_Routinely_Exploited_for_Initial_Access.pdf#page=4"
+        },
+        {
+          "q": [
+            "What format property makes event logs easier for analysis tools to compare across systems?",
+            "कौन-सी फ़ॉर्मैट विशेषता विश्लेषण टूल को अलग सिस्टम के इवेंट लॉग मिलाने में मदद करती है?"
+          ],
+          "o": [
+            [
+              "An image of the console with no timestamps",
+              "बिना समय वाली कंसोल की तस्वीर"
+            ],
+            [
+              "A format that changes randomly with every entry",
+              "हर एंट्री में मनमाने ढंग से बदलता फ़ॉर्मैट"
+            ],
+            [
+              "An unreadable file that no tool can parse",
+              "ऐसी अपठनीय फ़ाइल जिसे कोई टूल पढ़ न सके"
+            ],
+            [
+              "A usable, consistently structured representation",
+              "काम करने योग्य और एक जैसी संरचना वाला फ़ॉर्मैट"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Consistent structure helps tools read fields and correlate events reliably.",
+            "एक जैसी संरचना से टूल फ़ील्ड पढ़कर घटनाएँ भरोसेमंद तरीके से जोड़ पाते हैं।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/publications/AA22-137A-Weak_Security_Controls_and_Practices_Routinely_Exploited_for_Initial_Access.pdf#page=4"
+        },
+        {
+          "q": [
+            "Why restrict access to security log repositories?",
+            "सुरक्षा लॉग के भंडार की पहुँच सीमित क्यों करें?"
+          ],
+          "o": [
+            [
+              "To prevent authorized responders from ever viewing logs",
+              "अधिकृत प्रतिक्रिया टीम को कभी लॉग न देखने देने के लिए"
+            ],
+            [
+              "To replace all checks on event times",
+              "घटना के समय की सभी जाँचों की जगह लेने के लिए"
+            ],
+            [
+              "To protect sensitive entries and reduce unauthorized tampering",
+              "संवेदनशील एंट्री बचाने और अनधिकृत छेड़छाड़ घटाने के लिए"
+            ],
+            [
+              "To make every log entry anonymous automatically",
+              "हर लॉग एंट्री को अपने आप गुमनाम बनाने के लिए"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Logs can contain private information and require protection from alteration or deletion.",
+            "लॉग में निजी जानकारी हो सकती है और उन्हें बदलने या मिटाने से बचाना ज़रूरी है।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/publications/AA22-137A-Weak_Security_Controls_and_Practices_Routinely_Exploited_for_Initial_Access.pdf#page=4"
+        },
+        {
+          "q": [
+            "What evidence can show repeated failed sign-ins against an internet-facing application?",
+            "इंटरनेट पर उपलब्ध ऐप में बार-बार विफल लॉगिन कौन-सा प्रमाण दिखा सकता है?"
+          ],
+          "o": [
+            [
+              "The list of installed desktop themes",
+              "इंस्टॉल की गई डेस्कटॉप थीम की सूची"
+            ],
+            [
+              "Authentication events for that application",
+              "उस ऐप के प्रमाणीकरण इवेंट"
+            ],
+            [
+              "The application's changelog alone",
+              "केवल ऐप में बदलाव की सूची"
+            ],
+            [
+              "Successful print jobs from unrelated devices",
+              "असंबंधित डिवाइस के सफल प्रिंट जॉब"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Authentication logs record attempted access and whether it succeeded or failed.",
+            "प्रमाणीकरण लॉग एक्सेस की कोशिश और उसके सफल या विफल होने की जानकारी दर्ज करते हैं।"
+          ],
+          "source": "https://www.ncsc.gov.uk/guidance/introduction-logging-security-purposes"
+        },
+        {
+          "q": [
+            "Which source can show actions against Google Cloud resources through its cloud audit service?",
+            "Google Cloud संसाधनों पर हुई कार्रवाइयाँ उसकी क्लाउड ऑडिट सेवा में कहाँ दिख सकती हैं?"
+          ],
+          "o": [
+            [
+              "Google Cloud Audit Logs",
+              "Google Cloud Audit Logs में"
+            ],
+            [
+              "Chrome's bookmarks bar",
+              "Chrome के बुकमार्क बार में"
+            ],
+            [
+              "Local DHCP lease records only",
+              "केवल स्थानीय DHCP लीज़ रिकॉर्ड में"
+            ],
+            [
+              "The browser's download progress panel",
+              "ब्राउज़र के डाउनलोड प्रगति पैनल में"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The platform's audit logs can provide evidence about cloud resource activity.",
+            "प्लेटफ़ॉर्म के ऑडिट लॉग क्लाउड संसाधनों की गतिविधि का प्रमाण दे सकते हैं।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2024-02/Joint-Guidance-Identifying-and-Mitigating-LOTL_V3508c.pdf#page=11"
+        },
+        {
+          "q": [
+            "Why check a platform's default logging configuration during incident-readiness planning?",
+            "घटना की तैयारी करते समय प्लेटफ़ॉर्म की डिफ़ॉल्ट लॉगिंग सेटिंग क्यों जाँचें?"
+          ],
+          "o": [
+            [
+              "Default settings always capture the full history of all devices",
+              "डिफ़ॉल्ट सेटिंग हमेशा हर डिवाइस का पूरा इतिहास लेती हैं"
+            ],
+            [
+              "Default settings automatically recover every lost event",
+              "डिफ़ॉल्ट सेटिंग हर खोया इवेंट अपने आप वापस लाती हैं"
+            ],
+            [
+              "Default settings replace every backup policy",
+              "डिफ़ॉल्ट सेटिंग हर बैकअप नीति की जगह लेती हैं"
+            ],
+            [
+              "Default settings may omit security events needed for investigations",
+              "डिफ़ॉल्ट सेटिंग जाँच के लिए ज़रूरी सुरक्षा इवेंट छोड़ सकती हैं"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Reviewing event coverage before an incident reveals gaps that can still be addressed.",
+            "घटना से पहले पता चलता है कि कौन-से इवेंट छूट रहे हैं, ताकि समय रहते सुधार हो सके।"
+          ],
+          "source": "https://www.cisa.gov/sites/default/files/2024-02/Joint-Guidance-Identifying-and-Mitigating-LOTL_V3508c.pdf#page=11"
+        },
+        {
+          "q": [
+            "How can an outsourced IT arrangement affect access to security log data?",
+            "IT सेवाएँ बाहर देने का सुरक्षा लॉग डेटा की पहुँच पर क्या असर हो सकता है?"
+          ],
+          "o": [
+            [
+              "Outsourcing guarantees permanent access to all logs by default",
+              "आउटसोर्स करने से सभी लॉग की हमेशा की डिफ़ॉल्ट पहुँच मिलती है"
+            ],
+            [
+              "Providers leave all incident logs on public websites",
+              "प्रदाता सभी घटना लॉग सार्वजनिक वेबसाइट पर रखते हैं"
+            ],
+            [
+              "The organization may need to arrange access to provider-held logs in advance",
+              "संगठन को प्रदाता के पास रखे लॉग की पहुँच पहले से तय करनी पड़ सकती है"
+            ],
+            [
+              "External services never generate audit logs",
+              "बाहरी सेवाएँ कभी ऑडिट लॉग नहीं बनातीं"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Agreeing in advance which records can be obtained helps avoid investigative delays.",
+            "पहले से तय करने पर कि कौन-से रिकॉर्ड मिल सकेंगे, जाँच में देरी कम होती है।"
+          ],
+          "source": "https://www.ncsc.gov.uk/guidance/introduction-logging-security-purposes"
+        },
+        {
+          "q": [
+            "Why might an unregistered laptop not appear in endpoint-agent telemetry?",
+            "बिना पंजीकरण वाला लैपटॉप एंडपॉइंट एजेंट की टेलीमेट्री में क्यों नहीं दिख सकता?"
+          ],
+          "o": [
+            [
+              "Every unregistered device uses the same MAC address",
+              "हर अपंजीकृत डिवाइस का MAC पता एक होता है"
+            ],
+            [
+              "The agent may not be installed or configured on that laptop",
+              "उस लैपटॉप पर एजेंट लगा या कॉन्फ़िगर नहीं हो सकता"
+            ],
+            [
+              "Endpoint logs include only paper documents",
+              "एंडपॉइंट लॉग में केवल कागज़ी दस्तावेज़ आते हैं"
+            ],
+            [
+              "The laptop must have deleted the network router",
+              "लैपटॉप ने नेटवर्क राउटर ज़रूर मिटा दिया होगा"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "An endpoint agent can report only from devices where it is installed and operating.",
+            "एंडपॉइंट एजेंट केवल उन्हीं डिवाइस से रिपोर्ट कर सकता है जहाँ वह लगा है और काम कर रहा है।"
+          ],
+          "source": "https://www.ncsc.gov.uk/guidance/introduction-logging-security-purposes"
+        }
+      ],
+      "pass": 15
+    },
+    {
+      "title": [
+        "GitHub Repository Security",
+        "GitHub रिपॉज़िटरी सुरक्षा"
+      ],
+      "questions": [
+        {
+          "q": [
+            "What does GitHub push protection try to stop before a push finishes?",
+            "GitHub की push protection, push पूरा होने से पहले क्या रोकने की कोशिश करती है?"
+          ],
+          "o": [
+            [
+              "Approved pull requests opening",
+              "मंज़ूर पुल रिक्वेस्ट खुलने से"
+            ],
+            [
+              "Supported secrets being pushed into repository history",
+              "समर्थित प्रकार की गोपनीय कुंजियाँ रिपॉज़िटरी के इतिहास में जाने से"
+            ],
+            [
+              "Security advisories being published",
+              "सुरक्षा सलाह प्रकाशित होने से"
+            ],
+            [
+              "Repository owners rotating credentials",
+              "मालिकों के क्रेडेंशियल बदलने से"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Push protection checks incoming changes for recognized secret types.",
+            "Push protection आने वाले बदलावों में पहचाने जाने वाले प्रकार की गोपनीय कुंजियाँ जाँचती है।"
+          ],
+          "source": "https://docs.github.com/en/code-security/how-tos/secure-your-secrets/work-with-leak-prevention/push-protection-on-the-command-line"
+        },
+        {
+          "q": [
+            "Why can GitHub secret scanning alert on a credential absent from the latest version of a file?",
+            "फ़ाइल के नवीनतम संस्करण में कोई क्रेडेंशियल नहीं है, फिर भी GitHub secret scanning अलर्ट क्यों दे सकती है?"
+          ],
+          "o": [
+            [
+              "It also examines Git history",
+              "यह Git का पुराना इतिहास भी जाँचती है"
+            ],
+            [
+              "It generates placeholder credentials randomly",
+              "यह मनमाने नकली क्रेडेंशियल बनाती है"
+            ],
+            [
+              "It checks only the repository description",
+              "यह केवल रिपॉज़िटरी का विवरण जाँचती है"
+            ],
+            [
+              "It treats every file deletion as a secret",
+              "यह हर मिटाई गई फ़ाइल को गोपनीय कुंजी मानती है"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Credentials can remain in older commits even after editing the current file.",
+            "मौजूदा फ़ाइल बदलने के बाद भी पुराने कमिट में क्रेडेंशियल रह सकते हैं।"
+          ],
+          "source": "https://docs.github.com/en/code-security/tutorials/secure-your-organization/prevent-data-leaks"
+        },
+        {
+          "q": [
+            "What immediate credential action matters when a GitHub token is confirmed exposed?",
+            "GitHub टोकन उजागर होने की पुष्टि हो तो क्रेडेंशियल से जुड़ा कौन-सा तत्काल कदम ज़रूरी है?"
+          ],
+          "o": [
+            [
+              "Rename its local variable",
+              "लोकल वैरिएबल का नाम बदलें"
+            ],
+            [
+              "Close the alert while keeping it active",
+              "अलर्ट बंद करें और टोकन चालू रखें"
+            ],
+            [
+              "Move its text into a private note",
+              "उसका टेक्स्ट निजी नोट में डालें"
+            ],
+            [
+              "Revoke the exposed token",
+              "उजागर टोकन रद्द करें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Revocation stops the exposed token from authenticating even if someone already copied it.",
+            "टोकन रद्द होने पर उससे प्रमाणीकरण नहीं होगा, भले ही किसी ने उसे कॉपी किया हो।"
+          ],
+          "source": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/token-expiration-and-revocation"
+        },
+        {
+          "q": [
+            "What difference does a token expiration date make?",
+            "टोकन की समाप्ति तारीख क्या बदलती है?"
+          ],
+          "o": [
+            [
+              "It makes the token safe to publish",
+              "यह टोकन सार्वजनिक करना सुरक्षित बनाती है"
+            ],
+            [
+              "It adds write permission automatically",
+              "यह अपने आप लिखने की अनुमति देती है"
+            ],
+            [
+              "It limits how long the credential can authenticate",
+              "यह तय करती है कि क्रेडेंशियल कब तक प्रमाणीकरण कर सकता है"
+            ],
+            [
+              "It extends the token's repository scope",
+              "यह टोकन की रिपॉज़िटरी पहुँच बढ़ाती है"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "After expiration, the credential can no longer authenticate.",
+            "मियाद खत्म होने के बाद क्रेडेंशियल से प्रमाणीकरण नहीं होता।"
+          ],
+          "source": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/token-expiration-and-revocation"
+        },
+        {
+          "q": [
+            "What GitHub record helps investigate organization-level actions after a suspected data leak?",
+            "डेटा लीक का शक होने पर संगठन स्तर की कार्रवाई की जाँच में कौन-सा GitHub रिकॉर्ड मदद करता है?"
+          ],
+          "o": [
+            [
+              "The repository's social preview image",
+              "रिपॉज़िटरी की सोशल प्रीव्यू तस्वीर"
+            ],
+            [
+              "The organization audit log",
+              "संगठन का ऑडिट लॉग"
+            ],
+            [
+              "A list of supported display fonts",
+              "समर्थित डिस्प्ले फ़ॉन्ट की सूची"
+            ],
+            [
+              "The Markdown preview of the README",
+              "README का Markdown प्रीव्यू"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "The audit log records organization events that can support investigation.",
+            "ऑडिट लॉग संगठन की ऐसी घटनाएँ दर्ज करता है जो जाँच में मदद कर सकती हैं।"
+          ],
+          "source": "https://docs.github.com/en/code-security/tutorials/secure-your-organization/prevent-data-leaks"
+        },
+        {
+          "q": [
+            "Where can a repository maintainer see secret scanning alerts detected for that repository?",
+            "रिपॉज़िटरी प्रबंधक उसकी secret scanning के अलर्ट कहाँ देख सकता है?"
+          ],
+          "o": [
+            [
+              "The repository's Security and quality area",
+              "रिपॉज़िटरी के Security and quality हिस्से में"
+            ],
+            [
+              "A GitHub Pages theme picker",
+              "GitHub Pages की थीम सूची में"
+            ],
+            [
+              "The public GitHub status page",
+              "सार्वजनिक GitHub स्टेटस पेज पर"
+            ],
+            [
+              "The local branch name only",
+              "केवल लोकल ब्रांच नाम में"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "GitHub reports matching secret patterns as repository security alerts.",
+            "GitHub पहचाने गए गोपनीय पैटर्न रिपॉज़िटरी के सुरक्षा अलर्ट के रूप में दिखाता है।"
+          ],
+          "source": "https://docs.github.com/en/code-security/tutorials/secure-your-organization/prevent-data-leaks"
+        },
+        {
+          "q": [
+            "Which protected-branch setting requires CI results to be successful before merging?",
+            "प्रोटेक्टेड ब्रांच में मर्ज से पहले CI के सफल परिणाम कौन-सी सेटिंग माँगती है?"
+          ],
+          "o": [
+            [
+              "Require signed commits",
+              "हस्ताक्षरित कमिट अनिवार्य करें"
+            ],
+            [
+              "Require linear history",
+              "सीधा कमिट इतिहास अनिवार्य करें"
+            ],
+            [
+              "Require conversation resolution",
+              "बातचीत का समाधान अनिवार्य करें"
+            ],
+            [
+              "Require status checks to pass",
+              "स्टेटस चेक पास होना अनिवार्य करें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Required status checks enforce the configured check results as a merge condition.",
+            "अनिवार्य स्टेटस चेक में मर्ज की शर्त के तौर पर तय जाँचों के परिणाम देखे जाते हैं।"
+          ],
+          "source": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches"
+        },
+        {
+          "q": [
+            "Which branch rule ensures unresolved pull request comments must be addressed before merging?",
+            "कौन-सा ब्रांच नियम मर्ज से पहले पुल रिक्वेस्ट की खुली टिप्पणियों का समाधान माँगता है?"
+          ],
+          "o": [
+            [
+              "Restrict branch deletion",
+              "ब्रांच हटाने पर रोक लगाएँ"
+            ],
+            [
+              "Require signed commits",
+              "हस्ताक्षरित कमिट अनिवार्य करें"
+            ],
+            [
+              "Require conversation resolution",
+              "बातचीत का समाधान अनिवार्य करें"
+            ],
+            [
+              "Require linear history",
+              "सीधा कमिट इतिहास अनिवार्य करें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Conversation resolution makes open comments a merge condition.",
+            "बातचीत के समाधान वाले नियम में खुली टिप्पणियाँ निपटाना मर्ज की शर्त है।"
+          ],
+          "source": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches"
+        },
+        {
+          "q": [
+            "Which rule requires commits pushed to a protected branch to have verified signatures?",
+            "कौन-सा नियम प्रोटेक्टेड ब्रांच में पुश किए कमिट पर सत्यापित हस्ताक्षर अनिवार्य करता है?"
+          ],
+          "o": [
+            [
+              "Require status checks",
+              "स्टेटस चेक अनिवार्य करें"
+            ],
+            [
+              "Require signed commits",
+              "हस्ताक्षरित कमिट अनिवार्य करें"
+            ],
+            [
+              "Require linear history",
+              "सीधा कमिट इतिहास अनिवार्य करें"
+            ],
+            [
+              "Require conversation resolution",
+              "बातचीत का समाधान अनिवार्य करें"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "GitHub requires signed and verified commits when this rule applies.",
+            "यह नियम लागू होने पर GitHub हस्ताक्षरित और सत्यापित कमिट माँगता है।"
+          ],
+          "source": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches"
+        },
+        {
+          "q": [
+            "What does a required linear history rule prevent on a protected branch?",
+            "प्रोटेक्टेड ब्रांच में अनिवार्य लीनियर हिस्ट्री किससे रोकती है?"
+          ],
+          "o": [
+            [
+              "Introducing merge commits",
+              "मर्ज कमिट जोड़ने से"
+            ],
+            [
+              "Running all CI checks",
+              "सभी CI जाँच चलाने से"
+            ],
+            [
+              "Verifying commit signatures",
+              "कमिट हस्ताक्षर जाँचने से"
+            ],
+            [
+              "Opening a pull request",
+              "पुल रिक्वेस्ट खोलने से"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Linear history disallows merge commits on the protected branch.",
+            "लीनियर हिस्ट्री प्रोटेक्टेड ब्रांच पर मर्ज कमिट की अनुमति नहीं देती।"
+          ],
+          "source": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches"
+        },
+        {
+          "q": [
+            "What is a review benefit of dismissing stale pull request approvals when code changes?",
+            "कोड बदलने पर पुल रिक्वेस्ट की पुरानी मंज़ूरी हटाने से समीक्षा में क्या लाभ है?"
+          ],
+          "o": [
+            [
+              "All future reviews become optional",
+              "सभी आगे की समीक्षाएँ वैकल्पिक हो जाती हैं"
+            ],
+            [
+              "Old reviewers automatically get admin access",
+              "पुराने समीक्षकों को अपने आप एडमिन पहुँच मिलती है"
+            ],
+            [
+              "The new code skips every status check",
+              "नया कोड हर स्टेटस चेक छोड़ देता है"
+            ],
+            [
+              "Updated changes can require fresh approval",
+              "नए बदलावों के लिए फिर मंज़ूरी चाहिए हो सकती है"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The setting prevents prior approvals from continuing to cover a changed diff.",
+            "सेटिंग पुराने अनुमोदन को बदले हुए कोड पर लागू रहने से रोकती है।"
+          ],
+          "source": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches"
+        },
+        {
+          "q": [
+            "What does requiring code owner review achieve when covered files change?",
+            "कवर की गई फ़ाइलों में बदलाव होने पर कोड मालिक की समीक्षा अनिवार्य करने से क्या होता है?"
+          ],
+          "o": [
+            [
+              "An outside stranger must approve the change",
+              "किसी बाहरी अनजान व्यक्ति को बदलाव मंज़ूर करना होता है"
+            ],
+            [
+              "The file is deleted before review",
+              "समीक्षा से पहले फ़ाइल मिट जाती है"
+            ],
+            [
+              "A designated owner must approve the change",
+              "तय कोड मालिक को बदलाव मंज़ूर करना होता है"
+            ],
+            [
+              "The change is approved by its author automatically",
+              "बदलाव लिखने वाला खुद उसे अपने आप मंज़ूर कर देता है"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The rule defers covered changes to the assigned owners for approval.",
+            "नियम कवर किए गए बदलावों पर तय मालिकों से मंज़ूरी लेता है।"
+          ],
+          "source": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches"
+        },
+        {
+          "q": [
+            "What can happen when a newly published GitHub advisory matches a dependency in the repository's dependency graph?",
+            "नई GitHub सलाह रिपॉज़िटरी के dependency graph में किसी घटक से मेल खाए तो क्या हो सकता है?"
+          ],
+          "o": [
+            [
+              "GitHub always deletes the whole repository",
+              "GitHub हमेशा पूरी रिपॉज़िटरी मिटाता है"
+            ],
+            [
+              "GitHub can generate a Dependabot alert",
+              "GitHub Dependabot अलर्ट बना सकता है"
+            ],
+            [
+              "Every branch loses its Git history",
+              "हर ब्रांच अपना Git इतिहास खो देती है"
+            ],
+            [
+              "The dependency is immediately fixed without an update",
+              "डिपेंडेंसी बिना अपडेट तुरंत ठीक हो जाती है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Dependabot alerts notify maintainers of detected vulnerable dependencies.",
+            "Dependabot अलर्ट प्रबंधकों को पाई गई असुरक्षित डिपेंडेंसी की सूचना देते हैं।"
+          ],
+          "source": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-security-updates"
+        },
+        {
+          "q": [
+            "Which Dependabot feature can propose updates even when no known vulnerability affects the dependency?",
+            "डिपेंडेंसी में कोई ज्ञात सुरक्षा खामी न हो तो भी कौन-सी Dependabot सुविधा अपडेट प्रस्तावित कर सकती है?"
+          ],
+          "o": [
+            [
+              "Version updates",
+              "संस्करण अपडेट"
+            ],
+            [
+              "Secret scanning",
+              "गोपनीय कुंजी की स्कैनिंग"
+            ],
+            [
+              "Push protection",
+              "पुश प्रोटेक्शन"
+            ],
+            [
+              "Required reviews",
+              "अनिवार्य समीक्षा"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Version updates keep dependencies current and do not require a known vulnerability.",
+            "संस्करण अपडेट डिपेंडेंसी को नया बनाए रखते हैं और इसके लिए ज्ञात सुरक्षा खामी होना ज़रूरी नहीं है।"
+          ],
+          "source": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-version-updates"
+        },
+        {
+          "q": [
+            "What version does Dependabot aim for in a security update pull request?",
+            "सुरक्षा अपडेट की पुल रिक्वेस्ट में Dependabot किस संस्करण का लक्ष्य रखता है?"
+          ],
+          "o": [
+            [
+              "The oldest version ever published",
+              "सबसे पुराना प्रकाशित संस्करण"
+            ],
+            [
+              "Any version that preserves the vulnerability",
+              "कोई भी संस्करण जिसमें खामी बनी रहे"
+            ],
+            [
+              "Only unreleased versions",
+              "केवल अभी जारी न हुए संस्करण"
+            ],
+            [
+              "The minimum version containing the patch",
+              "पैच वाला सबसे कम संस्करण"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The security update aims for the smallest upgrade that includes a fix.",
+            "सुरक्षा अपडेट का लक्ष्य सबसे छोटा ऐसा अपडेट है जिसमें खामी दूर हो।"
+          ],
+          "source": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-security-updates"
+        },
+        {
+          "q": [
+            "Which features must be enabled for Dependabot security updates to be available?",
+            "Dependabot security updates उपलब्ध होने के लिए कौन-सी सुविधाएँ चालू चाहिए?"
+          ],
+          "o": [
+            [
+              "GitHub Pages and Discussions",
+              "GitHub Pages और Discussions"
+            ],
+            [
+              "Signed commits and branch deletion",
+              "हस्ताक्षरित कमिट और ब्रांच हटाना"
+            ],
+            [
+              "Dependency graph and Dependabot alerts",
+              "Dependency graph और Dependabot alerts"
+            ],
+            [
+              "Wiki and repository topics",
+              "Wiki और रिपॉज़िटरी टॉपिक"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Security updates rely on dependency information and alerts for vulnerable dependencies.",
+            "सुरक्षा अपडेट डिपेंडेंसी की जानकारी और असुरक्षित डिपेंडेंसी के अलर्ट पर निर्भर हैं।"
+          ],
+          "source": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-security-updates"
+        },
+        {
+          "q": [
+            "Which files can provide dependency declarations used to trigger Dependabot security updates?",
+            "Dependabot सुरक्षा अपडेट शुरू करने के लिए डिपेंडेंसी की जानकारी किन फ़ाइलों से मिल सकती है?"
+          ],
+          "o": [
+            [
+              "Image thumbnails only",
+              "केवल तस्वीरों के थंबनेल"
+            ],
+            [
+              "Supported manifests or lockfiles",
+              "समर्थित मैनिफ़ेस्ट या लॉकफ़ाइल"
+            ],
+            [
+              "Markdown screenshots only",
+              "केवल Markdown स्क्रीनशॉट"
+            ],
+            [
+              "Repository social previews only",
+              "केवल रिपॉज़िटरी सोशल प्रीव्यू"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Security updates apply to dependencies specified in supported manifests or lockfiles.",
+            "सुरक्षा अपडेट समर्थित मैनिफ़ेस्ट या लॉकफ़ाइल में दर्ज डिपेंडेंसी पर लागू होते हैं।"
+          ],
+          "source": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-security-updates"
+        },
+        {
+          "q": [
+            "Where can a maintainer read the published advisory behind a Dependabot alert?",
+            "Dependabot अलर्ट से जुड़ी प्रकाशित सुरक्षा सलाह प्रबंधक कहाँ पढ़ सकता है?"
+          ],
+          "o": [
+            [
+              "The GitHub Advisory Database",
+              "GitHub Advisory Database में"
+            ],
+            [
+              "The user's browser bookmarks",
+              "यूज़र के ब्राउज़र बुकमार्क में"
+            ],
+            [
+              "A list of local Git aliases",
+              "लोकल Git एलियस की सूची में"
+            ],
+            [
+              "The repository's avatar gallery",
+              "रिपॉज़िटरी की अवतार गैलरी में"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The database provides published advisories that Dependabot can use to flag affected repositories.",
+            "इस डेटाबेस में प्रकाशित सुरक्षा सलाह होती हैं जिनसे Dependabot प्रभावित रिपॉज़िटरी दिखा सकता है।"
+          ],
+          "source": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-security-updates"
+        },
+        {
+          "q": [
+            "Which branch protection option requires the pull request branch to be current with its base before merging?",
+            "कौन-सा ब्रांच सुरक्षा विकल्प मर्ज से पहले पुल रिक्वेस्ट ब्रांच को उसकी बेस ब्रांच के साथ अप-टू-डेट रखता है?"
+          ],
+          "o": [
+            [
+              "Loose required status checks",
+              "ढीले अनिवार्य स्टेटस चेक"
+            ],
+            [
+              "Conversation resolution alone",
+              "केवल बातचीत का समाधान"
+            ],
+            [
+              "Signed commits alone",
+              "केवल हस्ताक्षरित कमिट"
+            ],
+            [
+              "Strict required status checks",
+              "सख्त अनिवार्य स्टेटस चेक"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Strict checks require the head branch to be up to date with the base branch before merging.",
+            "सख्त जाँच में मर्ज से पहले हेड ब्रांच बेस ब्रांच के साथ अप-टू-डेट होनी चाहिए।"
+          ],
+          "source": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches"
+        },
+        {
+          "q": [
+            "What should you do to the incoming commit when push protection identifies a genuine secret in it?",
+            "पुश प्रोटेक्शन आने वाले कमिट में असली गोपनीय कुंजी पकड़ ले तो कमिट के साथ क्या करें?"
+          ],
+          "o": [
+            [
+              "Rename the repository only",
+              "केवल रिपॉज़िटरी का नाम बदलें"
+            ],
+            [
+              "Put the credential in a different tracked file",
+              "क्रेडेंशियल दूसरी ट्रैक की गई फ़ाइल में डालें"
+            ],
+            [
+              "Remove the secret from the affected commit before pushing",
+              "पुश से पहले प्रभावित कमिट से गोपनीय कुंजी हटाएँ"
+            ],
+            [
+              "Keep the credential and shorten the commit message",
+              "क्रेडेंशियल रखकर कमिट संदेश छोटा करें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Remove the sensitive value from the incoming history before retrying the push.",
+            "दोबारा पुश से पहले आने वाले कमिट इतिहास से संवेदनशील मान हटाएँ।"
+          ],
+          "source": "https://docs.github.com/en/code-security/how-tos/secure-your-secrets/work-with-leak-prevention/push-protection-on-the-command-line"
+        }
+      ],
+      "pass": 15
     }
   ]
 }
