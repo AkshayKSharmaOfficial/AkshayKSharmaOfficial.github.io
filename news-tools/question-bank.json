@@ -589,6 +589,595 @@
         }
       ],
       "pass": 15
+    },
+    {
+      "title": [
+        "Financial Fraud Response and Prevention",
+        "वित्तीय ठगी से बचाव और प्रतिक्रिया"
+      ],
+      "pass": 15,
+      "questions": [
+        {
+          "q": [
+            "What should you do if a SIM suddenly loses service without explanation?",
+            "सिम की सेवा अचानक बिना कारण बंद हो जाए तो क्या करें?"
+          ],
+          "o": [
+            [
+              "Contact your carrier using an official channel",
+              "आधिकारिक माध्यम से मोबाइल कंपनी से संपर्क करें"
+            ],
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ],
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ],
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Contact your carrier using an official channel",
+            "आधिकारिक माध्यम से मोबाइल कंपनी से संपर्क करें"
+          ]
+        },
+        {
+          "q": [
+            "How can you check whether a payment actually arrived?",
+            "भुगतान वास्तव में आया है या नहीं कैसे जाँचें?"
+          ],
+          "o": [
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ],
+            [
+              "Check your own bank transaction history",
+              "अपने बैंक की लेनदेन हिस्ट्री देखें"
+            ],
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ],
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Check your own bank transaction history",
+            "अपने बैंक की लेनदेन हिस्ट्री देखें"
+          ]
+        },
+        {
+          "q": [
+            "A caller asks you to keep a financial investigation secret. What is safer?",
+            "कॉलर वित्तीय जाँच को गुप्त रखने को कहे तो सुरक्षित कदम क्या है?"
+          ],
+          "o": [
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ],
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ],
+            [
+              "Independently contact the relevant authority",
+              "संबंधित प्राधिकरण से स्वतंत्र रूप से संपर्क करें"
+            ],
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Independently contact the relevant authority",
+            "संबंधित प्राधिकरण से स्वतंत्र रूप से संपर्क करें"
+          ]
+        },
+        {
+          "q": [
+            "What should you do before donating an old laptop?",
+            "पुराना लैपटॉप दान करने से पहले क्या करें?"
+          ],
+          "o": [
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ],
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ],
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ],
+            [
+              "Securely erase personal data",
+              "व्यक्तिगत डेटा सुरक्षित तरीके से मिटाएँ"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Securely erase personal data",
+            "व्यक्तिगत डेटा सुरक्षित तरीके से मिटाएँ"
+          ]
+        },
+        {
+          "q": [
+            "What does a credit report help you detect?",
+            "क्रेडिट रिपोर्ट किसका पता लगाने में मदद करती है?"
+          ],
+          "o": [
+            [
+              "Unfamiliar loans opened in your name",
+              "आपके नाम पर लिए गए अनजान ऋण"
+            ],
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ],
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ],
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Unfamiliar loans opened in your name",
+            "आपके नाम पर लिए गए अनजान ऋण"
+          ]
+        },
+        {
+          "q": [
+            "How should you verify a changed supplier bank account?",
+            "आपूर्तिकर्ता का बदला हुआ बैंक खाता कैसे सत्यापित करें?"
+          ],
+          "o": [
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ],
+            [
+              "Call a previously verified contact number",
+              "पहले से सत्यापित नंबर पर कॉल करें"
+            ],
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ],
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Call a previously verified contact number",
+            "पहले से सत्यापित नंबर पर कॉल करें"
+          ]
+        },
+        {
+          "q": [
+            "What should you do if a remote support session is no longer needed?",
+            "रिमोट सपोर्ट सत्र की जरूरत समाप्त होने पर क्या करें?"
+          ],
+          "o": [
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ],
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ],
+            [
+              "End the session and revoke unnecessary access",
+              "सत्र समाप्त करें और अनावश्यक अनुमति हटाएँ"
+            ],
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "End the session and revoke unnecessary access",
+            "सत्र समाप्त करें और अनावश्यक अनुमति हटाएँ"
+          ]
+        },
+        {
+          "q": [
+            "What should you preserve after an online financial fraud?",
+            "ऑनलाइन वित्तीय ठगी के बाद क्या सुरक्षित रखें?"
+          ],
+          "o": [
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ],
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ],
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ],
+            [
+              "Transaction references and relevant messages",
+              "लेनदेन संदर्भ और संबंधित संदेश"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Transaction references and relevant messages",
+            "लेनदेन संदर्भ और संबंधित संदेश"
+          ]
+        },
+        {
+          "q": [
+            "What is the Indian financial cyber fraud helpline?",
+            "भारत में वित्तीय साइबर ठगी की हेल्पलाइन क्या है?"
+          ],
+          "o": [
+            [
+              "1930",
+              "1930"
+            ],
+            [
+              "1900",
+              "1900"
+            ],
+            [
+              "1931",
+              "1931"
+            ],
+            [
+              "1309",
+              "1309"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "1930",
+            "1930"
+          ]
+        },
+        {
+          "q": [
+            "Which portal accepts cybercrime reports in India?",
+            "भारत में साइबर अपराध की रिपोर्ट किस पोर्टल पर की जा सकती है?"
+          ],
+          "o": [
+            [
+              "A random social media page",
+              "कोई भी सोशल मीडिया पेज"
+            ],
+            [
+              "cybercrime.gov.in",
+              "cybercrime.gov.in"
+            ],
+            [
+              "example.com",
+              "example.com"
+            ],
+            [
+              "localhost",
+              "localhost"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "cybercrime.gov.in",
+            "cybercrime.gov.in"
+          ]
+        },
+        {
+          "q": [
+            "What should you do with an unexpected refund request from a stranger?",
+            "अनजान व्यक्ति की अचानक रिफंड माँग पर क्या करें?"
+          ],
+          "o": [
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ],
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ],
+            [
+              "Verify the transaction with your bank first",
+              "पहले बैंक से लेनदेन सत्यापित करें"
+            ],
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Verify the transaction with your bank first",
+            "पहले बैंक से लेनदेन सत्यापित करें"
+          ]
+        },
+        {
+          "q": [
+            "What is safer when an online seller insists on moving off the marketplace?",
+            "ऑनलाइन विक्रेता प्लेटफॉर्म से बाहर सौदा करने पर जोर दे तो क्या सुरक्षित है?"
+          ],
+          "o": [
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ],
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ],
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ],
+            [
+              "Keep communication and payment within protected channels",
+              "सुरक्षित माध्यमों में बातचीत और भुगतान रखें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Keep communication and payment within protected channels",
+            "सुरक्षित माध्यमों में बातचीत और भुगतान रखें"
+          ]
+        },
+        {
+          "q": [
+            "Why review automatic payment mandates periodically?",
+            "स्वचालित भुगतान की अनुमतियों की समय-समय पर समीक्षा क्यों करें?"
+          ],
+          "o": [
+            [
+              "To identify and cancel unwanted recurring payments",
+              "अनचाहे नियमित भुगतान पहचानने और रोकने के लिए"
+            ],
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ],
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ],
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "To identify and cancel unwanted recurring payments",
+            "अनचाहे नियमित भुगतान पहचानने और रोकने के लिए"
+          ]
+        },
+        {
+          "q": [
+            "What should you do before paying a charity found in a forwarded message?",
+            "फॉरवर्ड संदेश में मिले दान संगठन को भुगतान करने से पहले क्या करें?"
+          ],
+          "o": [
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ],
+            [
+              "Independently verify the organisation",
+              "संगठन का स्वतंत्र सत्यापन करें"
+            ],
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ],
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Independently verify the organisation",
+            "संगठन का स्वतंत्र सत्यापन करें"
+          ]
+        },
+        {
+          "q": [
+            "How should you handle a suspicious loan app demanding contact access?",
+            "संपर्क सूची की अनुमति माँगने वाले संदिग्ध ऋण ऐप से कैसे निपटें?"
+          ],
+          "o": [
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ],
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ],
+            [
+              "Avoid installing it and verify the lender",
+              "उसे इंस्टॉल न करें और ऋणदाता का सत्यापन करें"
+            ],
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Avoid installing it and verify the lender",
+            "उसे इंस्टॉल न करें और ऋणदाता का सत्यापन करें"
+          ]
+        },
+        {
+          "q": [
+            "What is safer if your card is missing?",
+            "कार्ड गुम हो जाए तो क्या सुरक्षित है?"
+          ],
+          "o": [
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ],
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ],
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ],
+            [
+              "Block or freeze it through official banking channels",
+              "आधिकारिक बैंकिंग माध्यम से उसे ब्लॉक या फ्रीज करें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Block or freeze it through official banking channels",
+            "आधिकारिक बैंकिंग माध्यम से उसे ब्लॉक या फ्रीज करें"
+          ]
+        },
+        {
+          "q": [
+            "Why enable transaction alerts?",
+            "लेनदेन अलर्ट क्यों चालू रखें?"
+          ],
+          "o": [
+            [
+              "To notice unauthorised transactions quickly",
+              "अनधिकृत लेनदेन का जल्दी पता लगाने के लिए"
+            ],
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ],
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ],
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "To notice unauthorised transactions quickly",
+            "अनधिकृत लेनदेन का जल्दी पता लगाने के लिए"
+          ]
+        },
+        {
+          "q": [
+            "What should you check before scanning a merchant QR code?",
+            "व्यापारी का QR कोड स्कैन करने से पहले क्या जाँचें?"
+          ],
+          "o": [
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ],
+            [
+              "Whether the code belongs to the intended merchant",
+              "क्या कोड सही व्यापारी का है"
+            ],
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ],
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Whether the code belongs to the intended merchant",
+            "क्या कोड सही व्यापारी का है"
+          ]
+        },
+        {
+          "q": [
+            "What should you do if a bank dispute message contains an unfamiliar link?",
+            "बैंक विवाद संदेश में अनजान लिंक हो तो क्या करें?"
+          ],
+          "o": [
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ],
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ],
+            [
+              "Open the official banking app independently",
+              "आधिकारिक बैंकिंग ऐप स्वयं खोलें"
+            ],
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Open the official banking app independently",
+            "आधिकारिक बैंकिंग ऐप स्वयं खोलें"
+          ]
+        },
+        {
+          "q": [
+            "How should you respond to a stranger requesting your bank statement for a prize?",
+            "पुरस्कार के लिए बैंक स्टेटमेंट माँगने वाले अनजान व्यक्ति को क्या जवाब दें?"
+          ],
+          "o": [
+            [
+              "Trust the unsolicited message",
+              "अनचाहे संदेश पर भरोसा करें"
+            ],
+            [
+              "Share your banking password publicly",
+              "बैंकिंग पासवर्ड सार्वजनिक करें"
+            ],
+            [
+              "Ignore all security checks",
+              "सभी सुरक्षा जाँच अनदेखी करें"
+            ],
+            [
+              "Decline and verify the prize through official sources",
+              "मना करें और आधिकारिक स्रोत से पुरस्कार सत्यापित करें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Decline and verify the prize through official sources",
+            "मना करें और आधिकारिक स्रोत से पुरस्कार सत्यापित करें"
+          ]
+        }
+      ]
     }
   ]
 }
