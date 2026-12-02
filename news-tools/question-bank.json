@@ -1178,6 +1178,595 @@
           ]
         }
       ]
+    },
+    {
+      "title": [
+        "AI Security and Deepfake Awareness",
+        "AI सुरक्षा और डीपफेक जागरूकता"
+      ],
+      "pass": 15,
+      "questions": [
+        {
+          "q": [
+            "What should a family agree on before an emergency involving a suspected cloned voice?",
+            "नकली आवाज वाली आपात स्थिति से पहले परिवार क्या तय करे?"
+          ],
+          "o": [
+            [
+              "A private verification phrase",
+              "एक निजी सत्यापन वाक्य"
+            ],
+            [
+              "A public hashtag",
+              "सार्वजनिक हैशटैग"
+            ],
+            [
+              "A shared public PIN",
+              "सार्वजनिक साझा पिन"
+            ],
+            [
+              "A ringtone",
+              "रिंगटोन"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "A private verification phrase",
+            "एक निजी सत्यापन वाक्य"
+          ]
+        },
+        {
+          "q": [
+            "Does a realistic AI video alone prove an event happened?",
+            "क्या वास्तविक दिखने वाला AI वीडियो घटना का प्रमाण है?"
+          ],
+          "o": [
+            [
+              "Only if colourful",
+              "केवल रंगीन होने पर"
+            ],
+            [
+              "No, independent evidence is needed",
+              "नहीं, स्वतंत्र प्रमाण जरूरी है"
+            ],
+            [
+              "Yes, always",
+              "हाँ, हमेशा"
+            ],
+            [
+              "Only if vertical",
+              "केवल वर्टिकल होने पर"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "No, independent evidence is needed",
+            "नहीं, स्वतंत्र प्रमाण जरूरी है"
+          ]
+        },
+        {
+          "q": [
+            "What is a prompt injection in an AI document workflow?",
+            "AI दस्तावेज प्रक्रिया में प्रॉम्प्ट इंजेक्शन क्या है?"
+          ],
+          "o": [
+            [
+              "A file compression method",
+              "फाइल संपीड़न विधि"
+            ],
+            [
+              "A display setting",
+              "डिस्प्ले सेटिंग"
+            ],
+            [
+              "Untrusted content attempting to override instructions",
+              "अविश्वसनीय सामग्री द्वारा निर्देश बदलने का प्रयास"
+            ],
+            [
+              "A battery fault",
+              "बैटरी की खराबी"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Untrusted content attempting to override instructions",
+            "अविश्वसनीय सामग्री द्वारा निर्देश बदलने का प्रयास"
+          ]
+        },
+        {
+          "q": [
+            "Before uploading a confidential contract to an AI service, what should you check?",
+            "गोपनीय अनुबंध AI सेवा पर डालने से पहले क्या जाँचें?"
+          ],
+          "o": [
+            [
+              "Only font size",
+              "केवल फॉन्ट आकार"
+            ],
+            [
+              "Only upload speed",
+              "केवल अपलोड गति"
+            ],
+            [
+              "Only screen resolution",
+              "केवल स्क्रीन रिजॉल्यूशन"
+            ],
+            [
+              "Organisational policy and data handling terms",
+              "संस्था की नीति और डेटा प्रबंधन शर्तें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Organisational policy and data handling terms",
+            "संस्था की नीति और डेटा प्रबंधन शर्तें"
+          ]
+        },
+        {
+          "q": [
+            "What does an AI hallucination mean?",
+            "AI हैलुसिनेशन का क्या अर्थ है?"
+          ],
+          "o": [
+            [
+              "A plausible but unsupported or false output",
+              "विश्वसनीय दिखने वाला लेकिन अप्रमाणित या गलत उत्तर"
+            ],
+            [
+              "A verified citation",
+              "सत्यापित संदर्भ"
+            ],
+            [
+              "An encrypted backup",
+              "एन्क्रिप्टेड बैकअप"
+            ],
+            [
+              "A hardware upgrade",
+              "हार्डवेयर अपग्रेड"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "A plausible but unsupported or false output",
+            "विश्वसनीय दिखने वाला लेकिन अप्रमाणित या गलत उत्तर"
+          ]
+        },
+        {
+          "q": [
+            "How should you handle an AI-generated legal citation?",
+            "AI द्वारा दिए गए कानूनी संदर्भ का क्या करें?"
+          ],
+          "o": [
+            [
+              "Translate it and trust it",
+              "अनुवाद करके भरोसा करें"
+            ],
+            [
+              "Verify it against the original legal source",
+              "मूल कानूनी स्रोत से सत्यापित करें"
+            ],
+            [
+              "Assume it exists",
+              "मान लें कि वह मौजूद है"
+            ],
+            [
+              "Check only punctuation",
+              "केवल विराम चिह्न देखें"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Verify it against the original legal source",
+            "मूल कानूनी स्रोत से सत्यापित करें"
+          ]
+        },
+        {
+          "q": [
+            "Can the absence of a watermark prove an image is authentic?",
+            "क्या वॉटरमार्क न होना फोटो की प्रामाणिकता सिद्ध करता है?"
+          ],
+          "o": [
+            [
+              "Only on weekends",
+              "केवल सप्ताहांत में"
+            ],
+            [
+              "Only on phones",
+              "केवल फोन पर"
+            ],
+            [
+              "No",
+              "नहीं"
+            ],
+            [
+              "Yes, always",
+              "हाँ, हमेशा"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "No",
+            "नहीं"
+          ]
+        },
+        {
+          "q": [
+            "What should an AI assistant be allowed to access at work?",
+            "कार्यस्थल पर AI सहायक को कितनी पहुँच दें?"
+          ],
+          "o": [
+            [
+              "Every employee account",
+              "हर कर्मचारी का खाता"
+            ],
+            [
+              "All customer passwords",
+              "सभी ग्राहक पासवर्ड"
+            ],
+            [
+              "All private keys",
+              "सभी निजी कुंजियाँ"
+            ],
+            [
+              "Only resources necessary for authorised tasks",
+              "अधिकृत कार्यों के लिए आवश्यक संसाधन"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Only resources necessary for authorised tasks",
+            "अधिकृत कार्यों के लिए आवश्यक संसाधन"
+          ]
+        },
+        {
+          "q": [
+            "What is safer before running code suggested by AI?",
+            "AI द्वारा सुझाया कोड चलाने से पहले क्या सुरक्षित है?"
+          ],
+          "o": [
+            [
+              "Review and test it in an isolated environment",
+              "समीक्षा करें और अलग वातावरण में टेस्ट करें"
+            ],
+            [
+              "Run it as administrator immediately",
+              "तुरंत एडमिन के रूप में चलाएँ"
+            ],
+            [
+              "Disable security tools",
+              "सुरक्षा उपकरण बंद करें"
+            ],
+            [
+              "Publish secret keys",
+              "गुप्त कुंजियाँ प्रकाशित करें"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Review and test it in an isolated environment",
+            "समीक्षा करें और अलग वातावरण में टेस्ट करें"
+          ]
+        },
+        {
+          "q": [
+            "What should you do when an AI tool requests an unnecessary permission?",
+            "AI टूल अनावश्यक अनुमति माँगे तो क्या करें?"
+          ],
+          "o": [
+            [
+              "Turn off device lock",
+              "डिवाइस लॉक बंद करें"
+            ],
+            [
+              "Deny the permission",
+              "अनुमति अस्वीकार करें"
+            ],
+            [
+              "Grant every permission",
+              "हर अनुमति दें"
+            ],
+            [
+              "Share recovery codes",
+              "रिकवरी कोड साझा करें"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Deny the permission",
+            "अनुमति अस्वीकार करें"
+          ]
+        },
+        {
+          "q": [
+            "What is the purpose of human approval before AI sends a sensitive email?",
+            "AI द्वारा संवेदनशील ईमेल भेजने से पहले मानव अनुमोदन क्यों जरूरी है?"
+          ],
+          "o": [
+            [
+              "To change the keyboard",
+              "कीबोर्ड बदलने के लिए"
+            ],
+            [
+              "To remove encryption",
+              "एन्क्रिप्शन हटाने के लिए"
+            ],
+            [
+              "To catch errors and unauthorised disclosures",
+              "गलतियाँ और अनधिकृत खुलासे रोकने के लिए"
+            ],
+            [
+              "To enlarge attachments",
+              "अटैचमेंट बड़ा करने के लिए"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "To catch errors and unauthorised disclosures",
+            "गलतियाँ और अनधिकृत खुलासे रोकने के लिए"
+          ]
+        },
+        {
+          "q": [
+            "What can a reverse image search help discover?",
+            "रिवर्स इमेज सर्च किसका पता लगाने में मदद कर सकती है?"
+          ],
+          "o": [
+            [
+              "A person's private password",
+              "व्यक्ति का निजी पासवर्ड"
+            ],
+            [
+              "A guaranteed AI detection result",
+              "गारंटीकृत AI पहचान परिणाम"
+            ],
+            [
+              "A phone's battery health",
+              "फोन की बैटरी स्थिति"
+            ],
+            [
+              "Earlier appearances of an image online",
+              "इंटरनेट पर फोटो के पुराने उपयोग"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Earlier appearances of an image online",
+            "इंटरनेट पर फोटो के पुराने उपयोग"
+          ]
+        },
+        {
+          "q": [
+            "How should an AI-generated medical claim be checked?",
+            "AI द्वारा किए गए चिकित्सा दावे की जाँच कैसे करें?"
+          ],
+          "o": [
+            [
+              "Consult reliable medical sources or a qualified clinician",
+              "विश्वसनीय चिकित्सा स्रोत या योग्य चिकित्सक से जाँचें"
+            ],
+            [
+              "Count its emojis",
+              "इमोजी गिनें"
+            ],
+            [
+              "Trust its confident tone",
+              "आत्मविश्वास भरे स्वर पर भरोसा करें"
+            ],
+            [
+              "Check its background colour",
+              "पृष्ठभूमि का रंग देखें"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Consult reliable medical sources or a qualified clinician",
+            "विश्वसनीय चिकित्सा स्रोत या योग्य चिकित्सक से जाँचें"
+          ]
+        },
+        {
+          "q": [
+            "What should you do if an AI tool accidentally exposes an API key?",
+            "AI टूल गलती से API कुंजी उजागर करे तो क्या करें?"
+          ],
+          "o": [
+            [
+              "Rename the chat only",
+              "केवल चैट का नाम बदलें"
+            ],
+            [
+              "Revoke and replace the exposed key",
+              "उजागर कुंजी रद्द करके बदलें"
+            ],
+            [
+              "Reuse it everywhere",
+              "हर जगह वही उपयोग करें"
+            ],
+            [
+              "Post it publicly",
+              "सार्वजनिक करें"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Revoke and replace the exposed key",
+            "उजागर कुंजी रद्द करके बदलें"
+          ]
+        },
+        {
+          "q": [
+            "What is a safe response to a deepfake blackmail threat?",
+            "डीपफेक ब्लैकमेल की धमकी पर सुरक्षित प्रतिक्रिया क्या है?"
+          ],
+          "o": [
+            [
+              "Publish more private photos",
+              "और निजी फोटो प्रकाशित करें"
+            ],
+            [
+              "Delete all evidence",
+              "सभी प्रमाण मिटाएँ"
+            ],
+            [
+              "Preserve evidence and report the threat",
+              "प्रमाण सुरक्षित रखें और धमकी की रिपोर्ट करें"
+            ],
+            [
+              "Immediately pay the attacker",
+              "हमलावर को तुरंत भुगतान करें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Preserve evidence and report the threat",
+            "प्रमाण सुरक्षित रखें और धमकी की रिपोर्ट करें"
+          ]
+        },
+        {
+          "q": [
+            "Why should AI-generated news be checked against multiple credible sources?",
+            "AI द्वारा बनाई खबर कई विश्वसनीय स्रोतों से क्यों जाँचें?"
+          ],
+          "o": [
+            [
+              "It is always encrypted",
+              "वह हमेशा एन्क्रिप्टेड होती है"
+            ],
+            [
+              "It cannot contain text",
+              "उसमें टेक्स्ट नहीं हो सकता"
+            ],
+            [
+              "It is always official",
+              "वह हमेशा आधिकारिक होती है"
+            ],
+            [
+              "It may contain fabricated claims",
+              "उसमें मनगढ़ंत दावे हो सकते हैं"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "It may contain fabricated claims",
+            "उसमें मनगढ़ंत दावे हो सकते हैं"
+          ]
+        },
+        {
+          "q": [
+            "What should you remove from a dataset before sharing it with an AI service when identifiers are unnecessary?",
+            "पहचान जरूरी न हो तो AI सेवा को डेटासेट देने से पहले क्या हटाएँ?"
+          ],
+          "o": [
+            [
+              "Personal identifiers",
+              "व्यक्तिगत पहचान संबंधी जानकारी"
+            ],
+            [
+              "All column headings",
+              "सभी कॉलम शीर्षक"
+            ],
+            [
+              "All dates regardless of need",
+              "जरूरत की परवाह किए बिना सभी तारीखें"
+            ],
+            [
+              "The file extension",
+              "फाइल एक्सटेंशन"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Personal identifiers",
+            "व्यक्तिगत पहचान संबंधी जानकारी"
+          ]
+        },
+        {
+          "q": [
+            "Can an AI detector alone conclusively establish that a video is fake?",
+            "क्या केवल AI डिटेक्टर निर्णायक रूप से वीडियो को नकली सिद्ध कर सकता है?"
+          ],
+          "o": [
+            [
+              "Yes, if the video is short",
+              "हाँ, यदि वीडियो छोटा हो"
+            ],
+            [
+              "No, detectors can make mistakes",
+              "नहीं, डिटेक्टर गलतियाँ कर सकते हैं"
+            ],
+            [
+              "Yes, in every case",
+              "हाँ, हर मामले में"
+            ],
+            [
+              "Yes, if free",
+              "हाँ, यदि मुफ्त हो"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "No, detectors can make mistakes",
+            "नहीं, डिटेक्टर गलतियाँ कर सकते हैं"
+          ]
+        },
+        {
+          "q": [
+            "How should an organisation handle AI access after an employee leaves?",
+            "कर्मचारी के जाने के बाद संस्था उसकी AI पहुँच का क्या करे?"
+          ],
+          "o": [
+            [
+              "Publish credentials",
+              "लॉगिन जानकारी प्रकाशित करें"
+            ],
+            [
+              "Transfer access to strangers",
+              "अनजान लोगों को पहुँच दें"
+            ],
+            [
+              "Revoke access and relevant tokens",
+              "पहुँच और संबंधित टोकन रद्द करें"
+            ],
+            [
+              "Keep access forever",
+              "हमेशा पहुँच बनाए रखें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Revoke access and relevant tokens",
+            "पहुँच और संबंधित टोकन रद्द करें"
+          ]
+        },
+        {
+          "q": [
+            "What should you check before acting on an AI-generated financial recommendation?",
+            "AI की वित्तीय सिफारिश पर कार्रवाई से पहले क्या जाँचें?"
+          ],
+          "o": [
+            [
+              "Only the number of words",
+              "केवल शब्दों की संख्या"
+            ],
+            [
+              "Only the chatbot avatar",
+              "केवल चैटबॉट का अवतार"
+            ],
+            [
+              "Only the response speed",
+              "केवल उत्तर की गति"
+            ],
+            [
+              "Independent reliable information and associated risks",
+              "स्वतंत्र विश्वसनीय जानकारी और संबंधित जोखिम"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Independent reliable information and associated risks",
+            "स्वतंत्र विश्वसनीय जानकारी और संबंधित जोखिम"
+          ]
+        }
+      ]
     }
   ]
 }
