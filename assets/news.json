@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-02T19:14:14.332Z",
- "lastAttempt": "2026-12-02T19:14:14.332Z",
+ "lastSuccess": "2026-12-02T19:31:56.250Z",
+ "lastAttempt": "2026-12-02T19:31:56.250Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T19:14:14.332Z",
-   "lastSuccess": "2026-12-02T19:14:14.332Z",
+   "checkedAt": "2026-12-02T19:31:56.250Z",
+   "lastSuccess": "2026-12-02T19:31:56.250Z",
    "etag": null,
-   "lastModified": "Wed, 2 Dec 2026 17:34:50 GMT"
+   "lastModified": "Wed, 2 Dec 2026 19:30:19 GMT"
   },
   {
    "id": "bleeping",
@@ -22,20 +22,20 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T19:14:14.332Z",
-   "lastSuccess": "2026-12-02T19:14:14.332Z",
-   "etag": "1ed2a6d7dbb50fdd6cd4026db689fd32",
-   "lastModified": "Wed, 02 Dec 2026 19:08:57 GMT"
+   "checkedAt": "2026-12-02T19:31:56.250Z",
+   "lastSuccess": "2026-12-02T19:31:56.250Z",
+   "etag": "40fa4416bfa351d38a09172b194ddd42",
+   "lastModified": "Wed, 02 Dec 2026 19:30:58 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T19:14:14.332Z",
-   "lastSuccess": "2026-12-02T19:14:14.332Z",
+   "checkedAt": "2026-12-02T19:31:56.250Z",
+   "lastSuccess": "2026-12-02T19:31:56.250Z",
    "etag": null,
    "lastModified": "Wed, 02 Dec 2026 18:56:19 GMT"
   },
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T19:14:14.332Z",
-   "lastSuccess": "2026-12-02T19:14:14.332Z",
+   "checkedAt": "2026-12-02T19:31:56.250Z",
+   "lastSuccess": "2026-12-02T19:31:56.250Z",
    "etag": "\"f8752837e5823b6d39cb1b343f6ff213\"",
    "lastModified": "Wed, 02 Dec 2026 14:41:39 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T19:14:14.332Z",
-   "lastSuccess": "2026-12-02T19:14:14.332Z",
+   "checkedAt": "2026-12-02T19:31:56.250Z",
+   "lastSuccess": "2026-12-02T19:31:56.250Z",
    "etag": null,
-   "lastModified": "Wed, 02 Dec 2026 19:14:16 GMT"
+   "lastModified": "Wed, 02 Dec 2026 19:31:56 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,45 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T19:14:14.332Z",
-   "lastSuccess": "2026-12-02T19:14:14.332Z",
+   "checkedAt": "2026-12-02T19:31:56.250Z",
+   "lastSuccess": "2026-12-02T19:31:56.250Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "1fce8e6e7150821f",
+   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+   "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-02T19:30:57.000Z",
+   "categories": [
+    "breach",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-02T19:31:56.250Z"
+  },
+  {
+   "id": "01775fae439c0c4b",
+   "title": "Foxconn confirms security breach after hackers demand $15 million",
+   "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+   "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-02T19:28:48.000Z",
+   "categories": [
+    "ransomware",
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-02T19:31:56.250Z"
+  },
   {
    "id": "6edb6da27007e11c",
    "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
@@ -2959,35 +2991,6 @@
    "categories": [
     "breach",
     "attack"
-   ],
-   "firstSeen": "2026-11-24T15:48:09.468Z"
-  },
-  {
-   "id": "1c72123964b88316",
-   "title": "New Shirudo tool uses AI to shield unpatched Linux systems from exploits",
-   "url": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
-   "summary": "OpenAI and Cisco launched an open-source Linux security tool named Shirudo that deploys temporary runtime protections to block vulnerability exploitation while administrators prepare and roll out patches, without restarting services. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-24T13:34:23.000Z",
-   "categories": [
-    "vuln",
-    "ai"
-   ],
-   "firstSeen": "2026-11-24T15:48:09.468Z"
-  },
-  {
-   "id": "5415f48ad5b67739",
-   "title": "Anthropic Expands Enterprise Safeguards for Detecting AI Misuse",
-   "url": "https://www.securityweek.com/anthropic-expands-enterprise-safeguards-for-detecting-ai-misuse/",
-   "summary": "EFS helps zero-retention customers spot Claude misuse spread across many requests while keeping conversation data in their own cloud. The post Anthropic Expands Enterprise Safeguards for Detecting AI Misuse appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-11-24T13:30:23.000Z",
-   "categories": [
-    "ai"
    ],
    "firstSeen": "2026-11-24T15:48:09.468Z"
   }
