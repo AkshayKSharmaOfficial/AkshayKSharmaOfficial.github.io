@@ -1,12 +1,14 @@
-// Starts the real server on a temporary site folder (with the real quiz-data.js) and exercises the quiz/verify/admin API over HTTP.
+// Exercise the standalone quiz API over loopback and test file isolation separately on the site server.
 import test from "node:test";
 import assert from "node:assert/strict";
 import { promises as fs } from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { spawn } from "node:child_process";
+import { createServer } from "node:http";
+import { once } from "node:events";
 import { fileURLToPath } from "node:url";
-import { maskName, csvCell } from "../quiz-api.mjs";
+import { createQuizApi, maskName, csvCell } from "../quiz-api.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(here, "..", "..");
@@ -16,14 +18,33 @@ const TOKEN = "test-admin-token-1234567890";
 
 function todayId(rnd = "ABC234") { const d = new Date(); const p = (n) => String(n).padStart(2, "0"); return `AKS-${d.getUTCFullYear()}${p(d.getUTCMonth() + 1)}${p(d.getUTCDate())}-${rnd}`; }
 
-async function withServer(env, fn) {
+async function withServer({ ADMIN_TOKEN: adminToken }, fn) {
+  const dir = await fs.mkdtemp(path.join(os.tmpdir(), "aks-quiz-"));
+  const api = createQuizApi({ siteDir: dir, dataDir: path.join(dir, "data"), adminToken });
+  const server = createServer(async (req, res) => {
+    const url = new URL(req.url, "http://localhost");
+    if (!await api.handle(req, res, url.pathname)) res.writeHead(404).end();
+  });
+  try {
+    await fs.mkdir(path.join(dir, "assets"));
+    await fs.copyFile(path.join(root, "assets", "quiz-data.js"), path.join(dir, "assets", "quiz-data.js"));
+    server.listen(0, "127.0.0.1");
+    await once(server, "listening");
+    await fn(`http://127.0.0.1:${server.address().port}`, dir);
+  } finally {
+    if (server.listening) await new Promise(resolve => server.close(resolve));
+    await fs.rm(dir, { recursive: true, force: true });
+  }
+}
+
+async function withSiteServer(fn) {
   const dir = await fs.mkdtemp(path.join(os.tmpdir(), "aks-quiz-"));
   await fs.mkdir(path.join(dir, "assets"));
   await fs.copyFile(path.join(root, "assets", "quiz-data.js"), path.join(dir, "assets", "quiz-data.js"));
   await fs.writeFile(path.join(dir, "index.html"), "<h1>home</h1>");
   await fs.writeFile(path.join(dir, ".env"), "ADMIN_TOKEN=secret-should-never-be-served");
   const port = 20000 + Math.floor(Math.random() * 20000);
-  const child = spawn(process.execPath, [serve, "--site", dir, "--port", String(port)], { env: { ...process.env, NEWS_OFFLINE: "1", ...env }, stdio: ["ignore", "pipe", "pipe"] });
+  const child = spawn(process.execPath, [serve, "--site", dir, "--port", String(port)], { env: { ...process.env, NEWS_OFFLINE: "1" }, stdio: ["ignore", "pipe", "pipe"] });
   let out = ""; child.stdout.on("data", (d) => (out += d));
   try {
     for (let i = 0; i < 50 && !/\[site\]/.test(out); i++) await new Promise((r) => setTimeout(r, 100));
@@ -115,8 +136,9 @@ test("admin CSV: off without ADMIN_TOKEN, 401 with a wrong token, correct token 
 });
 
 test("private files are never served: results, .env, server code, package.json", async () => {
-  await withServer({ ADMIN_TOKEN: TOKEN }, async (base) => {
-    await post(base, good({ id: todayId("PRV234") }));
+  await withSiteServer(async (base, dir) => {
+    await fs.mkdir(path.join(dir, "data"), { recursive: true });
+    await fs.writeFile(path.join(dir, "data", "quiz-results.jsonl"), "private test result");
     for (const p of ["/data/quiz-results.jsonl", "/data/", "/.env", "/news-tools/serve.mjs", "/news-tools/quiz-api.mjs", "/package.json", "/%2e%2e/etc/passwd", "/.git/config"]) {
       const r = await fetch(base + p); assert.ok([403, 404].includes(r.status), p + " -> " + r.status);
       assert.ok(!(await r.text()).includes("secret-should-never-be-served"));

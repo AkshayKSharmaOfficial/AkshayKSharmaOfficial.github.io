@@ -6030,6 +6030,1224 @@
         }
       ],
       "pass": 15
+    },
+    {
+      "title": [
+        "Secure Data Disposal and Media Sanitization",
+        "डेटा का सुरक्षित निपटान और मीडिया सैनिटाइज़ेशन"
+      ],
+      "questions": [
+        {
+          "q": [
+            "What is the objective of media sanitization under NIST SP 800-88 Rev. 2?",
+            "NIST SP 800-88 Rev. 2 के अनुसार मीडिया सैनिटाइज़ेशन का लक्ष्य क्या है?"
+          ],
+          "o": [
+            [
+              "Hide filenames from a single user",
+              "एक यूज़र से फ़ाइल नाम छिपाना"
+            ],
+            [
+              "Make backups smaller",
+              "बैकअप का आकार घटाना"
+            ],
+            [
+              "Label the drive as unused",
+              "ड्राइव पर इस्तेमाल नहीं हुई का लेबल लगाना"
+            ],
+            [
+              "Make access to target data infeasible for a given level of effort",
+              "तय स्तर के प्रयास से लक्षित डेटा पाना अव्यावहारिक बनाना"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Sanitization addresses recoverability of the data at a defined effort level.",
+            "सैनिटाइज़ेशन का संबंध तय स्तर के प्रयास से डेटा वापस पाने की संभावना से है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "Which sanitization method is designed to prevent recovery through ordinary, noninvasive use of a storage device's interface?",
+            "कौन-सा सैनिटाइज़ेशन तरीका स्टोरेज डिवाइस के सामान्य इंटरफ़ेस से डेटा वापस पाने से बचाता है?"
+          ],
+          "o": [
+            [
+              "Purge",
+              "पर्ज"
+            ],
+            [
+              "Destroy",
+              "नष्ट करना"
+            ],
+            [
+              "Clear",
+              "क्लियर"
+            ],
+            [
+              "Inventory",
+              "सूची बनाना"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Clear addresses simple recovery methods through the device interface.",
+            "क्लियर डिवाइस के इंटरफ़ेस से डेटा वापस पाने के सामान्य तरीकों को रोकता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "Which method aims to resist state-of-the-art laboratory recovery while potentially leaving the medium reusable?",
+            "कौन-सा तरीका आधुनिक लैब में डेटा रिकवरी का विरोध करता है, जबकि मीडिया दोबारा उपयोग के योग्य रह सकता है?"
+          ],
+          "o": [
+            [
+              "Clear",
+              "क्लियर"
+            ],
+            [
+              "Purge",
+              "पर्ज"
+            ],
+            [
+              "Destroy",
+              "नष्ट करना"
+            ],
+            [
+              "Inventory",
+              "सूची बनाना"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Purge provides stronger recovery resistance while potentially preserving device reuse.",
+            "पर्ज डेटा रिकवरी के विरुद्ध अधिक सुरक्षा देता है और डिवाइस दोबारा इस्तेमाल योग्य रह सकता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "Which sanitization method is intended to leave the medium unusable for storage after treatment?",
+            "कौन-सा सैनिटाइज़ेशन तरीका प्रक्रिया के बाद मीडिया को स्टोरेज के लिए अनुपयोगी बनाता है?"
+          ],
+          "o": [
+            [
+              "Destroy",
+              "नष्ट करना"
+            ],
+            [
+              "Clear",
+              "क्लियर"
+            ],
+            [
+              "Logical purge",
+              "लॉजिकल पर्ज"
+            ],
+            [
+              "Inventory",
+              "सूची बनाना"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Destroy renders the medium unusable as storage.",
+            "नष्ट करने की प्रक्रिया मीडिया को स्टोरेज के काम का नहीं छोड़ती।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "Why is degaussing inappropriate for a flash-based SSD?",
+            "फ़्लैश वाले SSD के लिए डीगॉसिंग उपयुक्त क्यों नहीं है?"
+          ],
+          "o": [
+            [
+              "Its capacity is always too small",
+              "उसकी क्षमता हमेशा बहुत कम होती है"
+            ],
+            [
+              "The SSD's connector is removable",
+              "SSD का कनेक्टर हटाया जा सकता है"
+            ],
+            [
+              "It needs a paper record first",
+              "उसे पहले कागज़ी रिकॉर्ड चाहिए"
+            ],
+            [
+              "Flash storage does not use magnetic recording",
+              "फ़्लैश स्टोरेज चुंबकीय रिकॉर्डिंग इस्तेमाल नहीं करता"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Degaussing acts on magnetic media and does not sanitize flash storage.",
+            "डीगॉसिंग चुंबकीय मीडिया पर काम करती है और फ़्लैश स्टोरेज सैनिटाइज़ नहीं करती।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "Why might ordinary host writes fail to reach all physical storage on an SSD?",
+            "सामान्य तरीके से डेटा लिखने पर SSD का पूरा भौतिक स्टोरेज क्यों कवर नहीं हो सकता?"
+          ],
+          "o": [
+            [
+              "Every SSD converts data into paper records",
+              "हर SSD डेटा को कागज़ी रिकॉर्ड में बदलता है"
+            ],
+            [
+              "Host writes reach only external network shares",
+              "होस्ट केवल बाहरी नेटवर्क शेयर पर लिख सकता है"
+            ],
+            [
+              "The device can abstract storage areas from ordinary read and write commands",
+              "डिवाइस कुछ स्टोरेज क्षेत्रों को सामान्य पढ़ने और लिखने वाले कमांड से अलग रख सकता है"
+            ],
+            [
+              "The file name fixes the physical location permanently",
+              "फ़ाइल नाम उसकी भौतिक जगह हमेशा के लिए तय कर देता है"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Device-specific sanitize functions can address storage beyond normal host write access.",
+            "डिवाइस के लिए बने सैनिटाइज़ फ़ंक्शन सामान्य लिखने की पहुँच से बाहर का स्टोरेज भी संभाल सकते हैं।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "What does cryptographic erase make unavailable to prevent decryption?",
+            "क्रिप्टोग्राफ़िक इरेज़ डिक्रिप्शन रोकने के लिए किस चीज़ को अनुपलब्ध बनाता है?"
+          ],
+          "o": [
+            [
+              "The equipment inventory label",
+              "उपकरण का सूची लेबल"
+            ],
+            [
+              "The keys needed to decrypt the target data",
+              "लक्षित डेटा डिक्रिप्ट करने के लिए ज़रूरी कुंजियाँ"
+            ],
+            [
+              "The user's display name",
+              "यूज़र का दिखाई देने वाला नाम"
+            ],
+            [
+              "The device warranty",
+              "डिवाइस की वारंटी"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "When its conditions are met, cryptographic erase makes encrypted data inaccessible by sanitizing relevant key material.",
+            "ज़रूरी शर्तें पूरी होने पर क्रिप्टोग्राफ़िक इरेज़ संबंधित कुंजियाँ हटाकर एन्क्रिप्टेड डेटा को पहुँच से बाहर करता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "What concern applies if sensitive data was written before encryption was enabled?",
+            "एन्क्रिप्शन चालू करने से पहले संवेदनशील डेटा लिखा गया था। इसमें क्या चिंता है?"
+          ],
+          "o": [
+            [
+              "Earlier plaintext copies may not be covered by cryptographic erase",
+              "पुरानी बिना एन्क्रिप्शन वाली प्रतियाँ क्रिप्टोग्राफ़िक इरेज़ से नहीं मिट सकतीं"
+            ],
+            [
+              "Earlier data always becomes a backup key",
+              "पुराना डेटा हमेशा बैकअप कुंजी बन जाता है"
+            ],
+            [
+              "Encryption overwrites every previous storage area when enabled",
+              "एन्क्रिप्शन चालू होते ही हर पुरानी स्टोरेज जगह ओवरराइट करता है"
+            ],
+            [
+              "Removing a key deletes all unencrypted copies automatically",
+              "कुंजी हटाते ही बिना एन्क्रिप्शन वाली सभी प्रतियाँ अपने आप मिट जाती हैं"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Cryptographic erase addresses encrypted data. Unencrypted remnants require separate consideration.",
+            "क्रिप्टोग्राफ़िक इरेज़ एन्क्रिप्टेड डेटा पर लागू होता है। बिना एन्क्रिप्शन वाले अवशेष अलग से संभालने पड़ते हैं।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "Why check for escrowed or backup decryption keys before accepting cryptographic erase?",
+            "क्रिप्टोग्राफ़िक इरेज़ स्वीकार करने से पहले सुरक्षित जमा या बैकअप डिक्रिप्शन कुंजियाँ क्यों जाँचें?"
+          ],
+          "o": [
+            [
+              "A key backup makes the original storage magnetic",
+              "कुंजी का बैकअप होने से मूल स्टोरेज चुंबकीय बन जाता है"
+            ],
+            [
+              "A key backup always reduces file size",
+              "कुंजी के बैकअप से फ़ाइल हमेशा छोटी हो जाती है"
+            ],
+            [
+              "Key escrow prevents any use of encryption",
+              "कुंजी सुरक्षित जमा रखने से एन्क्रिप्शन इस्तेमाल ही नहीं हो सकता"
+            ],
+            [
+              "A remaining usable key can still decrypt the target data",
+              "बची हुई काम करने वाली कुंजी लक्षित डेटा अब भी डिक्रिप्ट कर सकती है"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Copies of relevant keys must be accounted for when relying on key removal.",
+            "कुंजी हटाने पर निर्भर होने से पहले संबंधित कुंजियों की सभी प्रतियों का हिसाब रखना ज़रूरी है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "Why might key erasure be practical for sanitizing data in virtual cloud storage?",
+            "वर्चुअल क्लाउड स्टोरेज में डेटा सैनिटाइज़ करने के लिए कुंजी हटाना व्यावहारिक क्यों हो सकता है?"
+          ],
+          "o": [
+            [
+              "Cloud storage never supports encryption",
+              "क्लाउड स्टोरेज कभी एन्क्रिप्शन नहीं देता"
+            ],
+            [
+              "Every user owns a dedicated physical server",
+              "हर यूज़र का अलग निजी सर्वर होता है"
+            ],
+            [
+              "The data owner may have no direct access to the underlying physical drive",
+              "डेटा मालिक की मूल भौतिक ड्राइव तक सीधी पहुँच नहीं हो सकती"
+            ],
+            [
+              "Cloud providers keep no storage media",
+              "क्लाउड सेवा में कोई स्टोरेज मीडिया नहीं होता"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Cloud abstraction often prevents owners from directly sanitizing the hardware.",
+            "क्लाउड में भौतिक स्टोरेज पर्दे के पीछे होता है, इसलिए मालिक सीधे हार्डवेयर सैनिटाइज़ नहीं कर पाता।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "After a logical purge, what should a technician review during verification?",
+            "लॉजिकल पर्ज के बाद सत्यापन में तकनीशियन क्या जाँचे?"
+          ],
+          "o": [
+            [
+              "Only the model's advertised capacity",
+              "केवल मॉडल की विज्ञापित क्षमता"
+            ],
+            [
+              "Tool completion status and reported errors or anomalies",
+              "टूल ने काम पूरा किया या नहीं और कोई त्रुटि या असामान्यता आई या नहीं"
+            ],
+            [
+              "Only the operator's training date",
+              "केवल ऑपरेटर के प्रशिक्षण की तारीख"
+            ],
+            [
+              "Whether the cable matches the device color",
+              "क्या केबल और डिवाइस का रंग एक है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Verification examines evidence that the selected technique completed successfully.",
+            "सत्यापन में ऐसे प्रमाण देखे जाते हैं जो बताते हैं कि चुना तरीका सफलतापूर्वक पूरा हुआ।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "What does sanitization validation decide after reviewing the results?",
+            "परिणाम देखने के बाद सैनिटाइज़ेशन वैलिडेशन क्या तय करता है?"
+          ],
+          "o": [
+            [
+              "Whether to accept the sanitization as effective",
+              "क्या सैनिटाइज़ेशन को प्रभावी मानकर स्वीकार करें"
+            ],
+            [
+              "Who originally purchased the drive",
+              "ड्राइव मूल रूप से किसने खरीदी"
+            ],
+            [
+              "How many partitions the drive had last year",
+              "पिछले साल ड्राइव में कितने पार्टिशन थे"
+            ],
+            [
+              "Whether to rename the device",
+              "क्या डिवाइस का नाम बदलें"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Validation is the decision to accept or reject the sanitization outcome.",
+            "वैलिडेशन में सैनिटाइज़ेशन के नतीजे को स्वीकार या अस्वीकार करने का फ़ैसला किया जाता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "What can a team do when validation rejects the first sanitization attempt?",
+            "वैलिडेशन पहली सैनिटाइज़ेशन कोशिश को अस्वीकार करे तो टीम क्या कर सकती है?"
+          ],
+          "o": [
+            [
+              "Ship the device for reuse anyway",
+              "डिवाइस फिर भी दोबारा उपयोग के लिए भेज दें"
+            ],
+            [
+              "Mark validation successful without review",
+              "जाँच के बिना वैलिडेशन सफल लिख दें"
+            ],
+            [
+              "Remove the device from the inventory to clear the issue",
+              "समस्या हटाने के लिए डिवाइस सूची से निकाल दें"
+            ],
+            [
+              "Retry with a different technique or use a stronger method",
+              "दूसरा तरीका आज़माएँ या अधिक मज़बूत तरीका अपनाएँ"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "A rejected outcome calls for corrective action and another evaluation.",
+            "नतीजा अस्वीकार होने पर सुधार के कदम और दोबारा मूल्यांकन की ज़रूरत होती है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "What is one useful verification step after physical destruction of a storage medium?",
+            "स्टोरेज मीडिया भौतिक रूप से नष्ट करने के बाद सत्यापन का एक उपयोगी कदम क्या है?"
+          ],
+          "o": [
+            [
+              "Look only at the old file list",
+              "सिर्फ़ पुरानी फ़ाइल सूची देखें"
+            ],
+            [
+              "Ask whether the drive once used a password",
+              "पूछें कि ड्राइव पर कभी पासवर्ड था या नहीं"
+            ],
+            [
+              "Inspect the remnants and identify the equipment used",
+              "बचे हिस्से देखें और इस्तेमाल किए उपकरण की पहचान करें"
+            ],
+            [
+              "Read the original purchase receipt only",
+              "सिर्फ़ मूल खरीद रसीद पढ़ें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Physical evidence and the equipment used help verify the destruction outcome.",
+            "भौतिक अवशेष और इस्तेमाल किए गए उपकरण से नष्ट करने के नतीजे की जाँच में मदद मिलती है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "Which factor should inform the sanitization method for a drive leaving organizational control?",
+            "संगठन के नियंत्रण से बाहर जा रही ड्राइव का सैनिटाइज़ेशन तरीका चुनने में कौन-सा कारक देखना चाहिए?"
+          ],
+          "o": [
+            [
+              "The age of the technician's account",
+              "तकनीशियन के खाते की उम्र"
+            ],
+            [
+              "The sensitivity of the data that was stored",
+              "सहेजे गए डेटा की संवेदनशीलता"
+            ],
+            [
+              "The length of the drive's label",
+              "ड्राइव के लेबल की लंबाई"
+            ],
+            [
+              "The number of requests on the same day",
+              "उसी दिन आए अनुरोधों की संख्या"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Data sensitivity helps determine how much protection is needed against recovery.",
+            "डेटा की संवेदनशीलता से तय करने में मदद मिलती है कि रिकवरी के विरुद्ध कितनी सुरक्षा चाहिए।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "A lease requires returning a drive in working order. What should the team evaluate if policy allows reuse?",
+            "लीज़ में ड्राइव चालू हालत में लौटानी है। नीति दोबारा इस्तेमाल की अनुमति देती है तो टीम क्या जाँचे?"
+          ],
+          "o": [
+            [
+              "An applicable non-destructive method such as purge",
+              "पर्ज जैसा लागू तरीका जो ड्राइव नष्ट न करे"
+            ],
+            [
+              "Physical destruction regardless of the lease",
+              "लीज़ की परवाह किए बिना भौतिक विनाश"
+            ],
+            [
+              "Removing the lease sticker only",
+              "केवल लीज़ का स्टिकर हटाना"
+            ],
+            [
+              "Returning it without treating the data",
+              "डेटा पर कोई प्रक्रिया किए बिना लौटाना"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "An appropriate purge can protect data while potentially leaving the device usable.",
+            "उचित पर्ज डेटा की रक्षा कर सकता है और डिवाइस उपयोग योग्य रह सकता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "Why record a drive's serial number on its sanitization certificate?",
+            "ड्राइव का सीरियल नंबर सैनिटाइज़ेशन प्रमाणपत्र पर क्यों दर्ज करें?"
+          ],
+          "o": [
+            [
+              "To replace the checks on the sanitization result",
+              "सैनिटाइज़ेशन नतीजे की जाँच की जगह लेने के लिए"
+            ],
+            [
+              "To reveal the previous owner's files",
+              "पुराने मालिक की फ़ाइलें उजागर करने के लिए"
+            ],
+            [
+              "To prove all drives of that model were processed",
+              "साबित करने के लिए कि उसी मॉडल की हर ड्राइव पर प्रक्रिया हुई"
+            ],
+            [
+              "To tie the record to the specific physical drive",
+              "रिकॉर्ड को उसी भौतिक ड्राइव से जोड़ने के लिए"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "A unique identifier links the record to the medium actually handled.",
+            "विशिष्ट पहचान संख्या रिकॉर्ड को वास्तव में संभाले गए मीडिया से जोड़ती है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "Why check the device's condition before repeating a sanitization operation?",
+            "सैनिटाइज़ेशन दोहराने से पहले डिवाइस की हालत क्यों जाँचें?"
+          ],
+          "o": [
+            [
+              "All devices recover storage capacity after an attempt",
+              "हर डिवाइस की क्षमता पहली कोशिश के बाद वापस आ जाती है"
+            ],
+            [
+              "The first operation always changes the serial number",
+              "पहली प्रक्रिया हमेशा सीरियल नंबर बदलती है"
+            ],
+            [
+              "The earlier operation may have made the device unusable",
+              "पहली प्रक्रिया ने डिवाइस को अनुपयोगी बना दिया हो सकता है"
+            ],
+            [
+              "Checking condition replaces validation",
+              "हालत देखना वैलिडेशन की जगह लेता है"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Some methods can damage the medium or leave it unable to run another operation.",
+            "कुछ तरीके मीडिया को नुकसान पहुँचा सकते हैं या दोबारा प्रक्रिया चलाने लायक नहीं छोड़ते।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "What should an organization determine before storing sensitive data on virtual storage it cannot physically access?",
+            "ऐसे वर्चुअल स्टोरेज में संवेदनशील डेटा रखने से पहले संगठन क्या तय करे जिस तक उसकी भौतिक पहुँच नहीं है?"
+          ],
+          "o": [
+            [
+              "Only whether the service displays a dark theme",
+              "केवल यह कि सेवा में डार्क थीम है या नहीं"
+            ],
+            [
+              "Which purge options are available and how effective they are",
+              "कौन-से पर्ज तरीके उपलब्ध हैं और वे कितने प्रभावी हैं"
+            ],
+            [
+              "Only the shape of the physical equipment",
+              "केवल भौतिक उपकरण का आकार"
+            ],
+            [
+              "Whether every user can create an administrator account",
+              "क्या हर यूज़र एडमिन खाता बना सकता है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Understanding provider capabilities beforehand helps the organization plan for eventual data disposal.",
+            "प्रदाता की क्षमता पहले समझने से संगठन बाद में डेटा हटाने की योजना बना सकता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        },
+        {
+          "q": [
+            "Does successful completion of a degaussing cycle prove the equipment was suitable for any magnetic drive?",
+            "क्या डीगॉसिंग चक्र सफल होना साबित करता है कि उपकरण किसी भी चुंबकीय ड्राइव के लिए उपयुक्त था?"
+          ],
+          "o": [
+            [
+              "No. Its strength and suitability must match the media",
+              "नहीं। उसकी ताकत और उपयुक्तता मीडिया के अनुरूप होनी चाहिए"
+            ],
+            [
+              "Yes. All magnetic media require the same field strength",
+              "हाँ। सभी चुंबकीय मीडिया को एक जैसी क्षेत्र शक्ति चाहिए"
+            ],
+            [
+              "Yes. A completed cycle always destroys the physical housing",
+              "हाँ। पूरा चक्र हमेशा बाहरी ढाँचा नष्ट करता है"
+            ],
+            [
+              "No. Degaussing applies only to solid-state media",
+              "नहीं। डीगॉसिंग केवल सॉलिड-स्टेट मीडिया पर लागू होती है"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Magnetic media can require different degaussing strengths, so completion alone does not establish suitability.",
+            "चुंबकीय मीडिया की डीगॉसिंग के लिए अलग ताकत चाहिए हो सकती है। केवल चक्र पूरा होने से उपयुक्तता साबित नहीं होती।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf"
+        }
+      ],
+      "pass": 15
+    },
+    {
+      "title": [
+        "U.S. Identity Theft and Credit Protection",
+        "अमेरिका में पहचान की चोरी और क्रेडिट सुरक्षा"
+      ],
+      "questions": [
+        {
+          "q": [
+            "In the United States, what does a credit freeze primarily help stop?",
+            "अमेरिका में क्रेडिट फ़्रीज़ मुख्य रूप से किससे बचाता है?"
+          ],
+          "o": [
+            [
+              "New credit accounts opened in your name",
+              "आपके नाम से नए क्रेडिट खाते खुलने से"
+            ],
+            [
+              "Charges on every existing card",
+              "हर मौजूदा कार्ड पर भुगतान कटने से"
+            ],
+            [
+              "Changes to your email password",
+              "ईमेल पासवर्ड बदलने से"
+            ],
+            [
+              "All identity theft attempts",
+              "पहचान की हर तरह की चोरी से"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "A freeze restricts access to your credit report for new credit decisions.",
+            "फ़्रीज़ नया क्रेडिट देने के लिए आपकी क्रेडिट रिपोर्ट तक पहुँच सीमित करता है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts"
+        },
+        {
+          "q": [
+            "Must a person in the U.S. already be an identity theft victim to freeze their credit?",
+            "क्या अमेरिका में क्रेडिट फ़्रीज़ लगाने से पहले पहचान की चोरी का शिकार होना ज़रूरी है?"
+          ],
+          "o": [
+            [
+              "Yes, a court ruling is always required",
+              "हाँ, अदालत का आदेश हमेशा चाहिए"
+            ],
+            [
+              "Yes, an unauthorized loan must already exist",
+              "हाँ, पहले से कोई अनधिकृत लोन होना चाहिए"
+            ],
+            [
+              "Yes, a lender must first report a loss",
+              "हाँ, लोन देने वाली संस्था को पहले नुकसान दर्ज करना होगा"
+            ],
+            [
+              "No, a freeze can be placed as a precaution",
+              "नहीं, एहतियात के तौर पर भी फ़्रीज़ लगा सकते हैं"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The FTC says consumers may place a freeze even before their information is misused.",
+            "FTC के अनुसार जानकारी का गलत इस्तेमाल होने से पहले भी उपभोक्ता फ़्रीज़ लगा सकते हैं।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts"
+        },
+        {
+          "q": [
+            "What does it cost to place or lift a U.S. credit freeze?",
+            "अमेरिका में क्रेडिट फ़्रीज़ लगाने या हटाने का शुल्क कितना है?"
+          ],
+          "o": [
+            [
+              "A mandatory monthly charge",
+              "अनिवार्य मासिक शुल्क"
+            ],
+            [
+              "A fee for each temporary lift",
+              "अस्थायी तौर पर हर बार हटाने का शुल्क"
+            ],
+            [
+              "There is no charge",
+              "कोई शुल्क नहीं"
+            ],
+            [
+              "A percentage of the next loan",
+              "अगले लोन का कुछ प्रतिशत"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Placing and lifting a U.S. credit freeze are free.",
+            "अमेरिका में क्रेडिट फ़्रीज़ लगाना और हटाना मुफ़्त है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts"
+        },
+        {
+          "q": [
+            "How does a credit freeze itself affect a U.S. consumer's credit score?",
+            "क्रेडिट फ़्रीज़ अपने आप किसी अमेरिकी उपभोक्ता के क्रेडिट स्कोर पर क्या असर डालता है?"
+          ],
+          "o": [
+            [
+              "It resets the score to zero",
+              "यह स्कोर शून्य कर देता है"
+            ],
+            [
+              "It does not affect the score",
+              "यह स्कोर पर असर नहीं डालता"
+            ],
+            [
+              "It raises the score immediately",
+              "यह स्कोर तुरंत बढ़ाता है"
+            ],
+            [
+              "It makes the score decrease each month",
+              "यह हर महीने स्कोर घटाता है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "A freeze controls access and does not change how the score is calculated.",
+            "फ़्रीज़ रिपोर्ट की पहुँच नियंत्रित करता है और स्कोर की गणना नहीं बदलता।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts"
+        },
+        {
+          "q": [
+            "How long does a U.S. credit freeze normally last?",
+            "अमेरिका में क्रेडिट फ़्रीज़ सामान्यतः कब तक रहता है?"
+          ],
+          "o": [
+            [
+              "Until it is lifted",
+              "जब तक उसे हटाया न जाए"
+            ],
+            [
+              "Until the end of the current month",
+              "चालू महीने के अंत तक"
+            ],
+            [
+              "Exactly one year",
+              "ठीक एक साल"
+            ],
+            [
+              "Until a replacement bank card arrives",
+              "नया बैंक कार्ड आने तक"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The freeze stays in place until you arrange to lift it.",
+            "फ़्रीज़ तब तक बना रहता है जब तक आप उसे हटाने का अनुरोध नहीं करते।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts"
+        },
+        {
+          "q": [
+            "Whom must you contact to freeze your credit report at all major U.S. consumer credit bureaus?",
+            "अमेरिका के सभी प्रमुख क्रेडिट ब्यूरो में रिपोर्ट फ़्रीज़ कराने के लिए किससे संपर्क करें?"
+          ],
+          "o": [
+            [
+              "Only the bureau used by your last lender",
+              "केवल पिछली लोन कंपनी वाले ब्यूरो से"
+            ],
+            [
+              "Only your bank's card department",
+              "सिर्फ़ बैंक के कार्ड विभाग से"
+            ],
+            [
+              "Only your internet service provider",
+              "सिर्फ़ इंटरनेट सेवा प्रदाता से"
+            ],
+            [
+              "Each of Equifax, Experian and TransUnion",
+              "Equifax, Experian और TransUnion, तीनों से"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "A credit freeze must be placed separately with each bureau.",
+            "हर ब्यूरो के पास अलग से क्रेडिट फ़्रीज़ लगवाना पड़ता है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts"
+        },
+        {
+          "q": [
+            "A U.S. lender says it checks only one bureau for a new loan. What can you do before the credit check?",
+            "अमेरिकी लोन कंपनी कहती है कि नए लोन के लिए सिर्फ़ एक ब्यूरो की रिपोर्ट देखेगी। जाँच से पहले क्या कर सकते हैं?"
+          ],
+          "o": [
+            [
+              "Unlock every report permanently",
+              "सभी रिपोर्ट हमेशा के लिए अनलॉक करें"
+            ],
+            [
+              "Remove existing fraud disputes first",
+              "पहले ठगी से जुड़े सभी विवाद हटा दें"
+            ],
+            [
+              "Temporarily lift the freeze only at that bureau",
+              "केवल उसी ब्यूरो पर फ़्रीज़ अस्थायी तौर पर हटाएँ"
+            ],
+            [
+              "Ask for a new Social Security number",
+              "नया सोशल सिक्योरिटी नंबर माँगें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "A limited lift lets that lender check credit while reducing the scope of the change.",
+            "सीमित समय और एक ब्यूरो का फ़्रीज़ हटाने से लोन कंपनी जाँच कर पाती है और बाकी फ़्रीज़ बने रहते हैं।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts"
+        },
+        {
+          "q": [
+            "How does a U.S. fraud alert differ from a credit freeze when a business checks a credit report?",
+            "किसी व्यवसाय के क्रेडिट रिपोर्ट देखने पर अमेरिकी फ्रॉड अलर्ट क्रेडिट फ़्रीज़ से कैसे अलग है?"
+          ],
+          "o": [
+            [
+              "It automatically closes every current account",
+              "यह हर चालू खाता अपने आप बंद करता है"
+            ],
+            [
+              "It allows report access but asks businesses to verify identity before new credit",
+              "रिपोर्ट देखने देता है लेकिन नया क्रेडिट देने से पहले पहचान जाँचने को कहता है"
+            ],
+            [
+              "It cancels every loan application without review",
+              "यह हर लोन आवेदन बिना जाँच रद्द करता है"
+            ],
+            [
+              "It removes all existing entries from the report",
+              "यह रिपोर्ट से सभी पुरानी एंट्री हटाता है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "A fraud alert calls for extra identity checks, while a freeze restricts report access.",
+            "फ्रॉड अलर्ट पहचान की अतिरिक्त जाँच के लिए कहता है, जबकि फ़्रीज़ रिपोर्ट की पहुँच सीमित करता है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts"
+        },
+        {
+          "q": [
+            "To place an initial U.S. fraud alert, how many of the three major credit bureaus do you need to contact directly?",
+            "अमेरिका में शुरुआती फ्रॉड अलर्ट लगाने के लिए तीन प्रमुख क्रेडिट ब्यूरो में से कितनों से सीधे संपर्क करना है?"
+          ],
+          "o": [
+            [
+              "One",
+              "एक"
+            ],
+            [
+              "Two",
+              "दो"
+            ],
+            [
+              "All three",
+              "तीनों"
+            ],
+            [
+              "None, only call a retailer",
+              "किसी से नहीं, सिर्फ़ दुकान को कॉल करें"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The bureau you notify must tell the other two about the initial fraud alert.",
+            "आप जिस ब्यूरो को बताते हैं उसे दूसरे दोनों ब्यूरो को शुरुआती फ्रॉड अलर्ट की सूचना देनी होती है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts"
+        },
+        {
+          "q": [
+            "How long does an initial U.S. fraud alert last before renewal?",
+            "अमेरिका में शुरुआती फ्रॉड अलर्ट नवीनीकरण से पहले कितने समय तक रहता है?"
+          ],
+          "o": [
+            [
+              "Thirty days",
+              "तीस दिन"
+            ],
+            [
+              "Three years",
+              "तीन साल"
+            ],
+            [
+              "Seven years",
+              "सात साल"
+            ],
+            [
+              "One year",
+              "एक साल"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The FTC lists a one-year duration for the initial fraud alert, with renewal available.",
+            "FTC के अनुसार शुरुआती फ्रॉड अलर्ट एक साल रहता है और उसका नवीनीकरण कर सकते हैं।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts"
+        },
+        {
+          "q": [
+            "How long does an extended U.S. fraud alert last?",
+            "अमेरिका में विस्तारित फ्रॉड अलर्ट कितने समय तक रहता है?"
+          ],
+          "o": [
+            [
+              "One year",
+              "एक साल"
+            ],
+            [
+              "Two years",
+              "दो साल"
+            ],
+            [
+              "Seven years",
+              "सात साल"
+            ],
+            [
+              "Until your next credit check",
+              "अगली क्रेडिट जाँच तक"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The extended alert lasts seven years for eligible identity theft victims.",
+            "पात्र पहचान चोरी के पीड़ितों के लिए विस्तारित अलर्ट सात साल रहता है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts"
+        },
+        {
+          "q": [
+            "Which record can support a request for an extended U.S. fraud alert after identity theft?",
+            "पहचान की चोरी के बाद अमेरिका में विस्तारित फ्रॉड अलर्ट माँगने के लिए कौन-सा रिकॉर्ड काम आता है?"
+          ],
+          "o": [
+            [
+              "A card's purchase receipt from before the theft",
+              "चोरी से पहले की कार्ड खरीद की रसीद"
+            ],
+            [
+              "An FTC Identity Theft Report or a qualifying police report",
+              "FTC पहचान चोरी रिपोर्ट या योग्य पुलिस रिपोर्ट"
+            ],
+            [
+              "A screenshot of your credit score only",
+              "केवल क्रेडिट स्कोर का स्क्रीनशॉट"
+            ],
+            [
+              "A list of your email contacts",
+              "ईमेल संपर्कों की सूची"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "The FTC identifies these reports as evidence for the extended alert.",
+            "FTC इन रिपोर्टों को विस्तारित अलर्ट के लिए प्रमाण मानती है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts"
+        },
+        {
+          "q": [
+            "Who can generally request a free U.S. credit freeze for a child under 16?",
+            "अमेरिका में 16 साल से कम उम्र के बच्चे का मुफ़्त क्रेडिट फ़्रीज़ सामान्यतः कौन माँग सकता है?"
+          ],
+          "o": [
+            [
+              "A parent or legal guardian",
+              "माता-पिता या कानूनी अभिभावक"
+            ],
+            [
+              "Any unrelated social media contact",
+              "सोशल मीडिया का कोई असंबंधित संपर्क"
+            ],
+            [
+              "Only the child's school principal",
+              "केवल बच्चे के स्कूल का प्रधानाचार्य"
+            ],
+            [
+              "Only the child's first employer",
+              "केवल बच्चे का पहला नियोक्ता"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "A parent or guardian can request this protection for a child under 16.",
+            "माता-पिता या अभिभावक 16 साल से कम उम्र के बच्चे के लिए यह सुरक्षा माँग सकते हैं।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts"
+        },
+        {
+          "q": [
+            "A U.S. consumer already has a credit freeze. Can they also place a fraud alert?",
+            "किसी अमेरिकी उपभोक्ता का क्रेडिट पहले से फ़्रीज़ है। क्या वह फ्रॉड अलर्ट भी लगा सकता है?"
+          ],
+          "o": [
+            [
+              "No, only a court can combine them",
+              "नहीं, केवल अदालत उन्हें साथ लगा सकती है"
+            ],
+            [
+              "Only by closing all existing cards first",
+              "पहले सारे मौजूदा कार्ड बंद करने पर ही"
+            ],
+            [
+              "Only if the credit score falls to zero",
+              "केवल अगर क्रेडिट स्कोर शून्य हो जाए"
+            ],
+            [
+              "Yes, the two protections can coexist",
+              "हाँ, दोनों सुरक्षाएँ साथ रह सकती हैं"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The FTC says a freeze and a fraud alert can both be in place.",
+            "FTC के अनुसार फ़्रीज़ और फ्रॉड अलर्ट दोनों साथ रह सकते हैं।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts"
+        },
+        {
+          "q": [
+            "Where does the FTC direct U.S. identity theft victims to get a customized recovery plan?",
+            "FTC अमेरिकी पहचान चोरी पीड़ितों को उनकी स्थिति के अनुसार रिकवरी योजना के लिए कहाँ भेजती है?"
+          ],
+          "o": [
+            [
+              "An unsolicited refund caller",
+              "बिना माँगे फ़ोन करने वाला रिफंड एजेंट"
+            ],
+            [
+              "A public photo-sharing profile",
+              "सार्वजनिक फ़ोटो साझा करने वाला प्रोफ़ाइल"
+            ],
+            [
+              "IdentityTheft.gov",
+              "IdentityTheft.gov की सरकारी साइट"
+            ],
+            [
+              "Any sponsored search result that offers instant repayment",
+              "तुरंत पैसे लौटाने का कोई भी प्रायोजित सर्च परिणाम"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The FTC service generates a plan based on the kind of identity theft reported.",
+            "FTC की सेवा रिपोर्ट की गई पहचान चोरी के प्रकार के आधार पर योजना बनाती है।"
+          ],
+          "source": "https://consumer.ftc.gov/sites/default/files/articles/pdf/677a_idt_what_to_know_wtd.pdf#page=3"
+        },
+        {
+          "q": [
+            "After your U.S. Social Security number was exposed, what should you look for in your credit reports?",
+            "अमेरिकी सोशल सिक्योरिटी नंबर लीक होने के बाद क्रेडिट रिपोर्ट में क्या देखें?"
+          ],
+          "o": [
+            [
+              "Whether the credit bureau redesigned its logo",
+              "क्या क्रेडिट ब्यूरो ने लोगो बदला है"
+            ],
+            [
+              "Accounts or credit activity you do not recognize",
+              "ऐसे खाते या क्रेडिट गतिविधि जिन्हें आप नहीं पहचानते"
+            ],
+            [
+              "Whether the report includes your email signature",
+              "क्या रिपोर्ट में आपका ईमेल हस्ताक्षर है"
+            ],
+            [
+              "How much space the report uses on your computer",
+              "रिपोर्ट कंप्यूटर में कितनी जगह लेती है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Unfamiliar entries can indicate that someone used your identity to obtain credit.",
+            "अनजान एंट्री संकेत दे सकती हैं कि किसी ने क्रेडिट लेने के लिए आपकी पहचान इस्तेमाल की।"
+          ],
+          "source": "https://consumer.ftc.gov/media/79862"
+        },
+        {
+          "q": [
+            "Whom should you contact when you find a specific company opened an account due to identity theft?",
+            "पहचान चोरी की वजह से किसी कंपनी में खाता खुला मिले तो किससे संपर्क करें?"
+          ],
+          "o": [
+            [
+              "That company's fraud department",
+              "उसी कंपनी के ठगी जाँच विभाग से"
+            ],
+            [
+              "A stranger who comments on your complaint",
+              "आपकी शिकायत पर कमेंट करने वाले अनजान व्यक्ति से"
+            ],
+            [
+              "A retailer unrelated to the account",
+              "खाते से असंबंधित किसी दुकान से"
+            ],
+            [
+              "The person who sent the original phishing message",
+              "मूल फ़िशिंग संदेश भेजने वाले से"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The company's fraud department can review the unauthorized account and arrange to close or freeze it.",
+            "कंपनी का ठगी जाँच विभाग अनधिकृत खाता देखकर उसे बंद या फ़्रीज़ करने की व्यवस्था कर सकता है।"
+          ],
+          "source": "https://consumer.ftc.gov/sites/default/files/articles/pdf/677a_idt_what_to_know_wtd.pdf#page=3"
+        },
+        {
+          "q": [
+            "When disputing an account that an identity thief opened, what written response should you request from the company?",
+            "पहचान चोर द्वारा खोले गए खाते पर आपत्ति करते समय कंपनी से कौन-सा लिखित जवाब माँगें?"
+          ],
+          "o": [
+            [
+              "Permission to post your full identification publicly",
+              "अपना पूरा पहचान दस्तावेज़ सार्वजनिक करने की अनुमति"
+            ],
+            [
+              "A promise to raise your score by a fixed number",
+              "स्कोर निश्चित अंकों से बढ़ाने का वादा"
+            ],
+            [
+              "A copy of someone else's unrelated account details",
+              "किसी और के असंबंधित खाते की जानकारी की प्रति"
+            ],
+            [
+              "Confirmation that you are not responsible for the fraudulent charges",
+              "पुष्टि कि ठगी वाले शुल्क के लिए आप ज़िम्मेदार नहीं हैं"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The FTC's sample dispute letter asks for written confirmation of non-liability.",
+            "FTC का नमूना आपत्ति पत्र लिखित पुष्टि माँगता है कि पीड़ित शुल्क के लिए ज़िम्मेदार नहीं है।"
+          ],
+          "source": "https://www.consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0009_identitytheft_a_recovery_plan.pdf#page=22"
+        },
+        {
+          "q": [
+            "Why might credit monitoring alone fail to stop someone from opening new credit in your name?",
+            "केवल क्रेडिट मॉनिटरिंग किसी को आपके नाम पर नया क्रेडिट खोलने से क्यों नहीं रोक सकती?"
+          ],
+          "o": [
+            [
+              "Monitoring locks every future application automatically",
+              "मॉनिटरिंग हर आगे का आवेदन अपने आप लॉक करती है"
+            ],
+            [
+              "Monitoring always replaces a credit freeze",
+              "मॉनिटरिंग हमेशा क्रेडिट फ़्रीज़ की जगह लेती है"
+            ],
+            [
+              "Monitoring can alert you to changes without blocking report access",
+              "मॉनिटरिंग बदलाव बता सकती है, लेकिन रिपोर्ट की पहुँच ब्लॉक नहीं करती"
+            ],
+            [
+              "Monitoring permanently deletes credit reports",
+              "मॉनिटरिंग क्रेडिट रिपोर्ट हमेशा के लिए मिटा देती है"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Monitoring helps detect changes. A freeze restricts access used for new credit decisions.",
+            "मॉनिटरिंग बदलाव पकड़ने में मदद करती है। फ़्रीज़ नए क्रेडिट के लिए इस्तेमाल होने वाली रिपोर्ट की पहुँच सीमित करता है।"
+          ],
+          "source": "https://consumer.ftc.gov/media/79862"
+        },
+        {
+          "q": [
+            "What added protection does a U.S. active-duty fraud alert normally provide regarding unsolicited credit and insurance offers?",
+            "अमेरिका में सक्रिय सैन्य सेवा वाले फ्रॉड अलर्ट में बिना माँगे क्रेडिट और बीमा ऑफ़र पर कौन-सी अतिरिक्त सुरक्षा मिलती है?"
+          ],
+          "o": [
+            [
+              "All legitimate insurance bills are cancelled for two years",
+              "सभी असली बीमा बिल दो साल के लिए रद्द होते हैं"
+            ],
+            [
+              "Removal from the bureaus' mailing lists for two years unless you opt out of that removal",
+              "दो साल तक ब्यूरो की मार्केटिंग सूची से नाम हटता है, जब तक आप नाम बनाए रखने को न कहें"
+            ],
+            [
+              "Credit cards are automatically closed for two years",
+              "क्रेडिट कार्ड दो साल के लिए अपने आप बंद होते हैं"
+            ],
+            [
+              "All future credit scores become private forever",
+              "आगे के सभी क्रेडिट स्कोर हमेशा के लिए निजी हो जाते हैं"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "The FTC describes a two-year marketing-list removal as an additional active-duty alert protection.",
+            "FTC सक्रिय सैन्य सेवा अलर्ट में दो साल के लिए मार्केटिंग सूची से नाम हटने को अतिरिक्त सुरक्षा बताती है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts"
+        }
+      ],
+      "pass": 15
     }
   ]
 }
