@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-03T13:18:13.731Z",
- "lastAttempt": "2026-12-03T13:18:13.731Z",
+ "lastSuccess": "2026-12-03T18:36:03.548Z",
+ "lastAttempt": "2026-12-03T18:36:03.548Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T13:18:13.731Z",
-   "lastSuccess": "2026-12-03T13:18:13.731Z",
+   "checkedAt": "2026-12-03T18:36:03.548Z",
+   "lastSuccess": "2026-12-03T18:36:03.548Z",
    "etag": null,
-   "lastModified": "Thu, 3 Dec 2026 12:33:19 GMT"
+   "lastModified": "Thu, 3 Dec 2026 17:43:58 GMT"
   },
   {
    "id": "bleeping",
@@ -22,22 +22,22 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T13:18:13.731Z",
-   "lastSuccess": "2026-12-03T13:18:13.731Z",
-   "etag": "ca1c65a555ba9a4f5c7eeb56bf3faa5e",
-   "lastModified": "Thu, 03 Dec 2026 13:13:15 GMT"
+   "checkedAt": "2026-12-03T18:36:03.548Z",
+   "lastSuccess": "2026-12-03T18:36:03.548Z",
+   "etag": "975f123c0dcefd7befdebc943cb4548f",
+   "lastModified": "Thu, 03 Dec 2026 18:35:22 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T13:18:13.731Z",
-   "lastSuccess": "2026-12-03T13:18:13.731Z",
+   "checkedAt": "2026-12-03T18:36:03.548Z",
+   "lastSuccess": "2026-12-03T18:36:03.548Z",
    "etag": null,
-   "lastModified": "Wed, 02 Dec 2026 15:17:48 GMT"
+   "lastModified": "Thu, 03 Dec 2026 18:19:20 GMT"
   },
   {
    "id": "securityweek",
@@ -46,10 +46,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T13:18:13.731Z",
-   "lastSuccess": "2026-12-03T13:18:13.731Z",
-   "etag": "\"8a2aaf7cab835f3d8829fe8ad96000fa\"",
-   "lastModified": "Thu, 03 Dec 2026 12:23:19 GMT"
+   "checkedAt": "2026-12-03T18:36:03.548Z",
+   "lastSuccess": "2026-12-03T18:36:03.548Z",
+   "etag": "\"47ed2ff7bd813055f8d8ecfea1fef4b7\"",
+   "lastModified": "Thu, 03 Dec 2026 16:51:40 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T13:18:13.731Z",
-   "lastSuccess": "2026-12-03T13:18:13.731Z",
+   "checkedAt": "2026-12-03T18:36:03.548Z",
+   "lastSuccess": "2026-12-03T18:36:03.548Z",
    "etag": null,
-   "lastModified": "Thu, 03 Dec 2026 13:18:14 GMT"
+   "lastModified": "Thu, 03 Dec 2026 18:36:03 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,179 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T13:18:13.731Z",
-   "lastSuccess": "2026-12-03T13:18:13.731Z",
+   "checkedAt": "2026-12-03T18:36:03.548Z",
+   "lastSuccess": "2026-12-03T18:36:03.548Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "5aaea9ffd02216e8",
+   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-03T17:43:10.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-03T18:36:03.548Z"
+  },
+  {
+   "id": "1d02f67ec82dda9c",
+   "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+   "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-03T17:24:41.000Z",
+   "categories": [
+    "malware"
+   ],
+   "firstSeen": "2026-12-03T18:36:03.548Z"
+  },
+  {
+   "id": "1ebd568fd76e0e9c",
+   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-03T17:04:49.000Z",
+   "categories": [
+    "malware",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-03T18:36:03.548Z"
+  },
+  {
+   "id": "70caf2feb2007e13",
+   "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+   "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+   "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-03T16:51:28.000Z",
+   "categories": [
+    "ransomware",
+    "attack"
+   ],
+   "firstSeen": "2026-12-03T18:36:03.548Z"
+  },
+  {
+   "id": "5c904ac52f0463dd",
+   "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+   "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+   "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-03T16:04:12.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-03T18:36:03.548Z"
+  },
+  {
+   "id": "846e124bcc176552",
+   "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+   "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+   "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-03T15:01:11.000Z",
+   "categories": [
+    "phishing",
+    "attack"
+   ],
+   "firstSeen": "2026-12-03T18:36:03.548Z"
+  },
+  {
+   "id": "3d53c3f98965e878",
+   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+   "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-03T14:14:17.000Z",
+   "categories": [
+    "phishing",
+    "attack"
+   ],
+   "firstSeen": "2026-12-03T18:36:03.548Z"
+  },
+  {
+   "id": "9065187bebf123cf",
+   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+   "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+   "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-03T14:13:09.000Z",
+   "categories": [
+    "malware",
+    "attack"
+   ],
+   "firstSeen": "2026-12-03T18:36:03.548Z"
+  },
+  {
+   "id": "8eb67e6d27fb2a5b",
+   "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+   "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+   "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-03T13:51:00.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-03T18:36:03.548Z"
+  },
+  {
+   "id": "b4f2d68b475c9f61",
+   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+   "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+   "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-03T13:30:00.000Z",
+   "categories": [
+    "breach",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-03T18:36:03.548Z"
+  },
+  {
+   "id": "3f77abe571516eb4",
+   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+   "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+   "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-03T12:34:55.000Z",
+   "categories": [
+    "vuln",
+    "phishing",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-03T18:36:03.548Z"
+  },
   {
    "id": "97292d198a2cd27f",
    "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
@@ -377,7 +543,7 @@
   },
   {
    "id": "a199e6695b8f5f9a",
-   "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+   "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
    "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
    "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
    "source": "Dark Reading",
@@ -496,7 +662,7 @@
   },
   {
    "id": "70b6d793e669d081",
-   "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+   "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
    "url": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
    "summary": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
    "source": "Dark Reading",
@@ -2822,166 +2988,6 @@
    "published": "2026-11-25T11:51:48.000Z",
    "categories": [],
    "firstSeen": "2026-11-25T12:51:17.830Z"
-  },
-  {
-   "id": "f8d0d1935ac4bbfb",
-   "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-   "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-11-25T11:23:26.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-11-25T12:51:17.830Z"
-  },
-  {
-   "id": "2fcb8093085b6de5",
-   "title": "Microsoft fixes Microsoft 365 bug blocking access to Office apps",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-blank-dialog-that-made-microsoft-365-office-apps-unusable/",
-   "summary": "Earlier this week, Microsoft resolved a known issue that was preventing some Microsoft 365 customers from accessing Office applications. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-25T11:16:32.000Z",
-   "categories": [],
-   "firstSeen": "2026-11-25T11:43:10.368Z"
-  },
-  {
-   "id": "df7e6d35b0bf706d",
-   "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-   "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-   "summary": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-11-25T10:43:07.000Z",
-   "categories": [
-    "ai"
-   ],
-   "firstSeen": "2026-11-25T11:43:10.368Z"
-  },
-  {
-   "id": "6d80ffcb133d6fe1",
-   "title": "Plagiarism Checker Turnitin Investigating Cyberattack",
-   "url": "https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/",
-   "summary": "The edtech company says the systems are fully operational and safe to use while it investigates the incident. The post Plagiarism Checker Turnitin Investigating Cyberattack appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-11-25T10:40:07.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-11-25T11:43:10.368Z"
-  },
-  {
-   "id": "bbfb4c46a7bbf4fe",
-   "title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-   "summary": "The Drupal security team has confirmed that a critical vulnerability that lets attackers hijack unpatched sites has been actively exploited since at least Thursday. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-25T10:10:20.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-11-25T10:43:17.969Z"
-  },
-  {
-   "id": "c4aa0fb847865c57",
-   "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-   "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-   "summary": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the attack had been in the registry's code since February 2016, and the team that…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-11-25T09:06:59.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-11-25T09:44:52.496Z"
-  },
-  {
-   "id": "5fd2bcccc39d95d0",
-   "title": "Hackers Exploit Unpatched Flaw in Defunct Idunno AntiCsrf Library",
-   "url": "https://www.securityweek.com/hackers-exploit-unpatched-flaw-in-defunct-idunno-anticsrf-library/",
-   "summary": "Attackers can exploit CVE-2026-131914 to achieve remote code execution via a single web request containing specially crafted data. The post Hackers Exploit Unpatched Flaw in Defunct Idunno AntiCsrf Library appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-11-25T09:05:13.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-11-25T09:44:52.496Z"
-  },
-  {
-   "id": "b433ec76d4e6ad6b",
-   "title": "Microsoft confirms authentication issues after November updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-   "summary": "Microsoft has confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-25T09:02:57.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-11-25T09:44:52.496Z"
-  },
-  {
-   "id": "6450d5406898cdfa",
-   "title": "Palo Alto Networks Patches Fragnesia Flaw Used to Root Firewalls",
-   "url": "https://www.securityweek.com/palo-alto-networks-patches-fragnesia-flaw-used-to-root-firewalls/",
-   "summary": "A China-linked hacking group chained PHP2Shell with Fragnesia in AI-assisted attacks that hit 25 servers. The post Palo Alto Networks Patches Fragnesia Flaw Used to Root Firewalls appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-11-25T08:12:24.000Z",
-   "categories": [
-    "vuln",
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-11-25T08:16:58.441Z"
-  },
-  {
-   "id": "0a5f02602f74fed5",
-   "title": "Drupal Flaw Found by Anthropic Scanner Exploited in Attacks",
-   "url": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
-   "summary": "CISA has added the vulnerability to its KEV catalog and instructed federal agencies to patch it within three days. The post Drupal Flaw Found by Anthropic Scanner Exploited in Attacks appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-11-25T08:01:06.000Z",
-   "categories": [
-    "vuln",
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-11-25T08:16:58.441Z"
-  },
-  {
-   "id": "3b3fbc19860efd26",
-   "title": "Hackers reportedly breached CIA intelligence analysis system",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/",
-   "summary": "Unknown attackers have reportedly breached an open-source intelligence analysis system at the US Central Intelligence Agency (CIA) [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-25T07:45:03.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-11-25T08:16:58.441Z"
   }
  ]
 }
