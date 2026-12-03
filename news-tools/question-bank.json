@@ -14556,6 +14556,1224 @@
         }
       ],
       "pass": 15
+    },
+    {
+      "title": [
+        "Amazon S3 Storage Security",
+        "Amazon S3 स्टोरेज सुरक्षा"
+      ],
+      "questions": [
+        {
+          "q": [
+            "An S3 account blocks public access, but a bucket appears to allow it. How does S3 resolve the settings?",
+            "S3 खाते में सार्वजनिक पहुँच बंद है, लेकिन बकेट में खुली दिखती है। S3 किस सेटिंग को लागू करता है?"
+          ],
+          "o": [
+            [
+              "It applies the most restrictive combination",
+              "यह सबसे सख्त सेटिंग का संयोजन लागू करता है"
+            ],
+            [
+              "The bucket always overrides the account",
+              "बकेट हमेशा खाते की सेटिंग बदल देती है"
+            ],
+            [
+              "The account and bucket settings both stop working",
+              "खाते और बकेट दोनों की सेटिंग काम करना बंद कर देती हैं"
+            ],
+            [
+              "The most recently edited setting always wins",
+              "सबसे बाद में बदली गई सेटिंग हमेशा लागू होती है"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "S3 combines applicable settings using the most restrictive rules.",
+            "S3 लागू सेटिंग को मिलाकर सबसे सख्त नियम अपनाता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html"
+        },
+        {
+          "q": [
+            "Which default S3 Object Ownership setting disables ACLs on new buckets?",
+            "नई S3 बकेट में कौन-सी डिफ़ॉल्ट Object Ownership सेटिंग ACL बंद करती है?"
+          ],
+          "o": [
+            [
+              "Bucket owner preferred",
+              "Bucket owner preferred सेटिंग"
+            ],
+            [
+              "Object writer",
+              "Object writer सेटिंग"
+            ],
+            [
+              "Object Lock governance",
+              "Object Lock का गवर्नेंस मोड"
+            ],
+            [
+              "Bucket owner enforced",
+              "Bucket owner enforced सेटिंग"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Bucket owner enforced disables ACLs and leaves permissions to policies.",
+            "Bucket owner enforced में ACL बंद रहती हैं और नीतियाँ पहुँच तय करती हैं।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/granting-public-access.html"
+        },
+        {
+          "q": [
+            "How many independent S3 Block Public Access settings can a bucket use in combination?",
+            "एक बकेट में कितनी स्वतंत्र S3 Block Public Access सेटिंग साथ में लगाई जा सकती हैं?"
+          ],
+          "o": [
+            [
+              "Two settings",
+              "दो सेटिंग"
+            ],
+            [
+              "Six settings",
+              "छह सेटिंग"
+            ],
+            [
+              "Four settings",
+              "चार सेटिंग"
+            ],
+            [
+              "Eight settings",
+              "आठ सेटिंग"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "S3 provides four settings that can be combined at bucket level.",
+            "S3 चार सेटिंग देता है जिन्हें बकेट स्तर पर साथ लगाया जा सकता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html"
+        },
+        {
+          "q": [
+            "Which setting prevents S3 from accepting new public ACLs while leaving previously stored ACLs in place?",
+            "कौन-सी सेटिंग S3 को नई सार्वजनिक ACL स्वीकार करने से रोकती है, लेकिन पुरानी ACL को सहेजे रखती है?"
+          ],
+          "o": [
+            [
+              "IgnorePublicAcls",
+              "IgnorePublicAcls सेटिंग"
+            ],
+            [
+              "BlockPublicAcls",
+              "BlockPublicAcls सेटिंग"
+            ],
+            [
+              "BlockPublicPolicy",
+              "BlockPublicPolicy सेटिंग"
+            ],
+            [
+              "RestrictPublicBuckets",
+              "RestrictPublicBuckets सेटिंग"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "BlockPublicAcls prevents requests that set a new public ACL. It does not rewrite existing ACLs.",
+            "BlockPublicAcls नई सार्वजनिक ACL सेट करने वाले अनुरोध रोकती है। यह मौजूदा ACL को दोबारा नहीं लिखती।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html"
+        },
+        {
+          "q": [
+            "Which S3 setting makes public ACL grants ineffective without deleting the ACLs?",
+            "कौन-सी S3 सेटिंग सार्वजनिक ACL से मिली अनुमति को ACL मिटाए बिना निष्क्रिय करती है?"
+          ],
+          "o": [
+            [
+              "IgnorePublicAcls",
+              "IgnorePublicAcls सेटिंग"
+            ],
+            [
+              "BlockPublicAcls",
+              "BlockPublicAcls सेटिंग"
+            ],
+            [
+              "BlockPublicPolicy",
+              "BlockPublicPolicy सेटिंग"
+            ],
+            [
+              "MFA Delete",
+              "MFA Delete सेटिंग"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "IgnorePublicAcls ignores the public grants during access evaluation.",
+            "IgnorePublicAcls पहुँच जाँचते समय सार्वजनिक अनुदानों को लागू नहीं करती।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html"
+        },
+        {
+          "q": [
+            "If a team needs to let one person download an S3 object for a limited time, which feature fits?",
+            "एक व्यक्ति को सीमित समय के लिए S3 ऑब्जेक्ट डाउनलोड करने देना हो तो कौन-सी सुविधा उपयुक्त है?"
+          ],
+          "o": [
+            [
+              "An account-wide public ACL",
+              "पूरे खाते की सार्वजनिक ACL"
+            ],
+            [
+              "Bucket versioning alone",
+              "केवल बकेट वर्ज़निंग"
+            ],
+            [
+              "A legal hold alone",
+              "केवल लीगल होल्ड"
+            ],
+            [
+              "A presigned URL",
+              "पहले से हस्ताक्षरित URL"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "A presigned link can provide time-limited access without opening the bucket to the public.",
+            "पहले से हस्ताक्षरित लिंक पूरी बकेट सार्वजनिक किए बिना सीमित समय की पहुँच दे सकता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/granting-public-access.html"
+        },
+        {
+          "q": [
+            "A presigned URL is generated with temporary credentials that expire before the URL's stated expiry. What happens?",
+            "अस्थायी क्रेडेंशियल से बनी presigned URL की मियाद से पहले क्रेडेंशियल खत्म होते हैं। क्या होगा?"
+          ],
+          "o": [
+            [
+              "The link stays valid indefinitely",
+              "लिंक हमेशा वैध रहता है"
+            ],
+            [
+              "The link automatically becomes public",
+              "लिंक अपने आप सार्वजनिक हो जाता है"
+            ],
+            [
+              "The link expires when the signing credentials expire",
+              "हस्ताक्षर वाले क्रेडेंशियल की मियाद पर लिंक भी खत्म हो जाता है"
+            ],
+            [
+              "The signing credentials are automatically renewed",
+              "हस्ताक्षर क्रेडेंशियल अपने आप नवीनीकृत होते हैं"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "A presigned URL cannot outlive the credentials that were used to create it.",
+            "पहले से हस्ताक्षरित URL उसे बनाने वाले क्रेडेंशियल से अधिक समय वैध नहीं रहता।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html"
+        },
+        {
+          "q": [
+            "Which S3 feature helps recover an earlier object after an accidental overwrite?",
+            "गलती से ऑब्जेक्ट बदल जाने के बाद पुराने ऑब्जेक्ट को वापस लाने में कौन-सी S3 सुविधा मदद करती है?"
+          ],
+          "o": [
+            [
+              "Governance mode",
+              "गवर्नेंस मोड"
+            ],
+            [
+              "S3 Versioning",
+              "S3 वर्ज़निंग"
+            ],
+            [
+              "Legal hold",
+              "लीगल होल्ड"
+            ],
+            [
+              "Compliance mode",
+              "कम्प्लायंस मोड"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Versioning keeps earlier object versions when a replacement is uploaded.",
+            "वर्ज़निंग नई प्रति अपलोड होने पर पुराने ऑब्जेक्ट संस्करण रखती है।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html"
+        },
+        {
+          "q": [
+            "In a version-enabled bucket, what does a typical delete without a version ID add?",
+            "वर्ज़निंग चालू बकेट में संस्करण ID के बिना सामान्य डिलीट करने पर क्या जुड़ता है?"
+          ],
+          "o": [
+            [
+              "A delete marker",
+              "डिलीट मार्कर"
+            ],
+            [
+              "A new encryption key for the whole account",
+              "पूरे खाते की नई एन्क्रिप्शन कुंजी"
+            ],
+            [
+              "An account-wide public ACL",
+              "पूरे खाते की सार्वजनिक ACL"
+            ],
+            [
+              "A retention policy for every bucket",
+              "हर बकेट की रिटेंशन नीति"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The marker becomes the current version while previous object versions can remain.",
+            "मार्कर मौजूदा संस्करण बनता है, जबकि पुराने ऑब्जेक्ट संस्करण बने रह सकते हैं।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/DeleteMarker.html"
+        },
+        {
+          "q": [
+            "How can an authorized owner expose the previous version again if the current version is a delete marker?",
+            "अगर मौजूदा संस्करण डिलीट मार्कर है तो अधिकृत मालिक पिछला संस्करण फिर कैसे दिखा सकता है?"
+          ],
+          "o": [
+            [
+              "Turn off encryption on the bucket",
+              "बकेट एन्क्रिप्शन बंद करें"
+            ],
+            [
+              "Publish the bucket's access keys",
+              "बकेट की एक्सेस कुंजियाँ प्रकाशित करें"
+            ],
+            [
+              "Create a new S3 region",
+              "नया S3 क्षेत्र बनाएँ"
+            ],
+            [
+              "Remove the current delete marker by its version ID",
+              "उसकी संस्करण ID से मौजूदा डिलीट मार्कर हटाएँ"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Removing the marker can make the underlying prior version current again.",
+            "मार्कर हटाने से उससे पहले का ऑब्जेक्ट संस्करण फिर मौजूदा बन सकता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/DeleteMarker.html"
+        },
+        {
+          "q": [
+            "What does enabling MFA Delete add to requests that permanently delete an object version?",
+            "MFA Delete चालू करने पर ऑब्जेक्ट संस्करण हमेशा के लिए मिटाने वाले अनुरोध में क्या अतिरिक्त शर्त जुड़ती है?"
+          ],
+          "o": [
+            [
+              "A public bucket policy",
+              "सार्वजनिक बकेट नीति"
+            ],
+            [
+              "An anonymous sign-in",
+              "बिना पहचान का लॉगिन"
+            ],
+            [
+              "An MFA check",
+              "बहु-कारक प्रमाणीकरण की जाँच"
+            ],
+            [
+              "A second AWS region",
+              "दूसरा AWS क्षेत्र"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "MFA Delete adds an authentication requirement for permanent version deletion.",
+            "MFA Delete संस्करण को स्थायी रूप से मिटाने पर अतिरिक्त प्रमाणीकरण माँगता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/MultiFactorAuthenticationDelete.html"
+        },
+        {
+          "q": [
+            "Which Object Lock mode protects a version from deletion by even the root user until its retention period ends?",
+            "कौन-सा Object Lock मोड किसी संस्करण को तय अवधि खत्म होने तक root यूज़र से भी मिटने नहीं देता?"
+          ],
+          "o": [
+            [
+              "Governance mode",
+              "गवर्नेंस मोड"
+            ],
+            [
+              "Compliance mode",
+              "कम्प्लायंस मोड"
+            ],
+            [
+              "S3 Versioning",
+              "S3 वर्ज़निंग"
+            ],
+            [
+              "Legal hold",
+              "लीगल होल्ड"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Compliance mode prevents early deletion of a protected version by account users, including root.",
+            "कम्प्लायंस मोड root समेत खाते के यूज़र को सुरक्षित संस्करण जल्दी मिटाने से रोकता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html"
+        },
+        {
+          "q": [
+            "Under which retention mode can someone with special bypass permission override the lock when explicitly requesting it?",
+            "किस रिटेंशन मोड में विशेष बायपास अनुमति वाला यूज़र साफ़ अनुरोध के साथ लॉक को ओवरराइड कर सकता है?"
+          ],
+          "o": [
+            [
+              "Governance mode",
+              "गवर्नेंस मोड"
+            ],
+            [
+              "Compliance mode",
+              "कम्प्लायंस मोड"
+            ],
+            [
+              "S3 Versioning",
+              "S3 वर्ज़निंग"
+            ],
+            [
+              "Legal hold",
+              "लीगल होल्ड"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Governance mode permits an authorized override under documented conditions.",
+            "गवर्नेंस मोड तय शर्तों पर अधिकृत ओवरराइड की अनुमति देता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html"
+        },
+        {
+          "q": [
+            "Which Object Lock option has no scheduled expiration and remains until an authorized removal?",
+            "कौन-सा Object Lock विकल्प बिना तय समाप्ति के रहता है और अधिकृत रूप से हटाने तक चालू है?"
+          ],
+          "o": [
+            [
+              "Governance mode",
+              "गवर्नेंस मोड"
+            ],
+            [
+              "Compliance mode",
+              "कम्प्लायंस मोड"
+            ],
+            [
+              "S3 Versioning",
+              "S3 वर्ज़निंग"
+            ],
+            [
+              "Legal hold",
+              "लीगल होल्ड"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "A legal hold remains on an object version until an authorized user removes it.",
+            "लीगल होल्ड ऑब्जेक्ट संस्करण पर तब तक रहता है जब तक अधिकृत यूज़र उसे हटा न दे।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html"
+        },
+        {
+          "q": [
+            "Can an object version have a legal hold and a retention period at the same time?",
+            "क्या ऑब्जेक्ट संस्करण पर लीगल होल्ड और रिटेंशन अवधि एक साथ हो सकती हैं?"
+          ],
+          "o": [
+            [
+              "No, a legal hold always replaces retention",
+              "नहीं, लीगल होल्ड हमेशा रिटेंशन की जगह लेता है"
+            ],
+            [
+              "Only if the object is public",
+              "सिर्फ़ ऑब्जेक्ट सार्वजनिक हो तो"
+            ],
+            [
+              "Yes, they apply independently",
+              "हाँ, दोनों अलग-अलग लागू होते हैं"
+            ],
+            [
+              "Only when versioning is disabled",
+              "केवल जब वर्ज़निंग बंद हो"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "An active legal hold can keep protecting the version after its retention period ends.",
+            "सक्रिय लीगल होल्ड रिटेंशन अवधि खत्म होने के बाद भी संस्करण सुरक्षित रख सकता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html"
+        },
+        {
+          "q": [
+            "Does placing an Object Lock on one version prevent uploading a different version of the same key?",
+            "क्या किसी एक संस्करण पर Object Lock लगाने से उसी key का अलग संस्करण अपलोड नहीं हो सकता?"
+          ],
+          "o": [
+            [
+              "Yes, the key is permanently reserved",
+              "हाँ, key हमेशा के लिए आरक्षित होती है"
+            ],
+            [
+              "No, the lock applies to the protected version",
+              "नहीं, लॉक उस सुरक्षित संस्करण पर लागू होता है"
+            ],
+            [
+              "Only if default encryption is on",
+              "सिर्फ़ डिफ़ॉल्ट एन्क्रिप्शन चालू हो तो"
+            ],
+            [
+              "Yes, it disables uploads across the bucket",
+              "हाँ, यह पूरी बकेट के अपलोड रोकता है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "An existing version stays protected even if a new version is uploaded under the same key.",
+            "उसी key पर नया संस्करण अपलोड होने पर भी पुराना सुरक्षित संस्करण लॉक रहता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html"
+        },
+        {
+          "q": [
+            "What is the default base level of encryption for new uploads to Amazon S3?",
+            "Amazon S3 पर नए अपलोड के लिए डिफ़ॉल्ट बुनियादी एन्क्रिप्शन क्या है?"
+          ],
+          "o": [
+            [
+              "Server-side encryption with S3-managed keys",
+              "S3 द्वारा प्रबंधित कुंजियों से सर्वर-साइड एन्क्रिप्शन"
+            ],
+            [
+              "Compression without encryption",
+              "एन्क्रिप्शन के बिना कम्प्रेशन"
+            ],
+            [
+              "Client-side encryption using a public password",
+              "सार्वजनिक पासवर्ड से क्लाइंट-साइड एन्क्रिप्शन"
+            ],
+            [
+              "Encryption only for publicly shared objects",
+              "केवल सार्वजनिक ऑब्जेक्ट का एन्क्रिप्शन"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "S3 automatically encrypts new uploads with SSE-S3 unless another supported setting applies.",
+            "कोई दूसरी समर्थित सेटिंग न हो तो S3 नए अपलोड अपने आप SSE-S3 से एन्क्रिप्ट करता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingEncryption.html"
+        },
+        {
+          "q": [
+            "Which S3 server-side encryption option uses AWS Key Management Service keys?",
+            "S3 का कौन-सा सर्वर-साइड एन्क्रिप्शन विकल्प AWS Key Management Service की कुंजियाँ इस्तेमाल करता है?"
+          ],
+          "o": [
+            [
+              "SSE-S3",
+              "SSE-S3 विकल्प"
+            ],
+            [
+              "SSE-C",
+              "SSE-C विकल्प"
+            ],
+            [
+              "HTTPS only",
+              "केवल HTTPS"
+            ],
+            [
+              "SSE-KMS",
+              "SSE-KMS विकल्प"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "SSE-KMS uses an AWS KMS key to support encryption of object data.",
+            "SSE-KMS ऑब्जेक्ट डेटा के एन्क्रिप्शन के लिए AWS KMS कुंजी का उपयोग करता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingEncryption.html"
+        },
+        {
+          "q": [
+            "What is one benefit of enabling an S3 Bucket Key for supported SSE-KMS encryption?",
+            "समर्थित SSE-KMS एन्क्रिप्शन के लिए S3 Bucket Key चालू करने का एक लाभ क्या है?"
+          ],
+          "o": [
+            [
+              "It makes all objects public",
+              "यह सभी ऑब्जेक्ट सार्वजनिक करती है"
+            ],
+            [
+              "It removes encryption from every previous upload",
+              "यह सभी पुराने अपलोड से एन्क्रिप्शन हटाती है"
+            ],
+            [
+              "It can reduce calls to AWS KMS and associated request costs",
+              "यह AWS KMS कॉल और उनसे जुड़ा खर्च कम कर सकती है"
+            ],
+            [
+              "It replaces versioning with a single copy",
+              "यह वर्ज़निंग की जगह एक प्रति रखती है"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "A bucket-level key reduces the number of per-object KMS requests needed.",
+            "बकेट स्तर की कुंजी हर ऑब्जेक्ट के लिए ज़रूरी KMS अनुरोधों की संख्या घटाती है।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-key.html"
+        },
+        {
+          "q": [
+            "Who can use a valid presigned URL that was accidentally forwarded to another person?",
+            "गलती से किसी और को भेजी गई वैध presigned URL कौन इस्तेमाल कर सकता है?"
+          ],
+          "o": [
+            [
+              "Only the originally intended recipient by default",
+              "डिफ़ॉल्ट रूप से सिर्फ़ मूल प्राप्तकर्ता"
+            ],
+            [
+              "Someone who obtains the URL, subject to its conditions and permissions",
+              "लिंक पाने वाला व्यक्ति, उसकी शर्तों और अनुमतियों के अनुसार"
+            ],
+            [
+              "Only the AWS account root user",
+              "सिर्फ़ AWS खाते का root यूज़र"
+            ],
+            [
+              "Only the person who created the bucket",
+              "सिर्फ़ बकेट बनाने वाला व्यक्ति"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Presigned URLs are bearer links. Handle them as sensitive until they expire.",
+            "Presigned URL जिसे मिलती है वह इस्तेमाल कर सकता है। मियाद खत्म होने तक उसे संवेदनशील मानें।"
+          ],
+          "source": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html"
+        }
+      ],
+      "pass": 15
+    },
+    {
+      "title": [
+        "AWS Identity and Access Management",
+        "AWS पहचान और पहुँच प्रबंधन"
+      ],
+      "questions": [
+        {
+          "q": [
+            "What does AWS recommend for human users who need regular access to AWS accounts?",
+            "AWS में नियमित पहुँच चाहने वाले लोगों के लिए AWS की सलाह क्या है?"
+          ],
+          "o": [
+            [
+              "A shared root password",
+              "साझा root पासवर्ड"
+            ],
+            [
+              "Federated sign-in with temporary credentials",
+              "फेडरेटेड लॉगिन और अस्थायी क्रेडेंशियल"
+            ],
+            [
+              "One permanent key for the whole team",
+              "पूरी टीम के लिए एक स्थायी कुंजी"
+            ],
+            [
+              "A publicly readable credential file",
+              "सार्वजनिक रूप से पढ़ी जा सकने वाली क्रेडेंशियल फ़ाइल"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Federation lets users authenticate with an identity provider and receive temporary access.",
+            "फेडरेशन में यूज़र पहचान प्रदाता से प्रमाणीकरण करके अस्थायी पहुँच पाते हैं।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+        },
+        {
+          "q": [
+            "How should an application running on AWS normally receive AWS credentials?",
+            "AWS पर चल रहे ऐप को सामान्यतः AWS क्रेडेंशियल कैसे मिलने चाहिए?"
+          ],
+          "o": [
+            [
+              "Temporary credentials through an IAM role",
+              "IAM रोल से अस्थायी क्रेडेंशियल"
+            ],
+            [
+              "A root user's key copied into the code",
+              "कोड में कॉपी की गई root यूज़र कुंजी"
+            ],
+            [
+              "A team member's password in a template",
+              "टेम्पलेट में टीम सदस्य का पासवर्ड"
+            ],
+            [
+              "An access key shared in public documentation",
+              "सार्वजनिक दस्तावेज़ में साझा एक्सेस कुंजी"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Roles let workloads obtain temporary credentials without embedding long-term keys.",
+            "रोल से वर्कलोड कोड में लंबी अवधि की कुंजी रखे बिना अस्थायी क्रेडेंशियल ले सकते हैं।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+        },
+        {
+          "q": [
+            "Which IAM role policy names the principals that may assume the role?",
+            "कौन-सी IAM रोल नीति उन पक्षों को बताती है जो रोल ले सकते हैं?"
+          ],
+          "o": [
+            [
+              "Password policy",
+              "पासवर्ड नीति"
+            ],
+            [
+              "Permissions boundary",
+              "अनुमति सीमा"
+            ],
+            [
+              "S3 lifecycle policy",
+              "S3 जीवनचक्र नीति"
+            ],
+            [
+              "Trust policy",
+              "ट्रस्ट नीति"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The trust policy specifies who can assume the role.",
+            "ट्रस्ट नीति बताती है कि रोल कौन ले सकता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_terms-and-concepts.html"
+        },
+        {
+          "q": [
+            "After assuming an IAM role, what controls which resource actions that role can perform?",
+            "IAM रोल लेने के बाद कौन तय करता है कि वह रोल संसाधन पर क्या कार्रवाई कर सकता है?"
+          ],
+          "o": [
+            [
+              "Only its trust policy",
+              "सिर्फ़ उसकी ट्रस्ट नीति"
+            ],
+            [
+              "Only the name of the person who assumed it",
+              "केवल रोल लेने वाले व्यक्ति का नाम"
+            ],
+            [
+              "The role's permissions, evaluated with applicable policies",
+              "लागू नीतियों के साथ जाँची गई रोल की अनुमतियाँ"
+            ],
+            [
+              "Only the region displayed in the console",
+              "केवल कंसोल में दिखने वाला क्षेत्र"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The trust policy covers assumption. Role permissions help determine allowed actions once it is assumed.",
+            "ट्रस्ट नीति रोल लेने से जुड़ी है। रोल लेने के बाद अनुमतियाँ तय करने में रोल की परमिशन काम आती हैं।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_terms-and-concepts.html"
+        },
+        {
+          "q": [
+            "What usually happens to an IAM user's request if no applicable policy allows it?",
+            "अगर कोई लागू नीति IAM यूज़र का अनुरोध मंज़ूर नहीं करती, तो आम तौर पर क्या होता है?"
+          ],
+          "o": [
+            [
+              "It is automatically allowed",
+              "वह अपने आप मंज़ूर होता है"
+            ],
+            [
+              "It is implicitly denied",
+              "वह डिफ़ॉल्ट रूप से अस्वीकार होता है"
+            ],
+            [
+              "It is approved after a timeout",
+              "कुछ समय रुकने के बाद मंज़ूर होता है"
+            ],
+            [
+              "It runs with root permissions",
+              "वह root अधिकार से चलता है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "AWS denies access by default when there is no applicable allow.",
+            "लागू अनुमति न मिलने पर AWS डिफ़ॉल्ट रूप से पहुँच रोकता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic_policy-eval-denyallow.html"
+        },
+        {
+          "q": [
+            "What happens when a matching explicit Allow and a matching explicit Deny both apply to an AWS request?",
+            "AWS अनुरोध पर मेल खाने वाली स्पष्ट Allow और Deny दोनों हों तो क्या होगा?"
+          ],
+          "o": [
+            [
+              "The explicit Deny wins",
+              "स्पष्ट Deny लागू होगी"
+            ],
+            [
+              "The explicit Allow wins",
+              "स्पष्ट Allow लागू होगी"
+            ],
+            [
+              "The older statement always wins",
+              "पुराना स्टेटमेंट हमेशा लागू होगा"
+            ],
+            [
+              "The larger policy document wins",
+              "बड़ा नीति दस्तावेज़ लागू होगा"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "An applicable explicit denial overrides an applicable permission grant.",
+            "लागू स्पष्ट रोक, लागू अनुमति पर प्राथमिकता लेती है।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic_policy-eval-denyallow.html"
+        },
+        {
+          "q": [
+            "Does attaching an IAM permissions boundary by itself give an IAM user permission to list S3 buckets?",
+            "क्या केवल IAM अनुमति सीमा जोड़ने से IAM यूज़र को S3 बकेट की सूची देखने की अनुमति मिल जाती है?"
+          ],
+          "o": [
+            [
+              "Yes, it grants every listed action automatically",
+              "हाँ, यह हर सूचीबद्ध कार्रवाई अपने आप मंज़ूर करती है"
+            ],
+            [
+              "Yes, but only outside the user's region",
+              "हाँ, पर केवल यूज़र के क्षेत्र के बाहर"
+            ],
+            [
+              "Only when no other account exists",
+              "सिर्फ़ जब कोई दूसरा खाता न हो"
+            ],
+            [
+              "No, a boundary limits possible identity-based permissions",
+              "नहीं, सीमा पहचान-आधारित संभावित अनुमतियों को सीमित करती है"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "A permissions boundary sets a ceiling. It does not supply the required identity-based allow.",
+            "अनुमति सीमा अधिकतम दायरा तय करती है। यह पहचान-आधारित अनुमति खुद नहीं देती।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html"
+        },
+        {
+          "q": [
+            "What is a practical delegation use for IAM permissions boundaries?",
+            "IAM अनुमति सीमा काम सौंपने में किस तरह उपयोगी है?"
+          ],
+          "o": [
+            [
+              "Give every delegated administrator root credentials",
+              "हर सौंपे गए एडमिन को root क्रेडेंशियल देना"
+            ],
+            [
+              "Disable all monitoring for delegated tasks",
+              "सौंपे काम की पूरी निगरानी बंद करना"
+            ],
+            [
+              "Limit how much access delegated administrators can give to principals they create",
+              "सौंपे गए एडमिन अपने बनाए पक्षों को कितनी पहुँच दे सकते हैं, उसे सीमित करना"
+            ],
+            [
+              "Make every delegated policy public",
+              "हर सौंपी नीति सार्वजनिक करना"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Boundaries can cap permissions granted through delegated identity administration.",
+            "सीमा से पहचान प्रबंधन सौंपे जाने पर दी जाने वाली अनुमतियों की ऊपरी सीमा तय होती है।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+        },
+        {
+          "q": [
+            "Which AWS Organizations policy type sets guardrails on permissions in member accounts?",
+            "AWS Organizations की कौन-सी नीति सदस्य खातों की अनुमतियों पर सीमा लगाती है?"
+          ],
+          "o": [
+            [
+              "S3 lifecycle configuration",
+              "S3 जीवनचक्र कॉन्फ़िगरेशन"
+            ],
+            [
+              "Service control policy",
+              "सर्विस कंट्रोल नीति"
+            ],
+            [
+              "API Gateway route mapping",
+              "API Gateway रूट मैपिंग"
+            ],
+            [
+              "CloudWatch metric alarm",
+              "CloudWatch मेट्रिक अलार्म"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "An SCP can limit the permissions available to identities in member accounts.",
+            "SCP सदस्य खातों की पहचानों को उपलब्ध अनुमतियाँ सीमित कर सकती है।"
+          ],
+          "source": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html"
+        },
+        {
+          "q": [
+            "Which account in an organization is generally outside the scope of SCP restrictions?",
+            "संगठन का कौन-सा खाता आम तौर पर SCP की पाबंदियों के दायरे से बाहर है?"
+          ],
+          "o": [
+            [
+              "The organization's management account",
+              "संगठन का मैनेजमेंट खाता"
+            ],
+            [
+              "Every newly created member account",
+              "हर नया सदस्य खाता"
+            ],
+            [
+              "Each account assigned to an organizational unit",
+              "हर संगठन इकाई को दिया गया खाता"
+            ],
+            [
+              "Any member account using temporary credentials",
+              "अस्थायी क्रेडेंशियल वाला कोई भी सदस्य खाता"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "SCP restrictions apply to member accounts and do not restrict the management account.",
+            "SCP सदस्य खातों पर लागू होती हैं और मैनेजमेंट खाते को सीमित नहीं करतीं।"
+          ],
+          "source": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html"
+        },
+        {
+          "q": [
+            "Which IAM policy element specifies the AWS operations a statement permits or denies?",
+            "IAM नीति का कौन-सा तत्व बताता है कि स्टेटमेंट किन AWS कार्रवाइयों को अनुमति देता या रोकता है?"
+          ],
+          "o": [
+            [
+              "Resource",
+              "Resource तत्व"
+            ],
+            [
+              "Version",
+              "Version तत्व"
+            ],
+            [
+              "Sid",
+              "Sid तत्व"
+            ],
+            [
+              "Action",
+              "Action तत्व"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Action identifies operations such as reading or writing a particular service's resources.",
+            "Action सेवा के संसाधन पढ़ने या बदलने जैसी कार्रवाइयाँ बताता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements.html"
+        },
+        {
+          "q": [
+            "Which IAM policy element identifies the objects or resources against which an action is evaluated?",
+            "IAM नीति का कौन-सा तत्व बताता है कि कार्रवाई किन ऑब्जेक्ट या संसाधनों पर जाँची जाती है?"
+          ],
+          "o": [
+            [
+              "Action",
+              "Action तत्व"
+            ],
+            [
+              "Effect",
+              "Effect तत्व"
+            ],
+            [
+              "Resource",
+              "Resource तत्व"
+            ],
+            [
+              "Version",
+              "Version तत्व"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Resource identifies the target of a policy statement.",
+            "Resource नीति स्टेटमेंट का लक्ष्य बताता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements.html"
+        },
+        {
+          "q": [
+            "Which optional policy element can restrict a statement to requests that meet contextual requirements?",
+            "कौन-सा वैकल्पिक नीति तत्व स्टेटमेंट को संदर्भ की तय शर्तें पूरी करने वाले अनुरोधों तक सीमित करता है?"
+          ],
+          "o": [
+            [
+              "Version",
+              "Version तत्व"
+            ],
+            [
+              "Condition",
+              "Condition तत्व"
+            ],
+            [
+              "Sid",
+              "Sid तत्व"
+            ],
+            [
+              "Effect",
+              "Effect तत्व"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Condition compares request context with requirements specified in a policy.",
+            "Condition अनुरोध के संदर्भ की तुलना नीति की शर्तों से करता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements.html"
+        },
+        {
+          "q": [
+            "What extra value must accompany the access key and secret key in AWS temporary credentials?",
+            "AWS अस्थायी क्रेडेंशियल में एक्सेस कुंजी और गोपनीय कुंजी के साथ कौन-सा अतिरिक्त मान चाहिए?"
+          ],
+          "o": [
+            [
+              "A session token",
+              "सेशन टोकन"
+            ],
+            [
+              "The user's recovery phone number",
+              "यूज़र का रिकवरी मोबाइल नंबर"
+            ],
+            [
+              "An AWS billing invoice number",
+              "AWS बिल की संख्या"
+            ],
+            [
+              "A resource's display name",
+              "संसाधन का दिखने वाला नाम"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Temporary credential sets include a session token that is presented with requests.",
+            "अस्थायी क्रेडेंशियल में सेशन टोकन होता है जो अनुरोध के साथ दिया जाता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp.html"
+        },
+        {
+          "q": [
+            "What should an application do when its temporary credentials expire?",
+            "अस्थायी क्रेडेंशियल की मियाद खत्म होने पर ऐप क्या करे?"
+          ],
+          "o": [
+            [
+              "Keep retrying with the expired credentials indefinitely",
+              "समाप्त क्रेडेंशियल से हमेशा कोशिश करता रहे"
+            ],
+            [
+              "Remove the session token and keep using the expired keys",
+              "सेशन टोकन हटाकर पुरानी कुंजियाँ इस्तेमाल करे"
+            ],
+            [
+              "Publish the expired credentials so someone can edit them",
+              "समाप्त क्रेडेंशियल प्रकाशित करे ताकि कोई बदल सके"
+            ],
+            [
+              "Obtain fresh valid credentials through its configured role or provider",
+              "तय रोल या प्रदाता से नए वैध क्रेडेंशियल ले"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Expired temporary credentials cannot authenticate requests, so the application needs a valid replacement.",
+            "समाप्त अस्थायी क्रेडेंशियल अनुरोध प्रमाणित नहीं करते, इसलिए ऐप को वैध नई प्रति चाहिए।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp.html"
+        },
+        {
+          "q": [
+            "Which AWS capability can reveal unintended public or cross-account access to supported resources?",
+            "कौन-सी AWS सुविधा समर्थित संसाधनों की अनचाही सार्वजनिक या दूसरे खाते की पहुँच दिखा सकती है?"
+          ],
+          "o": [
+            [
+              "AWS Billing forecasts",
+              "AWS Billing के अनुमान"
+            ],
+            [
+              "S3 version restore alone",
+              "केवल S3 संस्करण बहाली"
+            ],
+            [
+              "IAM Access Analyzer external access findings",
+              "IAM Access Analyzer की बाहरी पहुँच रिपोर्ट"
+            ],
+            [
+              "A VPC name change",
+              "VPC का नाम बदलना"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "External access analysis identifies supported resources shared outside the zone of trust.",
+            "बाहरी पहुँच विश्लेषण भरोसे के दायरे के बाहर साझा समर्थित संसाधन पहचानता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html"
+        },
+        {
+          "q": [
+            "Which IAM Access Analyzer function can flag errors or security warnings in a policy before use?",
+            "कौन-सी IAM Access Analyzer सुविधा नीति इस्तेमाल से पहले उसकी त्रुटि या सुरक्षा चेतावनी दिखा सकती है?"
+          ],
+          "o": [
+            [
+              "Temporary role assumption",
+              "अस्थायी रोल लेना"
+            ],
+            [
+              "Policy validation",
+              "नीति सत्यापन"
+            ],
+            [
+              "Bucket version restoration",
+              "बकेट संस्करण बहाली"
+            ],
+            [
+              "Root password reset",
+              "root पासवर्ड रीसेट"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Policy validation checks policy grammar and provides guidance on findings.",
+            "नीति सत्यापन नीति की संरचना जाँचता है और मिले नतीजों पर जानकारी देता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html"
+        },
+        {
+          "q": [
+            "How can an AWS team use access activity to narrow a broad policy?",
+            "AWS टीम वास्तविक पहुँच गतिविधि से व्यापक नीति कैसे सीमित कर सकती है?"
+          ],
+          "o": [
+            [
+              "Generate a policy from recorded access activity and review it",
+              "दर्ज पहुँच गतिविधि से नीति बनाए और उसकी समीक्षा करे"
+            ],
+            [
+              "Grant every action that exists in IAM",
+              "IAM की हर कार्रवाई की अनुमति दे"
+            ],
+            [
+              "Make all roles share one access key",
+              "सभी रोल को एक एक्सेस कुंजी से चलाए"
+            ],
+            [
+              "Remove all policy conditions from the account",
+              "खाते से सभी नीति शर्तें हटा दे"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Access Analyzer can generate policy suggestions based on activity, which maintainers can review and refine.",
+            "Access Analyzer गतिविधि के आधार पर नीति सुझा सकता है। प्रबंधक उसकी समीक्षा करके सुधार सकते हैं।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+        },
+        {
+          "q": [
+            "Why should administrators routinely retire unused IAM roles and credentials?",
+            "एडमिन को बिना उपयोग वाले IAM रोल और क्रेडेंशियल नियमित रूप से क्यों हटाने चाहिए?"
+          ],
+          "o": [
+            [
+              "To make stored keys permanent",
+              "सहेजी कुंजियाँ स्थायी करने के लिए"
+            ],
+            [
+              "To disclose the passwords of old users",
+              "पुराने यूज़र के पासवर्ड उजागर करने के लिए"
+            ],
+            [
+              "To ensure every unused permission stays active",
+              "हर बिना उपयोग की अनुमति सक्रिय रखने के लिए"
+            ],
+            [
+              "To reduce unnecessary paths to AWS access",
+              "AWS पहुँच के गैरज़रूरी रास्ते घटाने के लिए"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Unused identities and credentials can retain access that serves no current purpose.",
+            "बिना उपयोग की पहचान और क्रेडेंशियल ऐसी पहुँच रख सकते हैं जिसकी अब ज़रूरत नहीं है।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+        },
+        {
+          "q": [
+            "When is routine use of an AWS account's root identity appropriate?",
+            "AWS खाते की root पहचान का नियमित उपयोग कब उचित है?"
+          ],
+          "o": [
+            [
+              "Use root for all routine reads",
+              "सभी सामान्य पढ़ने के काम root से करें"
+            ],
+            [
+              "Give root access to every script",
+              "हर स्क्रिप्ट को root पहुँच दें"
+            ],
+            [
+              "Reserve root access for tasks that require it",
+              "root पहुँच केवल उन कामों के लिए रखें जिन्हें उसकी ज़रूरत है"
+            ],
+            [
+              "Sign in as root for every team member",
+              "हर टीम सदस्य के लिए root से लॉगिन करें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Using root only for tasks that require it limits exposure of a highly privileged identity.",
+            "root सिर्फ़ ज़रूरी काम में इस्तेमाल करने से बहुत अधिक अधिकार वाली पहचान के उजागर होने का जोखिम घटता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+        }
+      ],
+      "pass": 15
     }
   ]
 }
