@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-02T19:48:53.860Z",
- "lastAttempt": "2026-12-02T19:48:53.860Z",
+ "lastSuccess": "2026-12-03T01:58:26.170Z",
+ "lastAttempt": "2026-12-03T01:58:26.170Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T19:48:53.860Z",
-   "lastSuccess": "2026-12-02T19:48:53.860Z",
+   "checkedAt": "2026-12-03T01:58:26.170Z",
+   "lastSuccess": "2026-12-03T01:58:26.170Z",
    "etag": null,
-   "lastModified": "Wed, 2 Dec 2026 19:30:19 GMT"
+   "lastModified": "Thu, 3 Dec 2026 01:19:03 GMT"
   },
   {
    "id": "bleeping",
@@ -22,20 +22,20 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T19:48:53.860Z",
-   "lastSuccess": "2026-12-02T19:48:53.860Z",
-   "etag": "6c62dfd264031b2b949fbdc8ec74c75e",
-   "lastModified": "Wed, 02 Dec 2026 19:40:58 GMT"
+   "checkedAt": "2026-12-03T01:58:26.170Z",
+   "lastSuccess": "2026-12-03T01:58:26.170Z",
+   "etag": "a35484ae280f9b63c660c6a0402eb387",
+   "lastModified": "Thu, 03 Dec 2026 01:52:39 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T19:48:53.860Z",
-   "lastSuccess": "2026-12-02T19:48:53.860Z",
+   "checkedAt": "2026-12-03T01:58:26.170Z",
+   "lastSuccess": "2026-12-03T01:58:26.170Z",
    "etag": null,
    "lastModified": "Wed, 02 Dec 2026 19:46:17 GMT"
   },
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T19:48:53.860Z",
-   "lastSuccess": "2026-12-02T19:48:53.860Z",
+   "checkedAt": "2026-12-03T01:58:26.170Z",
+   "lastSuccess": "2026-12-03T01:58:26.170Z",
    "etag": "\"f8752837e5823b6d39cb1b343f6ff213\"",
    "lastModified": "Wed, 02 Dec 2026 14:41:39 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T19:48:53.860Z",
-   "lastSuccess": "2026-12-02T19:48:53.860Z",
+   "checkedAt": "2026-12-03T01:58:26.170Z",
+   "lastSuccess": "2026-12-03T01:58:26.170Z",
    "etag": null,
-   "lastModified": "Wed, 02 Dec 2026 19:48:54 GMT"
+   "lastModified": "Thu, 03 Dec 2026 01:58:26 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,85 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-02T19:48:53.860Z",
-   "lastSuccess": "2026-12-02T19:48:53.860Z",
+   "checkedAt": "2026-12-03T01:58:26.170Z",
+   "lastSuccess": "2026-12-03T01:58:26.170Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "27891b19ade9a05a",
+   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+   "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+   "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-02T22:32:39.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-03T01:58:26.170Z"
+  },
+  {
+   "id": "b63b968e421c6ca6",
+   "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+   "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+   "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-02T21:57:23.000Z",
+   "categories": [
+    "malware"
+   ],
+   "firstSeen": "2026-12-03T01:58:26.170Z"
+  },
+  {
+   "id": "1d1a3bbf7dc76b71",
+   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-02T21:06:22.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-03T01:58:26.170Z"
+  },
+  {
+   "id": "45735b423ddb8019",
+   "title": "New TZRat Android malware silently livestreams victims’ screens",
+   "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+   "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-02T20:57:23.000Z",
+   "categories": [
+    "malware"
+   ],
+   "firstSeen": "2026-12-03T01:58:26.170Z"
+  },
+  {
+   "id": "a199e6695b8f5f9a",
+   "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+   "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-02T20:53:15.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-03T01:58:26.170Z"
+  },
   {
    "id": "1fce8e6e7150821f",
    "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
@@ -2920,79 +2992,6 @@
     "ai"
    ],
    "firstSeen": "2026-11-25T14:19:46.601Z"
-  },
-  {
-   "id": "441339d5102dc8d0",
-   "title": "Police disrupt 57 illegal streaming services with 7.3 million visits",
-   "url": "https://www.bleepingcomputer.com/news/security/police-disrupt-57-illegal-streaming-services-with-73-million-visits/",
-   "summary": "Law enforcement authorities from 11 countries have disrupted 57 illegal streaming services that operated hundreds of websites and drew over 7.3 million visits each year. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-24T15:10:10.000Z",
-   "categories": [],
-   "firstSeen": "2026-11-24T15:48:09.468Z"
-  },
-  {
-   "id": "f087047e9083b861",
-   "title": "From Vulnerability Noise to Resilience: Rethinking Security in the AI Era",
-   "url": "https://www.bleepingcomputer.com/news/security/from-vulnerability-noise-to-resilience-rethinking-security-in-the-ai-era/",
-   "summary": "AI-driven development is adding complexity to software supply chains, leaving security teams overwhelmed by vulnerabilities that may pose little actual risk. RapidFort explains how runtime visibility, container hardening, and automated remediation can reduce vulnerability noise…",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-24T15:01:11.000Z",
-   "categories": [
-    "vuln",
-    "ai"
-   ],
-   "firstSeen": "2026-11-24T15:48:09.468Z"
-  },
-  {
-   "id": "cf7096738120d9d5",
-   "title": "European Commission Uncovers Data Breach in Cyberattack Investigation",
-   "url": "https://www.securityweek.com/european-commission-uncovers-data-breach-in-cyberattack-investigation/",
-   "summary": "Names and email addresses of EU Academy users were exposed in the AI-assisted cyberattack the European Commission detected in October. The post European Commission Uncovers Data Breach in Cyberattack Investigation appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-11-24T14:49:59.000Z",
-   "categories": [
-    "breach",
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-11-24T15:48:09.468Z"
-  },
-  {
-   "id": "8e2e8968330fa8b7",
-   "title": "Check Point Security Management Servers Hacked in AI-Assisted Campaign",
-   "url": "https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/",
-   "summary": "The attacks were launched from 99 IP addresses and targeted organizations across multiple industries and countries. The post Check Point Security Management Servers Hacked in AI-Assisted Campaign appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-11-24T14:21:56.000Z",
-   "categories": [
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-11-24T15:48:09.468Z"
-  },
-  {
-   "id": "b9c3decab7e959fb",
-   "title": "McDonald's Japan data breach exposes customer location information",
-   "url": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
-   "summary": "McDonald's Japan, the fast-food giant's Japanese subsidiary, has disclosed a data breach after attackers accessed a database containing sensitive information for users of the company's official smartphone app. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-24T14:09:37.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-11-24T15:48:09.468Z"
   }
  ]
 }
