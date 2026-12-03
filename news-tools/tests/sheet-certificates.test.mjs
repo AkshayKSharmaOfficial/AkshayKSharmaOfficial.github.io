@@ -162,7 +162,7 @@ test('verification UI renders escaped holder data and rejects an unverified resp
     const nodes = new Map(['verify-root', 'vf', 'vid', 'vout'].map(key => [key, { addEventListener() {} }]));
     vm.runInNewContext(source, {
       document: { getElementById: key => nodes.get(key) },
-      URLSearchParams, AbortSignal, location: { search: '?id=' + id },
+      window: {}, URLSearchParams, AbortSignal, location: { search: '?id=' + id },
       fetch: async () => response
     });
     return nodes.get('vout');
@@ -175,4 +175,76 @@ test('verification UI renders escaped holder data and rejects an unverified resp
   assert.match(valid.innerHTML, /&lt;b&gt;Sample&lt;\/b&gt;/);
   assert.doesNotMatch(valid.innerHTML, /<b>Sample<\/b>/);
   assert.doesNotMatch(invalid.innerHTML, /Genuine certificate/);
+});
+
+test('isolated legacy snapshot rejects post-cutover legacy IDs planted in the writer registry', async t => {
+  const { createSheetCertificateApi } = await import('../sheet-certificate-api.mjs');
+  const snapshot = new Map([[id, {
+    id, name: 'Frozen legacy', quiz: 'Legacy', score: 18, total: 20, date
+  }]]);
+  const planted = 'AKS-20261203-FAKE22';
+  const liveWriter = new Map([[planted, {
+    id: planted, name: 'Planted entry', quiz: 'Legacy', score: 20, total: 20, date
+  }]]);
+  const handler = createSheetCertificateApi({
+    origin, store: { find: key => liveWriter.get(key) },
+    legacyStore: { find: key => snapshot.get(key) }
+  });
+  const server = createServer(async (req, res) => {
+    if (!await handler(req, res, new URL(req.url, origin))) res.writeHead(404).end();
+  });
+  server.listen(0, '127.0.0.1');
+  await once(server, 'listening');
+  t.after(() => new Promise(resolve => server.close(resolve)));
+  const base = 'http://127.0.0.1:' + server.address().port;
+  const preflight = await fetch(base + '/api/certificate', {
+    method: 'OPTIONS', headers: { origin, 'access-control-request-method': 'POST', 'access-control-request-headers': 'content-type' }
+  });
+  assert.equal(preflight.status, 204);
+  assert.equal(preflight.headers.get('access-control-allow-origin'), origin);
+  assert.equal(preflight.headers.get('access-control-allow-credentials'), null);
+  const denied = await fetch(base + '/api/certificate', {
+    method: 'OPTIONS', headers: { origin: 'https://other.invalid', 'access-control-request-method': 'POST' }
+  });
+  assert.equal(denied.status, 403);
+  assert.equal(denied.headers.get('access-control-allow-origin'), null);
+  const existing = await fetch(base + '/api/verify?id=' + id, { headers: { origin } });
+  assert.equal(existing.status, 200);
+  assert.equal(existing.headers.get('access-control-allow-origin'), origin);
+  assert.equal((await existing.json()).name, 'Frozen legacy');
+  assert.equal((await fetch(base + '/api/verify?id=' + planted)).status, 404);
+});
+
+test('legacy transport requests read-only OAuth and cannot append', async () => {
+  const { privateKey } = generateKeyPairSync('rsa', { modulusLength: 2048 });
+  let calls = 0;
+  const transport = createGoogleSheetTransport({
+    credentials: { client_email: 'reader@example.invalid', private_key: privateKey.export({ type: 'pkcs8', format: 'pem' }) },
+    sheetId: 'mock-readonly-staging', range: "'Legacy'!A:F", readOnly: true,
+    fetcher: async (url, options) => {
+      calls++;
+      if (url === 'https://oauth2.googleapis.com/token') {
+        const payload = options.body.get('assertion').split('.')[1];
+        assert.equal(JSON.parse(Buffer.from(payload, 'base64url')).scope, 'https://www.googleapis.com/auth/spreadsheets.readonly');
+        return Response.json({ access_token: 'reader-token', expires_in: 3600 });
+      }
+      assert.equal(options.method, undefined);
+      return Response.json({ values: [header, previous] });
+    }
+  });
+  await transport.read();
+  await assert.rejects(transport.append(previous), /Read-only/);
+  assert.equal(calls, 2);
+});
+
+test('standalone backend accepts published quiz data only as JSON and requests the pinned main URL', async () => {
+  const { fetchPublishedQuizKeys } = await import('../sheet-certificate-api.mjs');
+  const script = await readFile(new URL('../../assets/quiz-data.js', import.meta.url), 'utf8');
+  const keys = await fetchPublishedQuizKeys(async (url, options) => {
+    assert.equal(url, 'https://raw.githubusercontent.com/AkshayKSharmaOfficial/AkshayKSharmaOfficial.github.io/main/assets/quiz-data.js');
+    assert.equal(options.redirect, 'error');
+    return new Response(script);
+  });
+  assert.equal(keys[slug].questions.length, (await readAnswerKeys(siteDir))[slug].questions.length);
+  await assert.rejects(fetchPublishedQuizKeys(async () => new Response(script + '\nthrow new Error("no");')), /Unexpected/);
 });

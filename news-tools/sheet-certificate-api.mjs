@@ -64,23 +64,44 @@ export async function readAnswerKeys(siteDir) {
 }
 
 export function createSheetCertificateApi({
-  siteDir, store, origin, secret, trustedProxy,
-  now = () => new Date(), getQuizzes = () => readAnswerKeys(siteDir)
+  siteDir, store, legacyStore, origin, secret, trustedProxy,
+  now = () => new Date(), getQuizzes = () => readAnswerKeys(siteDir), quizCacheMs = Infinity
 }) {
   const verifyLimit = limiter(20, 180);
   const issueLimit = limiter(5, 25);
-  let quizLoad;
+  let quizLoad, quizExpires = 0, refresh;
   function quizzes() {
-    return quizLoad ||= Promise.resolve().then(getQuizzes).catch(error => {
-      quizLoad = null;
-      throw error;
-    });
+    if (quizLoad && +now() < quizExpires) return quizLoad;
+    return refresh ||= Promise.resolve().then(getQuizzes).then(value => {
+      quizLoad = value;
+      quizExpires = +now() + quizCacheMs;
+      return value;
+    }).finally(() => { refresh = null; });
   }
 
   return async (req, res, url) => {
     const issue = url.pathname === '/api/certificate';
     if (!issue && url.pathname !== '/api/verify') return false;
     const method = issue ? 'POST' : 'GET';
+    const requestOrigin = req.headers.origin;
+    if (requestOrigin) {
+      res.setHeader('Vary', 'Origin');
+      if (requestOrigin !== origin) {
+        send(res, 403, { error: 'origin' });
+        return true;
+      }
+      res.setHeader('Access-Control-Allow-Origin', origin);
+    }
+    if (req.method === 'OPTIONS' && requestOrigin === origin && origin &&
+        req.headers['access-control-request-method'] === method) {
+      res.writeHead(204, {
+        'access-control-allow-methods': method,
+        'access-control-allow-headers': 'Content-Type',
+        'access-control-max-age': '300',
+        vary: 'Origin, Access-Control-Request-Method, Access-Control-Request-Headers'
+      }).end();
+      return true;
+    }
     if (req.method !== method) {
       send(res, 405, { error: 'method' }, { allow: method });
       return true;
@@ -104,7 +125,8 @@ export function createSheetCertificateApi({
           send(res, 400, { valid: false, error: 'format' });
           return true;
         }
-        const record = await store.find(id);
+        const registry = id.length === 19 && legacyStore ? legacyStore : store;
+        const record = await registry.find(id);
         if (!record) {
           send(res, 404, { valid: false });
           return true;
@@ -170,6 +192,37 @@ export function createSheetCertificateApi({
   };
 }
 
+const publishedQuizData = 'https://raw.githubusercontent.com/AkshayKSharmaOfficial/AkshayKSharmaOfficial.github.io/main/assets/quiz-data.js';
+
+export async function fetchPublishedQuizKeys(fetcher = fetch) {
+  const response = await fetcher(publishedQuizData, {
+    redirect: 'error', signal: AbortSignal.timeout(8000)
+  });
+  if (!response.ok || !response.body) throw new Error('Published quiz data is unavailable');
+  const reader = response.body.getReader();
+  const chunks = [];
+  let size = 0;
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      size += value.length;
+      if (size > 4 * 1024 * 1024) throw new Error('Published quiz data exceeds pilot limit');
+      chunks.push(value);
+    }
+  } finally {
+    await reader.cancel();
+  }
+  const source = Buffer.concat(chunks).toString('utf8').trim();
+  const match = source.match(/^(?:\/\*[^]*?\*\/\s*)?window\.AKS_QUIZ\s*=\s*({[^]*});$/);
+  if (!match) throw new Error('Unexpected published quiz data format');
+  const quizzes = JSON.parse(match[1]).quizzes;
+  if (!quizzes || typeof quizzes !== 'object' || Array.isArray(quizzes) || !Object.keys(quizzes).length) {
+    throw new Error('Published quiz data has no quizzes');
+  }
+  return quizzes;
+}
+
 export function configureSheetCertificateApi(siteDir, env) {
   if (!env.CERTIFICATE_SHEET_ID) return createSheetCertificateApi({ siteDir });
   const origin = new URL(env.CERTIFICATE_ORIGIN);
@@ -180,14 +233,29 @@ export function configureSheetCertificateApi(siteDir, env) {
   if (typeof env.CERTIFICATE_ID_SECRET !== 'string' || !/^[\da-f]{64}$/i.test(env.CERTIFICATE_ID_SECRET)) {
     throw new Error('Configure a 32-byte hexadecimal certificate ID secret');
   }
+  if (!env.CERTIFICATE_LEGACY_SHEET_ID || env.CERTIFICATE_LEGACY_SHEET_ID === env.CERTIFICATE_SHEET_ID) {
+    throw new Error('Use a separate read-only legacy certificate snapshot');
+  }
+  const writer = JSON.parse(env.CERTIFICATE_GOOGLE_CREDENTIALS);
+  const reader = JSON.parse(env.CERTIFICATE_LEGACY_GOOGLE_CREDENTIALS);
+  if (writer.client_email === reader.client_email) throw new Error('Use separate certificate service accounts');
   const transport = createGoogleSheetTransport({
-    credentials: JSON.parse(env.CERTIFICATE_GOOGLE_CREDENTIALS),
+    credentials: writer,
     sheetId: env.CERTIFICATE_SHEET_ID,
     range: env.CERTIFICATE_SHEET_RANGE
   });
   const store = createSheetStore({ transport, overrides: JSON.parse(env.CERTIFICATE_SHEET_HEADERS || '{}') });
+  const legacyStore = createSheetStore({
+    transport: createGoogleSheetTransport({
+      credentials: reader, sheetId: env.CERTIFICATE_LEGACY_SHEET_ID,
+      range: env.CERTIFICATE_LEGACY_SHEET_RANGE, readOnly: true
+    }),
+    overrides: JSON.parse(env.CERTIFICATE_LEGACY_SHEET_HEADERS || '{}')
+  });
   return createSheetCertificateApi({
-    siteDir, store, origin: origin.origin, secret: Buffer.from(env.CERTIFICATE_ID_SECRET, 'hex'),
-    trustedProxy: env.CERTIFICATE_TRUSTED_PROXY
+    siteDir, store, legacyStore, origin: origin.origin, secret: Buffer.from(env.CERTIFICATE_ID_SECRET, 'hex'),
+    trustedProxy: env.CERTIFICATE_TRUSTED_PROXY,
+    ...(env.CERTIFICATE_USE_PUBLISHED_QUIZZES === '1'
+      ? { getQuizzes: fetchPublishedQuizKeys, quizCacheMs: 30_000 } : {})
   });
 }

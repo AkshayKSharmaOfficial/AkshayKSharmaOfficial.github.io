@@ -178,8 +178,9 @@
   async function register() {
     if (!attemptId) return null;
     try {
-      var response = await fetch("/api/certificate", {
+      var response = await fetch((window.AKS_CERTIFICATE_API_ORIGIN || "") + "/api/certificate", {
         method: "POST",
+        credentials: "omit",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           quizId: root.getAttribute("data-quiz"),

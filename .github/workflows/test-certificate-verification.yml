@@ -18,3 +18,9 @@ jobs:
         with:
           node-version: '22'
       - run: npm test
+      - name: Validate certificate reverse proxy configuration
+        run: |
+          docker run --rm --entrypoint caddy \
+            -e CERTIFICATE_API_HOST=cert-api.example.test \
+            -v "$PWD/deploy/certificate/Caddyfile:/etc/caddy/Caddyfile:ro" \
+            docker.io/library/caddy:2.10.2 validate --config /etc/caddy/Caddyfile --adapter caddyfile

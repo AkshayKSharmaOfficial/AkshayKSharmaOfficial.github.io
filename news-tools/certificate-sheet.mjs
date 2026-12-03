@@ -120,7 +120,7 @@ export function createSheetStore({ transport, overrides = {}, ttlMs = 30_000 }) 
   };
 }
 
-export function createGoogleSheetTransport({ credentials, sheetId, range, fetcher = fetch, now = Date.now }) {
+export function createGoogleSheetTransport({ credentials, sheetId, range, readOnly = false, fetcher = fetch, now = Date.now }) {
   if (!/^[A-Za-z0-9_-]{10,200}$/.test(sheetId) || !range || !credentials.client_email || !credentials.private_key) {
     throw new Error('Incomplete Google Sheets certificate configuration');
   }
@@ -133,7 +133,7 @@ export function createGoogleSheetTransport({ credentials, sheetId, range, fetche
     const b64 = obj => Buffer.from(JSON.stringify(obj)).toString('base64url');
     const jwt = b64({ alg: 'RS256', typ: 'JWT' }) + '.' + b64({
       iss: credentials.client_email, aud: tokenUrl, iat: second, exp: second + 3600,
-      scope: 'https://www.googleapis.com/auth/spreadsheets'
+      scope: 'https://www.googleapis.com/auth/spreadsheets' + (readOnly ? '.readonly' : '')
     });
     const response = await fetcher(tokenUrl, {
       method: 'POST', redirect: 'error', signal: AbortSignal.timeout(8000),
@@ -164,6 +164,7 @@ export function createGoogleSheetTransport({ credentials, sheetId, range, fetche
       return data.values;
     },
     async append(row) {
+      if (readOnly) throw new Error('Read-only certificate registry');
       const data = await request(':append?valueInputOption=RAW&insertDataOption=INSERT_ROWS', {
         method: 'POST', body: JSON.stringify({ values: [row] })
       });

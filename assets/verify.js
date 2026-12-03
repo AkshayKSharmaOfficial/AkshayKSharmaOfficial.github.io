@@ -37,7 +37,7 @@
     var id = String(raw || "").replace(/\s+/g, "").toUpperCase();
     if (!ID_RE.test(id)) { show("warn", b(["That does not look like a valid Certificate ID. It looks like AKS-20261029-ABC234.", "यह सही Certificate ID नहीं लगती। सही ID ऐसी दिखती है: AKS-20261029-ABC234।"])); return; }
     show("", b(["Checking…", "जाँच हो रही है…"]));
-    fetch("/api/verify?id=" + encodeURIComponent(id), { headers: { Accept: "application/json" }, cache: "no-store", referrerPolicy: "no-referrer", signal: AbortSignal.timeout(12000) })
+    fetch((window.AKS_CERTIFICATE_API_ORIGIN || "") + "/api/verify?id=" + encodeURIComponent(id), { headers: { Accept: "application/json" }, cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer", signal: AbortSignal.timeout(12000) })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { status: r.status, j: j }; }); })
       .then(function (res) {
         if (request !== activeCheck) return;
