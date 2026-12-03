@@ -28,6 +28,14 @@ test('daily publishing preserves old quizzes, follows bank order and is idempote
   const generate = (...args) => execFileSync(process.execPath, ['news-tools/daily-quiz.mjs', ...args], {
     cwd: dir, encoding: 'utf8'
   });
+  const workflow = readFileSync(new URL('.github/workflows/daily-quiz.yml', source), 'utf8');
+  const cron = workflow.match(/cron: '(\d+) (\d+) \* \* \*'/);
+  assert.ok(cron, 'publisher has a daily UTC schedule');
+  const ist = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+  });
+  assert.equal(ist.format(new Date(Date.UTC(2099, 0, 1, Number(cron[2]), Number(cron[1])))), '09:00');
+
   const old = readQuizData(dir);
   const bank = JSON.parse(readFileSync(join(dir, 'news-tools/question-bank.json'), 'utf8'));
   assert.match(generate('--validate-bank'), /Validated/);
@@ -83,6 +91,17 @@ test('daily publishing preserves old quizzes, follows bank order and is idempote
     assert.equal(result.elements.get('cert-canvas').hidden, false);
     assert.ok(result.labels.includes('Certificate ID: AKS-20990101-ABC234'));
     assert.ok(result.labels.includes('Score: 15 / 20 (75%)   ·   Pass mark: 15 / 20'));
+    result.elements.get('dl-png').handlers.click();
+    result.elements.get('dl-pdf').handlers.click();
+    const [png, pdf] = result.downloads;
+    assert.equal(png.filename, 'certificate-daily-2099-01-01-quiz-test.png');
+    assert.equal(png.blob.type, 'image/png');
+    assert.equal(pdf.filename, 'certificate-daily-2099-01-01-quiz-test.pdf');
+    assert.equal(pdf.blob.type, 'application/pdf');
+    const body = await pdf.blob.text();
+    assert.ok(body.startsWith('%PDF-1.4'));
+    assert.match(body, /\/Count 1/);
+    assert.ok(body.trimEnd().endsWith('%%EOF'));
   });
   await t.test('an Apps Script failure still displays the downloadable certificate', async () => {
     const result = await play(data, id, 15, false);
@@ -96,6 +115,8 @@ async function play(data, id, score, registered = true) {
   const nodes = new Map();
   const requests = [];
   const labels = [];
+  const downloads = [];
+  const blobs = new Map();
   function node() {
     return {
       handlers: {}, style: {}, classList: { add() {} }, focus() {},
@@ -114,6 +135,11 @@ async function play(data, id, score, registered = true) {
     fillText: text => labels.push(text)
   }, { get: (target, key) => target[key] ?? (() => {}) });
   const document = {
+    body: { appendChild() {} },
+    createElement(tag) {
+      assert.equal(tag, 'a');
+      return { click() { downloads.push({ filename: this.download, blob: blobs.get(this.href) }); }, remove() {} };
+    },
     getElementById(key) {
       if (key === 'quiz-root') return root;
       if (!nodes.has(key)) nodes.set(key, node());
@@ -128,10 +154,21 @@ async function play(data, id, score, registered = true) {
     return buttons;
   };
   Object.assign(document.getElementById('cert-canvas'), {
-    width: 1754, height: 1240, getContext: () => canvasContext
+    width: 1754, height: 1240, getContext: () => canvasContext,
+    toBlob(callback, type) { callback(new Blob([Uint8Array.of(137, 80, 78, 71)], { type })); },
+    toDataURL() { return 'data:image/jpeg;base64,/9j/2Q=='; }
   });
   vm.runInNewContext(runner, {
-    window: { AKS_QUIZ: data }, document,
+    window: { AKS_QUIZ: data }, document, Blob, TextEncoder, atob,
+    setTimeout(callback) { callback(); },
+    URL: {
+      createObjectURL(blob) {
+        const url = 'blob:mock-' + blobs.size;
+        blobs.set(url, blob);
+        return url;
+      },
+      revokeObjectURL(url) { blobs.delete(url); }
+    },
     location: { protocol: 'https:', origin: 'https://quiz.example' },
     fetch: async (url, options) => {
       requests.push({ url, options });
@@ -147,5 +184,5 @@ async function play(data, id, score, registered = true) {
     nodes.get('quiz-next').handlers.click();
   }
   await new Promise(resolve => setImmediate(resolve));
-  return { root, requests, labels, elements: nodes };
+  return { root, requests, labels, downloads, elements: nodes };
 }

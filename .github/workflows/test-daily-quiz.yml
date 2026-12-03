@@ -1,15 +1,16 @@
 name: Test daily quiz
 on:
   push:
-    branches: [daily-quiz-clean]
+    branches: [daily-quiz-clean, daily-quiz-pilot-review]
 permissions:
   contents: read
 jobs:
   test:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test news-tools/tests/daily-quiz.test.mjs
+      - run: npm test

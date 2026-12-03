@@ -16383,6 +16383,1833 @@
         }
       ],
       "pass": 15
+    },
+    {
+      "title": [
+        "Windows Defender and Firewall",
+        "Windows Defender और फ़ायरवॉल"
+      ],
+      "questions": [
+        {
+          "q": [
+            "You want a Defender scan limited to the folders you choose. Which scan fits?",
+            "आप Defender स्कैन केवल अपने चुने फ़ोल्डर पर चाहते हैं। कौन-सा स्कैन ठीक है?"
+          ],
+          "o": [
+            [
+              "Custom scan",
+              "चुनिंदा स्कैन"
+            ],
+            [
+              "Quick scan",
+              "त्वरित स्कैन"
+            ],
+            [
+              "Full scan",
+              "पूरा स्कैन"
+            ],
+            [
+              "Microsoft Defender Offline",
+              "Microsoft Defender ऑफ़लाइन स्कैन"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "A custom scan takes a user-selected set of files or folders.",
+            "चुनिंदा स्कैन यूज़र के चुने फ़ाइल या फ़ोल्डर जाँचता है।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app"
+        },
+        {
+          "q": [
+            "Which option checks every file and program on the computer as a more comprehensive scan?",
+            "ज़्यादा व्यापक जाँच में कौन-सा विकल्प कंप्यूटर की हर फ़ाइल और प्रोग्राम स्कैन करता है?"
+          ],
+          "o": [
+            [
+              "Quick scan",
+              "त्वरित स्कैन"
+            ],
+            [
+              "Custom scan",
+              "चुनिंदा स्कैन"
+            ],
+            [
+              "Microsoft Defender Offline",
+              "Microsoft Defender ऑफ़लाइन स्कैन"
+            ],
+            [
+              "Full scan",
+              "पूरा स्कैन"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "A full scan covers all files and programs and typically takes longer.",
+            "पूरा स्कैन सभी फ़ाइल और प्रोग्राम देखता है और आम तौर पर अधिक समय लेता है।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app"
+        },
+        {
+          "q": [
+            "Which Defender scan checks typical malware locations without doing a full file-by-file scan?",
+            "हर फ़ाइल की पूरी जाँच किए बिना मैलवेयर की आम जगह कौन-सा Defender स्कैन देखता है?"
+          ],
+          "o": [
+            [
+              "Full scan",
+              "पूरा स्कैन"
+            ],
+            [
+              "Custom scan",
+              "चुनिंदा स्कैन"
+            ],
+            [
+              "Quick scan",
+              "त्वरित स्कैन"
+            ],
+            [
+              "Microsoft Defender Offline",
+              "Microsoft Defender ऑफ़लाइन स्कैन"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "A quick scan checks locations where threats are commonly found.",
+            "त्वरित स्कैन वे जगह जाँचता है जहाँ खतरे आम तौर पर मिलते हैं।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app"
+        },
+        {
+          "q": [
+            "Which scan restarts the device and checks it in the Windows Recovery Environment?",
+            "कौन-सा स्कैन डिवाइस रीस्टार्ट करके Windows Recovery Environment में जाँचता है?"
+          ],
+          "o": [
+            [
+              "Quick scan",
+              "त्वरित स्कैन"
+            ],
+            [
+              "Microsoft Defender Offline",
+              "Microsoft Defender ऑफ़लाइन स्कैन"
+            ],
+            [
+              "Full scan",
+              "पूरा स्कैन"
+            ],
+            [
+              "Custom scan",
+              "चुनिंदा स्कैन"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "The offline scan runs before the normal Windows session loads again.",
+            "ऑफ़लाइन स्कैन सामान्य Windows सेशन दोबारा लोड होने से पहले चलता है।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app"
+        },
+        {
+          "q": [
+            "Which Defender setting inspects files and programs while they are being used?",
+            "कौन-सी Defender सेटिंग फ़ाइल और प्रोग्राम इस्तेमाल के दौरान जाँचती है?"
+          ],
+          "o": [
+            [
+              "Real-time protection",
+              "रियल-टाइम सुरक्षा"
+            ],
+            [
+              "Security intelligence updates",
+              "सुरक्षा जानकारी के अपडेट"
+            ],
+            [
+              "Protection History",
+              "सुरक्षा कार्रवाई का इतिहास"
+            ],
+            [
+              "Tamper protection",
+              "छेड़छाड़ से सुरक्षा"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Real-time protection scans during normal activity, including when files are accessed.",
+            "रियल-टाइम सुरक्षा सामान्य काम के दौरान, जैसे फ़ाइल खुलते समय, स्कैन करती है।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app"
+        },
+        {
+          "q": [
+            "What should be updated so Defender can recognize newly identified threats?",
+            "Defender नए पहचाने गए खतरे पहचान सके, इसके लिए क्या अपडेट होना चाहिए?"
+          ],
+          "o": [
+            [
+              "Real-time protection",
+              "रियल-टाइम सुरक्षा"
+            ],
+            [
+              "Protection History",
+              "सुरक्षा कार्रवाई का इतिहास"
+            ],
+            [
+              "Controlled folder access",
+              "फ़ोल्डर पहुँच नियंत्रण"
+            ],
+            [
+              "Security intelligence updates",
+              "सुरक्षा जानकारी के अपडेट"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Security intelligence updates give Defender current information about threats.",
+            "सुरक्षा जानकारी के अपडेट Defender को खतरों की नई जानकारी देते हैं।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app"
+        },
+        {
+          "q": [
+            "Where can you check which action Microsoft Defender took on a detected item?",
+            "पकड़ी गई चीज़ पर Microsoft Defender ने कौन-सी कार्रवाई की, यह कहाँ देखें?"
+          ],
+          "o": [
+            [
+              "Real-time protection",
+              "रियल-टाइम सुरक्षा"
+            ],
+            [
+              "Security intelligence updates",
+              "सुरक्षा जानकारी के अपडेट"
+            ],
+            [
+              "Protection History",
+              "सुरक्षा कार्रवाई का इतिहास"
+            ],
+            [
+              "Controlled folder access",
+              "फ़ोल्डर पहुँच नियंत्रण"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Protection History records detections and resulting security actions.",
+            "सुरक्षा कार्रवाई का इतिहास खतरे और उन पर हुई कार्रवाई दर्ज करता है।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app"
+        },
+        {
+          "q": [
+            "Which feature helps prevent unauthorized changes to important Defender settings?",
+            "महत्वपूर्ण Defender सेटिंग में अनधिकृत बदलाव रोकने में कौन-सी सुविधा मदद करती है?"
+          ],
+          "o": [
+            [
+              "Real-time protection",
+              "रियल-टाइम सुरक्षा"
+            ],
+            [
+              "Tamper protection",
+              "छेड़छाड़ से सुरक्षा"
+            ],
+            [
+              "Security intelligence updates",
+              "सुरक्षा जानकारी के अपडेट"
+            ],
+            [
+              "Controlled folder access",
+              "फ़ोल्डर पहुँच नियंत्रण"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Tamper protection helps prevent software from turning off key protections.",
+            "छेड़छाड़ से सुरक्षा सॉफ़्टवेयर को मुख्य सुरक्षा सुविधाएँ बंद करने से रोकने में मदद करती है।"
+          ],
+          "source": "https://learn.microsoft.com/en-us/windows/security/book/operating-system-security-virus-and-threat-protection"
+        },
+        {
+          "q": [
+            "Which Windows control limits which applications can change files in protected folders?",
+            "कौन-सा Windows नियंत्रण तय करता है कि सुरक्षित फ़ोल्डर में कौन-से ऐप फ़ाइल बदल सकें?"
+          ],
+          "o": [
+            [
+              "Controlled folder access",
+              "फ़ोल्डर पहुँच नियंत्रण"
+            ],
+            [
+              "Tamper protection",
+              "छेड़छाड़ से सुरक्षा"
+            ],
+            [
+              "Protection History",
+              "सुरक्षा कार्रवाई का इतिहास"
+            ],
+            [
+              "Microsoft Defender Offline",
+              "Microsoft Defender ऑफ़लाइन स्कैन"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Controlled folder access prevents untrusted applications from modifying protected files.",
+            "फ़ोल्डर पहुँच नियंत्रण अविश्वसनीय ऐप को सुरक्षित फ़ाइल बदलने से रोकता है।"
+          ],
+          "source": "https://learn.microsoft.com/en-us/windows/security/operating-system-security/virus-and-threat-protection/controlled-folder-access"
+        },
+        {
+          "q": [
+            "Which action isolates a detected file instead of permitting it to run?",
+            "कौन-सी कार्रवाई पकड़ी गई फ़ाइल को चलने देने की जगह अलग रखती है?"
+          ],
+          "o": [
+            [
+              "Allow on device",
+              "डिवाइस पर अनुमति देना"
+            ],
+            [
+              "Remove",
+              "हटाना"
+            ],
+            [
+              "Protection History",
+              "सुरक्षा कार्रवाई का इतिहास"
+            ],
+            [
+              "Quarantine",
+              "क्वारंटीन में रखना"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Quarantine isolates a suspected threat and keeps a record for review.",
+            "क्वारंटीन संदिग्ध खतरे को अलग रखता है और समीक्षा का रिकॉर्ड बचाता है।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app"
+        },
+        {
+          "q": [
+            "Which action should be reserved for a detection you have confirmed was incorrect?",
+            "कौन-सी कार्रवाई केवल ऐसी पहचान के लिए रखनी चाहिए जिसे आपने पक्का किया कि वह गलत थी?"
+          ],
+          "o": [
+            [
+              "Quarantine",
+              "क्वारंटीन में रखना"
+            ],
+            [
+              "Remove",
+              "हटाना"
+            ],
+            [
+              "Allow on device",
+              "डिवाइस पर अनुमति देना"
+            ],
+            [
+              "Microsoft Defender Offline",
+              "Microsoft Defender ऑफ़लाइन स्कैन"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Allowing a detected file reduces protection against that item, so confirm a false positive first.",
+            "पकड़ी गई फ़ाइल को अनुमति देने से उस पर सुरक्षा घटती है। पहले पक्का करें कि पहचान गलत थी।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app"
+        },
+        {
+          "q": [
+            "Which action deletes a previously quarantined item from the device?",
+            "कौन-सी कार्रवाई क्वारंटीन में रखी चीज़ को डिवाइस से मिटाती है?"
+          ],
+          "o": [
+            [
+              "Quarantine",
+              "क्वारंटीन में रखना"
+            ],
+            [
+              "Remove",
+              "हटाना"
+            ],
+            [
+              "Allow on device",
+              "डिवाइस पर अनुमति देना"
+            ],
+            [
+              "Protection History",
+              "सुरक्षा कार्रवाई का इतिहास"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Remove deletes the detected item instead of restoring it to use.",
+            "हटाएँ कार्रवाई पकड़ी गई चीज़ को उपयोग में वापस लाने की जगह मिटाती है।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app"
+        },
+        {
+          "q": [
+            "How long does Windows Security Protection History retain events in the display?",
+            "Windows Security की Protection History में घटनाएँ कितने समय तक दिखती हैं?"
+          ],
+          "o": [
+            [
+              "Two weeks",
+              "दो हफ़्ते"
+            ],
+            [
+              "One day",
+              "एक दिन"
+            ],
+            [
+              "Two months",
+              "दो महीने"
+            ],
+            [
+              "One year",
+              "एक साल"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Microsoft documents a two-week retention window in this view.",
+            "Microsoft इस स्क्रीन पर दो हफ़्ते तक के रिकॉर्ड बताता है।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app"
+        },
+        {
+          "q": [
+            "Which privileges are required to see threat details in Protection History?",
+            "Protection History में खतरे की विस्तृत जानकारी देखने के लिए कौन-से अधिकार चाहिए?"
+          ],
+          "o": [
+            [
+              "Guest Wi-Fi access",
+              "अतिथि Wi-Fi पहुँच"
+            ],
+            [
+              "A browser bookmark",
+              "ब्राउज़र बुकमार्क"
+            ],
+            [
+              "A Microsoft Store receipt",
+              "Microsoft Store की रसीद"
+            ],
+            [
+              "Administrator privileges",
+              "एडमिन अधिकार"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Windows restricts detailed threat information to administrators.",
+            "Windows खतरे की विस्तृत जानकारी एडमिन तक सीमित रखता है।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app"
+        },
+        {
+          "q": [
+            "Why do security notifications in Protection History use a red card?",
+            "Protection History के सुरक्षा नोटिफ़िकेशन में लाल कार्ड क्यों आता है?"
+          ],
+          "o": [
+            [
+              "To indicate the antivirus found nothing",
+              "बताने के लिए कि एंटीवायरस को कुछ नहीं मिला"
+            ],
+            [
+              "To show that a weekly backup finished",
+              "साप्ताहिक बैकअप पूरा दिखाने के लिए"
+            ],
+            [
+              "To flag a serious item needing immediate attention",
+              "तुरंत ध्यान देने योग्य गंभीर मामला बताने के लिए"
+            ],
+            [
+              "To show that an application was updated",
+              "बताने के लिए कि ऐप अपडेट हुआ"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Red cards represent urgent findings or actions.",
+            "लाल कार्ड तत्काल ध्यान वाले नतीजे या कार्रवाई दिखाते हैं।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app"
+        },
+        {
+          "q": [
+            "What can a Defender antivirus exclusion do to the excluded file or folder?",
+            "Defender एंटीवायरस में किसी फ़ाइल या फ़ोल्डर को exclusion में रखने का क्या असर हो सकता है?"
+          ],
+          "o": [
+            [
+              "Make it encrypted by default",
+              "उसे डिफ़ॉल्ट रूप से एन्क्रिप्ट कर सकता है"
+            ],
+            [
+              "Take it outside relevant Defender scans",
+              "उसे संबंधित Defender स्कैन से बाहर कर सकता है"
+            ],
+            [
+              "Give it a valid digital signature",
+              "उस पर वैध डिजिटल हस्ताक्षर लगा सकता है"
+            ],
+            [
+              "Create a safe backup automatically",
+              "अपने आप सुरक्षित बैकअप बना सकता है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Exclusions reduce scanning coverage, so apply them only to trusted items when needed.",
+            "Exclusion स्कैन की पहुँच घटाता है, इसलिए ज़रूरत पड़ने पर सिर्फ़ भरोसेमंद चीज़ों पर लगाएँ।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app"
+        },
+        {
+          "q": [
+            "Which Windows Firewall profile is appropriate for an unfamiliar airport network?",
+            "अनजान हवाई अड्डे के नेटवर्क के लिए कौन-सा Windows Firewall प्रोफ़ाइल ठीक है?"
+          ],
+          "o": [
+            [
+              "Public network",
+              "सार्वजनिक नेटवर्क"
+            ],
+            [
+              "Private network",
+              "निजी नेटवर्क"
+            ],
+            [
+              "Domain network",
+              "डोमेन नेटवर्क"
+            ],
+            [
+              "Firewall disabled",
+              "फ़ायरवॉल बंद"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Public is the profile intended for less trusted networks.",
+            "सार्वजनिक प्रोफ़ाइल कम भरोसेमंद नेटवर्क के लिए है।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app"
+        },
+        {
+          "q": [
+            "A trusted app is blocked by Windows Firewall. How can you limit the change to that app?",
+            "विश्वसनीय ऐप Windows Firewall में ब्लॉक है। बदलाव केवल उसी ऐप तक कैसे सीमित करें?"
+          ],
+          "o": [
+            [
+              "Turn off the whole firewall",
+              "पूरा फ़ायरवॉल बंद करें"
+            ],
+            [
+              "Disable every firewall profile",
+              "हर फ़ायरवॉल प्रोफ़ाइल बंद करें"
+            ],
+            [
+              "Share administrator credentials with the app",
+              "ऐप से एडमिन क्रेडेंशियल साझा करें"
+            ],
+            [
+              "Allow that app through the firewall",
+              "उसी ऐप को फ़ायरवॉल से अनुमति दें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "A scoped app exception keeps the firewall active for other traffic.",
+            "ऐप की सीमित छूट बाकी ट्रैफ़िक के लिए फ़ायरवॉल चालू रखती है।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app"
+        },
+        {
+          "q": [
+            "What does Windows Firewall's option to block all incoming connections do to previously allowed app exceptions?",
+            "सभी आने वाले कनेक्शन रोकने का Windows Firewall का विकल्प पहले से मंज़ूर ऐप छूट पर क्या असर डालता है?"
+          ],
+          "o": [
+            [
+              "Converts the exceptions to public rules",
+              "छूट को सार्वजनिक नियम बना देता है"
+            ],
+            [
+              "Only blocks outgoing email",
+              "केवल जाने वाला ईमेल रोकता है"
+            ],
+            [
+              "Ignores the allowed-app list for incoming connections",
+              "आने वाले कनेक्शन में मंज़ूर ऐप सूची को लागू नहीं करता"
+            ],
+            [
+              "Adds more allowed apps automatically",
+              "अपने आप ज़्यादा ऐप मंज़ूर करता है"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The block-all option takes precedence over the normal app allowlist for incoming traffic.",
+            "आने वाले ट्रैफ़िक में सभी रोकने वाला विकल्प सामान्य ऐप अनुमति सूची पर प्राथमिकता लेता है।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app"
+        },
+        {
+          "q": [
+            "Why might a managed work laptop prevent you from changing Windows Firewall settings?",
+            "प्रबंधित कामकाजी लैपटॉप Windows Firewall सेटिंग बदलने से क्यों रोक सकता है?"
+          ],
+          "o": [
+            [
+              "Firewall settings are permanently locked on every laptop",
+              "हर लैपटॉप पर फ़ायरवॉल सेटिंग हमेशा लॉक होती है"
+            ],
+            [
+              "Organization policy controls the configuration",
+              "संगठन की नीति कॉन्फ़िगरेशन नियंत्रित करती है"
+            ],
+            [
+              "Only computers without Wi-Fi allow changes",
+              "बदलाव सिर्फ़ बिना Wi-Fi वाले कंप्यूटर पर होते हैं"
+            ],
+            [
+              "The browser controls firewall settings",
+              "ब्राउज़र फ़ायरवॉल सेटिंग नियंत्रित करता है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Organization-managed devices can enforce firewall configuration centrally.",
+            "संगठन द्वारा प्रबंधित डिवाइस पर फ़ायरवॉल कॉन्फ़िगरेशन केंद्रीय रूप से लागू हो सकती है।"
+          ],
+          "source": "https://support.microsoft.com/en-us/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app"
+        }
+      ],
+      "pass": 15
+    },
+    {
+      "title": [
+        "AWS Key Management and Encryption",
+        "AWS कुंजी प्रबंधन और एन्क्रिप्शन"
+      ],
+      "questions": [
+        {
+          "q": [
+            "Which document is the primary resource policy controlling access to an AWS KMS key?",
+            "AWS KMS कुंजी की पहुँच नियंत्रित करने वाला मुख्य संसाधन दस्तावेज़ कौन-सा है?"
+          ],
+          "o": [
+            [
+              "Alias",
+              "उपनाम"
+            ],
+            [
+              "Key policy",
+              "कुंजी नीति"
+            ],
+            [
+              "Grant",
+              "ग्रांट"
+            ],
+            [
+              "Encryption context",
+              "एन्क्रिप्शन का संदर्भ"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "A key policy is attached to a KMS key and governs how permissions can be assigned.",
+            "कुंजी नीति KMS कुंजी से जुड़ी होती है और तय करती है कि अनुमतियाँ कैसे दी जा सकती हैं।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/key-policies.html"
+        },
+        {
+          "q": [
+            "Which AWS KMS object can give a principal limited operations on a key without editing the key policy for each delegation?",
+            "कौन-सी AWS KMS चीज़ हर बार कुंजी नीति बदले बिना किसी पक्ष को कुंजी पर सीमित कार्रवाइयाँ दे सकती है?"
+          ],
+          "o": [
+            [
+              "Grant",
+              "ग्रांट"
+            ],
+            [
+              "Key policy",
+              "कुंजी नीति"
+            ],
+            [
+              "Alias",
+              "उपनाम"
+            ],
+            [
+              "Encryption context",
+              "एन्क्रिप्शन का संदर्भ"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "A grant can authorize a grantee to perform specified KMS operations.",
+            "ग्रांट अनुमति पाने वाले पक्ष को तय KMS कार्रवाइयाँ दे सकता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/grants.html"
+        },
+        {
+          "q": [
+            "Which KMS feature supplies a friendly name that applications can use in place of a key identifier for supported operations?",
+            "समर्थित कार्रवाइयों में ऐप को कुंजी ID की जगह आसान नाम कौन-सी KMS सुविधा देती है?"
+          ],
+          "o": [
+            [
+              "Key policy",
+              "कुंजी नीति"
+            ],
+            [
+              "Grant",
+              "ग्रांट"
+            ],
+            [
+              "Encryption context",
+              "एन्क्रिप्शन का संदर्भ"
+            ],
+            [
+              "Alias",
+              "उपनाम"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "An alias is a friendly reference to a KMS key.",
+            "उपनाम KMS कुंजी का आसानी से पहचाने जाने वाला संदर्भ है।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/kms-alias.html"
+        },
+        {
+          "q": [
+            "Which KMS field can carry non-secret key-value pairs bound to symmetric ciphertext?",
+            "कौन-सा KMS फ़ील्ड सममित एन्क्रिप्टेड डेटा से बँधे गैर-गोपनीय कुंजी-मान जोड़े रख सकता है?"
+          ],
+          "o": [
+            [
+              "Alias",
+              "उपनाम"
+            ],
+            [
+              "Key policy",
+              "कुंजी नीति"
+            ],
+            [
+              "Encryption context",
+              "एन्क्रिप्शन का संदर्भ"
+            ],
+            [
+              "Grant",
+              "ग्रांट"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "KMS treats encryption context as additional authenticated data.",
+            "KMS एन्क्रिप्शन संदर्भ को अतिरिक्त प्रमाणित डेटा मानता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/encrypt_context.html"
+        },
+        {
+          "q": [
+            "When decrypting symmetric KMS ciphertext created with an encryption context, which context must the caller provide?",
+            "एन्क्रिप्शन संदर्भ के साथ बने सममित KMS एन्क्रिप्टेड डेटा को खोलने पर कौन-सा संदर्भ देना होता है?"
+          ],
+          "o": [
+            [
+              "Any context with the same number of fields",
+              "उतने ही फ़ील्ड वाला कोई भी संदर्भ"
+            ],
+            [
+              "The same encryption context used when encrypting",
+              "एन्क्रिप्शन में इस्तेमाल किया गया वही संदर्भ"
+            ],
+            [
+              "The latest IAM role name alone",
+              "केवल नवीनतम IAM रोल का नाम"
+            ],
+            [
+              "No context regardless of how data was encrypted",
+              "डेटा कैसे भी एन्क्रिप्ट हुआ हो, कोई संदर्भ नहीं"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "A context mismatch causes decryption to fail.",
+            "अलग संदर्भ होने पर डिक्रिप्शन विफल होता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/encrypt_context.html"
+        },
+        {
+          "q": [
+            "Should you place passwords or other secrets in a KMS encryption context?",
+            "क्या KMS एन्क्रिप्शन संदर्भ में पासवर्ड या दूसरे रहस्य रखना चाहिए?"
+          ],
+          "o": [
+            [
+              "No, the context can appear in logs",
+              "नहीं, संदर्भ लॉग में दिख सकता है"
+            ],
+            [
+              "Yes, it is always encrypted in audit logs",
+              "हाँ, यह ऑडिट लॉग में हमेशा एन्क्रिप्टेड होता है"
+            ],
+            [
+              "Yes, it replaces a dedicated secret store",
+              "हाँ, यह अलग सीक्रेट स्टोर की जगह लेता है"
+            ],
+            [
+              "Only when the password is reused",
+              "सिर्फ़ जब पासवर्ड दोबारा इस्तेमाल होता हो"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Encryption context is non-secret metadata and can be logged in CloudTrail.",
+            "एन्क्रिप्शन संदर्भ गैर-गोपनीय मेटाडेटा है और CloudTrail में दर्ज हो सकता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/encrypt_context.html"
+        },
+        {
+          "q": [
+            "Which action updates key material while retaining the logical key's identifier?",
+            "कौन-सी कार्रवाई तार्किक कुंजी की ID रखते हुए उसकी कुंजी सामग्री अपडेट करती है?"
+          ],
+          "o": [
+            [
+              "Disable the key",
+              "कुंजी निष्क्रिय करें"
+            ],
+            [
+              "Schedule key deletion",
+              "कुंजी मिटाने का समय तय करें"
+            ],
+            [
+              "Reassign an alias",
+              "उपनाम दूसरी कुंजी से जोड़ें"
+            ],
+            [
+              "Rotate key material",
+              "कुंजी सामग्री बदलें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Rotation replaces current key material without changing the identity of the logical key.",
+            "रोटेशन तार्किक कुंजी की पहचान बदले बिना मौजूदा कुंजी सामग्री बदलता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html"
+        },
+        {
+          "q": [
+            "After AWS rotates a symmetric KMS key's material, how can AWS KMS decrypt older ciphertext encrypted with that key?",
+            "AWS सममित KMS कुंजी सामग्री बदल दे तो AWS KMS उसी कुंजी से एन्क्रिप्ट किया पुराना डेटा कैसे खोलता है?"
+          ],
+          "o": [
+            [
+              "It requires the caller to recreate the original key",
+              "कॉलर को मूल कुंजी फिर बनानी पड़ती है"
+            ],
+            [
+              "It only uses the newest material for every ciphertext",
+              "यह हर एन्क्रिप्टेड डेटा पर सिर्फ़ नई सामग्री लगाता है"
+            ],
+            [
+              "It selects the appropriate previous key material automatically",
+              "यह उचित पुरानी कुंजी सामग्री अपने आप चुनता है"
+            ],
+            [
+              "It treats every older object as unencrypted",
+              "यह हर पुराने ऑब्जेक्ट को बिना एन्क्रिप्शन का मानता है"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "KMS keeps previous material for decrypting ciphertext encrypted under the same logical key.",
+            "KMS उसी तार्किक कुंजी से एन्क्रिप्ट डेटा खोलने के लिए पुरानी सामग्री रखता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html"
+        },
+        {
+          "q": [
+            "Does rotating a KMS key automatically re-encrypt all application data already protected by it?",
+            "क्या KMS कुंजी बदलने से उसकी सुरक्षा वाला सारा मौजूदा ऐप डेटा अपने आप फिर एन्क्रिप्ट होता है?"
+          ],
+          "o": [
+            [
+              "Yes, all ciphertext is rewritten immediately",
+              "हाँ, सारा एन्क्रिप्टेड डेटा तुरंत फिर लिखा जाता है"
+            ],
+            [
+              "No, rotation does not rewrite stored ciphertext",
+              "नहीं, रोटेशन सहेजा एन्क्रिप्टेड डेटा फिर नहीं लिखता"
+            ],
+            [
+              "Yes, but only in public buckets",
+              "हाँ, लेकिन सिर्फ़ सार्वजनिक बकेट में"
+            ],
+            [
+              "Only if the key has an alias",
+              "सिर्फ़ जब कुंजी का उपनाम हो"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Key rotation changes material used for future cryptographic operations without rewriting application data.",
+            "कुंजी रोटेशन ऐप डेटा फिर लिखे बिना आगे की क्रिप्टोग्राफ़िक कार्रवाइयों की सामग्री बदलता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html"
+        },
+        {
+          "q": [
+            "Which reversible action can test whether any workloads still need a KMS key before deletion?",
+            "मिटाने से पहले कौन-सी वापस ली जा सकने वाली कार्रवाई जाँच सकती है कि किसी वर्कलोड को KMS कुंजी की अब भी ज़रूरत है?"
+          ],
+          "o": [
+            [
+              "Disable the key",
+              "कुंजी निष्क्रिय करें"
+            ],
+            [
+              "Rotate key material",
+              "कुंजी सामग्री बदलें"
+            ],
+            [
+              "Schedule key deletion",
+              "कुंजी मिटाने का समय तय करें"
+            ],
+            [
+              "Reassign an alias",
+              "उपनाम दूसरी कुंजी से जोड़ें"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "A disabled key can be re-enabled if a workload still depends on it.",
+            "किसी वर्कलोड को कुंजी चाहिए तो निष्क्रिय कुंजी फिर चालू की जा सकती है।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/deleting-keys.html"
+        },
+        {
+          "q": [
+            "What waiting period can a user choose when scheduling deletion of a customer managed KMS key?",
+            "ग्राहक-प्रबंधित KMS कुंजी मिटाने का समय तय करते हुए कितनी प्रतीक्षा चुन सकते हैं?"
+          ],
+          "o": [
+            [
+              "One to six hours",
+              "एक से छह घंटे"
+            ],
+            [
+              "One to three days",
+              "एक से तीन दिन"
+            ],
+            [
+              "At least sixty days",
+              "कम से कम साठ दिन"
+            ],
+            [
+              "Seven to thirty days",
+              "सात से तीस दिन"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "AWS requires a deletion waiting period between 7 and 30 days.",
+            "AWS कुंजी मिटाने से पहले 7 से 30 दिन का इंतज़ार अनिवार्य करता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/deleting-keys.html"
+        },
+        {
+          "q": [
+            "Which KMS key ownership category can customers schedule for deletion themselves?",
+            "KMS की किस मालिकाना श्रेणी में ग्राहक खुद कुंजी मिटाने का समय तय कर सकते हैं?"
+          ],
+          "o": [
+            [
+              "AWS owned keys",
+              "AWS के स्वामित्व वाली कुंजियाँ"
+            ],
+            [
+              "AWS managed keys",
+              "AWS-प्रबंधित कुंजियाँ"
+            ],
+            [
+              "Customer managed keys",
+              "ग्राहक-प्रबंधित कुंजियाँ"
+            ],
+            [
+              "Every key shown in the console",
+              "कंसोल में दिखने वाली हर कुंजी"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "AWS supports customer-initiated deletion for customer managed keys.",
+            "AWS ग्राहक को ग्राहक-प्रबंधित कुंजी मिटाने का समय तय करने देता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/deleting-keys.html"
+        },
+        {
+          "q": [
+            "What can a key owner do during the KMS deletion waiting period if they realize the key is still needed?",
+            "KMS कुंजी मिटाने की प्रतीक्षा के दौरान पता चले कि कुंजी अब भी चाहिए तो मालिक क्या कर सकता है?"
+          ],
+          "o": [
+            [
+              "Wait until deletion finishes and undo it",
+              "मिटना पूरा होने दें और फिर वापस लाएँ"
+            ],
+            [
+              "Cancel scheduled deletion",
+              "तय डिलीशन रद्द करें"
+            ],
+            [
+              "Delete the ciphertext to restore the key",
+              "कुंजी वापस लाने के लिए एन्क्रिप्टेड डेटा मिटाएँ"
+            ],
+            [
+              "Rotate an unrelated key",
+              "असंबंधित कुंजी बदलें"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Cancellation is available before final deletion. Completed deletion cannot generally be undone.",
+            "अंतिम डिलीशन से पहले उसे रद्द कर सकते हैं। पूरा डिलीशन सामान्यतः वापस नहीं लिया जा सकता।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/deleting-keys.html"
+        },
+        {
+          "q": [
+            "What is the ordinary consequence of permanently deleting a single-Region KMS key with AWS-generated material used for encryption?",
+            "एन्क्रिप्शन में इस्तेमाल AWS-जनित सामग्री वाली सिंगल-रीजन KMS कुंजी स्थायी रूप से मिटाने का सामान्य नतीजा क्या है?"
+          ],
+          "o": [
+            [
+              "Ciphertext relying on that key can no longer be decrypted",
+              "उस कुंजी पर निर्भर एन्क्रिप्टेड डेटा फिर नहीं खोला जा सकता"
+            ],
+            [
+              "All ciphertext is automatically decrypted before deletion",
+              "मिटाने से पहले सारा एन्क्रिप्टेड डेटा अपने आप खुल जाता है"
+            ],
+            [
+              "KMS issues an identical key in another region",
+              "KMS दूसरे क्षेत्र में बिल्कुल वही कुंजी जारी करता है"
+            ],
+            [
+              "The key's alias independently decrypts the data",
+              "कुंजी का उपनाम अपने आप डेटा खोलता है"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Deletion removes the key material required to decrypt the affected data.",
+            "डिलीशन प्रभावित डेटा खोलने के लिए ज़रूरी कुंजी सामग्री हटा देता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/deleting-keys.html"
+        },
+        {
+          "q": [
+            "Do KMS keys need to have the same lifecycle as their aliases?",
+            "क्या KMS कुंजी और उसके उपनाम का जीवनचक्र एक ही होना चाहिए?"
+          ],
+          "o": [
+            [
+              "Yes, deleting an alias always deletes the key",
+              "हाँ, उपनाम मिटाते ही कुंजी हमेशा मिटती है"
+            ],
+            [
+              "Yes, replacing an alias destroys old ciphertext",
+              "हाँ, उपनाम बदलते ही पुराना एन्क्रिप्टेड डेटा नष्ट होता है"
+            ],
+            [
+              "Yes, one must expire when the other expires",
+              "हाँ, एक की मियाद पर दूसरे की मियाद भी खत्म होनी चाहिए"
+            ],
+            [
+              "No, an alias can be updated or deleted independently",
+              "नहीं, उपनाम अलग से बदला या मिटाया जा सकता है"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "An alias is an independent resource that points to a KMS key.",
+            "उपनाम अलग संसाधन है जो KMS कुंजी की ओर इशारा करता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/kms-alias.html"
+        },
+        {
+          "q": [
+            "Can two distinct aliases in the same account and Region refer to one KMS key?",
+            "क्या एक खाते और क्षेत्र के दो अलग उपनाम एक ही KMS कुंजी की ओर इशारा कर सकते हैं?"
+          ],
+          "o": [
+            [
+              "No, a key cannot have any alias",
+              "नहीं, कुंजी का कोई उपनाम नहीं हो सकता"
+            ],
+            [
+              "No, only the root user can have an alias",
+              "नहीं, उपनाम सिर्फ़ root यूज़र रख सकता है"
+            ],
+            [
+              "Yes, multiple aliases can refer to one key",
+              "हाँ, कई उपनाम एक कुंजी से जुड़ सकते हैं"
+            ],
+            [
+              "Only while the key is being deleted",
+              "सिर्फ़ जब कुंजी मिटाई जा रही हो"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "AWS KMS permits multiple aliases for a key within service quotas.",
+            "AWS KMS सेवा की सीमा में एक कुंजी के लिए कई उपनाम देता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/kms-alias.html"
+        },
+        {
+          "q": [
+            "What does envelope encryption use to encrypt the actual data payload?",
+            "एनवेलप एन्क्रिप्शन असली डेटा को एन्क्रिप्ट करने के लिए क्या इस्तेमाल करता है?"
+          ],
+          "o": [
+            [
+              "The account ID",
+              "खाता ID"
+            ],
+            [
+              "A data key",
+              "डेटा कुंजी"
+            ],
+            [
+              "The key's display alias",
+              "कुंजी का दिखने वाला उपनाम"
+            ],
+            [
+              "A policy description",
+              "नीति का विवरण"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "A data key encrypts the payload. A separate wrapping key protects that data key.",
+            "डेटा कुंजी असली डेटा एन्क्रिप्ट करती है। अलग रैपिंग कुंजी उस डेटा कुंजी को सुरक्षित करती है।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html"
+        },
+        {
+          "q": [
+            "What is normally stored alongside data encrypted with an envelope-encryption data key?",
+            "एनवेलप एन्क्रिप्शन वाली डेटा कुंजी से सुरक्षित डेटा के साथ आम तौर पर क्या रखा जाता है?"
+          ],
+          "o": [
+            [
+              "The encrypted copy of the data key",
+              "डेटा कुंजी की एन्क्रिप्टेड प्रति"
+            ],
+            [
+              "The plaintext data key posted to a log",
+              "लॉग में लिखी बिना एन्क्रिप्शन की डेटा कुंजी"
+            ],
+            [
+              "A plaintext copy of the data payload",
+              "असली डेटा की बिना एन्क्रिप्शन वाली प्रति"
+            ],
+            [
+              "The AWS root password",
+              "AWS root पासवर्ड"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The wrapped data key can be stored with ciphertext and unwrapped only when authorized.",
+            "लपेटी हुई डेटा कुंजी एन्क्रिप्टेड डेटा के साथ रख सकते हैं। उसे अनुमति होने पर ही खोला जाता है।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html"
+        },
+        {
+          "q": [
+            "Can a KMS grant itself explicitly deny a principal's action?",
+            "क्या कोई KMS ग्रांट खुद किसी पक्ष की कार्रवाई को स्पष्ट रूप से रोक सकती है?"
+          ],
+          "o": [
+            [
+              "Yes, grants exist only to deny access",
+              "हाँ, ग्रांट सिर्फ़ पहुँच रोकने के लिए है"
+            ],
+            [
+              "Yes, but only for key aliases",
+              "हाँ, लेकिन सिर्फ़ कुंजी उपनाम के लिए"
+            ],
+            [
+              "Yes, whenever the grant has an identifier",
+              "हाँ, जब भी ग्रांट की ID हो"
+            ],
+            [
+              "No, grants allow specified operations",
+              "नहीं, ग्रांट तय कार्रवाइयों की अनुमति देती है"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Grants can allow access. Explicit denial comes from applicable policies.",
+            "ग्रांट पहुँच दे सकती है। स्पष्ट रोक लागू नीतियों से आती है।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/grants.html"
+        },
+        {
+          "q": [
+            "Does attaching an IAM Allow policy always grant access to an AWS KMS key?",
+            "क्या IAM Allow नीति जोड़ने से AWS KMS कुंजी की अनुमति हमेशा मिल जाती है?"
+          ],
+          "o": [
+            [
+              "Yes, IAM Allow overrides every key policy",
+              "हाँ, IAM Allow हर कुंजी नीति पर लागू होती है"
+            ],
+            [
+              "Yes, if the alias looks correct",
+              "हाँ, यदि उपनाम सही दिखता है"
+            ],
+            [
+              "No, the key policy must permit the relevant access path",
+              "नहीं, कुंजी नीति से संबंधित पहुँच का रास्ता भी मंज़ूर होना चाहिए"
+            ],
+            [
+              "Only when no KMS key exists",
+              "सिर्फ़ जब KMS कुंजी मौजूद न हो"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "IAM permissions depend on what the key policy enables. Evaluate the applicable key policy as well.",
+            "IAM अनुमति इस पर निर्भर करती है कि कुंजी नीति क्या सक्षम करती है। लागू कुंजी नीति भी देखें।"
+          ],
+          "source": "https://docs.aws.amazon.com/kms/latest/developerguide/key-policies.html"
+        }
+      ],
+      "pass": 15
+    },
+    {
+      "title": [
+        "Contingency Planning and Recovery",
+        "आपातकालीन योजना और बहाली"
+      ],
+      "questions": [
+        {
+          "q": [
+            "Which measure captures the longest total interruption leadership can tolerate for a mission or business process?",
+            "किस माप से पता चलता है कि नेतृत्व मुख्य कार्य या कारोबारी प्रक्रिया की कुल रुकावट अधिकतम कितनी सह सकता है?"
+          ],
+          "o": [
+            [
+              "Recovery point objective (RPO)",
+              "डेटा बहाली बिंदु लक्ष्य (RPO)"
+            ],
+            [
+              "Recovery time objective (RTO)",
+              "बहाली समय लक्ष्य (RTO)"
+            ],
+            [
+              "Maximum tolerable downtime (MTD)",
+              "अधिकतम सहनीय डाउनटाइम (MTD)"
+            ],
+            [
+              "Business impact analysis (BIA)",
+              "व्यावसायिक प्रभाव विश्लेषण (BIA)"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "MTD measures acceptable interruption at the process level.",
+            "MTD प्रक्रिया स्तर पर स्वीकार्य रुकावट का समय मापता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "Which measure sets the target time limit for restoring a system resource after an outage?",
+            "बंद होने के बाद सिस्टम संसाधन की बहाली की समय सीमा कौन-सा माप तय करता है?"
+          ],
+          "o": [
+            [
+              "Maximum tolerable downtime (MTD)",
+              "अधिकतम सहनीय डाउनटाइम (MTD)"
+            ],
+            [
+              "Recovery time objective (RTO)",
+              "बहाली समय लक्ष्य (RTO)"
+            ],
+            [
+              "Recovery point objective (RPO)",
+              "डेटा बहाली बिंदु लक्ष्य (RPO)"
+            ],
+            [
+              "Business impact analysis (BIA)",
+              "व्यावसायिक प्रभाव विश्लेषण (BIA)"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "RTO concerns the time allowed for a resource to be unavailable.",
+            "RTO बताता है कि संसाधन कितने समय अनुपलब्ध रह सकता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "Which measure describes how far back in time restored business data can be after a disruption?",
+            "रुकावट के बाद बहाल कारोबारी डेटा किस पुराने समय तक का हो सकता है, यह कौन-सा माप बताता है?"
+          ],
+          "o": [
+            [
+              "Recovery point objective (RPO)",
+              "डेटा बहाली बिंदु लक्ष्य (RPO)"
+            ],
+            [
+              "Maximum tolerable downtime (MTD)",
+              "अधिकतम सहनीय डाउनटाइम (MTD)"
+            ],
+            [
+              "Recovery time objective (RTO)",
+              "बहाली समय लक्ष्य (RTO)"
+            ],
+            [
+              "Business impact analysis (BIA)",
+              "व्यावसायिक प्रभाव विश्लेषण (BIA)"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "RPO specifies a recoverable data point and reflects tolerance for lost recent data.",
+            "RPO बहाल किए जा सकने वाले डेटा का समय बताता है और हाल का डेटा खोने की सहनशीलता दिखाता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "A business can tolerate four hours of total downtime and needs one hour to reprocess transactions after restart. What is the longest suitable system RTO in this example?",
+            "कारोबार कुल चार घंटे रुकावट सह सकता है और सिस्टम फिर चालू होने पर लेनदेन दोबारा प्रोसेस करने में एक घंटा चाहिए। इस उदाहरण में सिस्टम का अधिकतम उपयुक्त RTO क्या है?"
+          ],
+          "o": [
+            [
+              "Four hours",
+              "चार घंटे"
+            ],
+            [
+              "Five hours",
+              "पाँच घंटे"
+            ],
+            [
+              "Six hours",
+              "छह घंटे"
+            ],
+            [
+              "Three hours",
+              "तीन घंटे"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Restoring the system in three hours leaves one hour for reprocessing within the four-hour limit.",
+            "तीन घंटे में सिस्टम बहाल होने पर चार घंटे की सीमा के अंदर दोबारा प्रोसेसिंग के लिए एक घंटा रहता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "Which planning exercise identifies critical business processes, resources and disruption impacts?",
+            "कौन-सा योजना अभ्यास महत्वपूर्ण कारोबारी प्रक्रियाएँ, संसाधन और रुकावट के असर पहचानता है?"
+          ],
+          "o": [
+            [
+              "Maximum tolerable downtime (MTD)",
+              "अधिकतम सहनीय डाउनटाइम (MTD)"
+            ],
+            [
+              "Recovery time objective (RTO)",
+              "बहाली समय लक्ष्य (RTO)"
+            ],
+            [
+              "Business impact analysis (BIA)",
+              "व्यावसायिक प्रभाव विश्लेषण (BIA)"
+            ],
+            [
+              "Recovery point objective (RPO)",
+              "डेटा बहाली बिंदु लक्ष्य (RPO)"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The BIA ties system recovery priorities to the processes and resources they support.",
+            "BIA सिस्टम बहाली की प्राथमिकता को उससे चलने वाली प्रक्रियाओं और संसाधनों से जोड़ता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "Which alternate site typically provides basic facilities but needs equipment installed before recovery?",
+            "कौन-सी वैकल्पिक साइट आम तौर पर बुनियादी सुविधाएँ देती है लेकिन बहाली से पहले उपकरण लगाने पड़ते हैं?"
+          ],
+          "o": [
+            [
+              "Warm site",
+              "वार्म साइट"
+            ],
+            [
+              "Cold site",
+              "कोल्ड साइट"
+            ],
+            [
+              "Hot site",
+              "हॉट साइट"
+            ],
+            [
+              "Primary site",
+              "मुख्य साइट"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "A cold site offers space and basic infrastructure with minimal operational readiness.",
+            "कोल्ड साइट जगह और बुनियादी ढाँचा देती है, लेकिन तुरंत संचालन की तैयारी कम होती है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "Which alternate site typically has some IT equipment and communications but still requires setup before use?",
+            "कौन-सी वैकल्पिक साइट में कुछ IT उपकरण और संचार होते हैं, पर उपयोग से पहले सेटअप बाकी होता है?"
+          ],
+          "o": [
+            [
+              "Warm site",
+              "वार्म साइट"
+            ],
+            [
+              "Cold site",
+              "कोल्ड साइट"
+            ],
+            [
+              "Hot site",
+              "हॉट साइट"
+            ],
+            [
+              "Primary site",
+              "मुख्य साइट"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "A warm site is partially provisioned, so setup remains before operations resume.",
+            "वार्म साइट आंशिक तैयार होती है। काम शुरू करने से पहले कुछ सेटअप बाकी रहता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "Which type of alternate site is usually most ready for rapid failover because the required facilities and equipment are already present?",
+            "कौन-सी वैकल्पिक साइट आम तौर पर जल्दी स्विच करने को सबसे तैयार होती है क्योंकि सुविधाएँ और उपकरण पहले से मौजूद हैं?"
+          ],
+          "o": [
+            [
+              "Cold site",
+              "कोल्ड साइट"
+            ],
+            [
+              "Warm site",
+              "वार्म साइट"
+            ],
+            [
+              "Primary site",
+              "मुख्य साइट"
+            ],
+            [
+              "Hot site",
+              "हॉट साइट"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "A hot site is equipped to support rapid recovery compared with cold or warm facilities.",
+            "हॉट साइट कोल्ड या वार्म साइट की तुलना में जल्दी बहाली के लिए ज़्यादा तैयार रहती है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "Why consider geographic separation when choosing an alternate recovery site?",
+            "वैकल्पिक बहाली साइट चुनते समय भौगोलिक दूरी क्यों देखें?"
+          ],
+          "o": [
+            [
+              "Make all site passwords identical",
+              "दोनों साइट के पासवर्ड एक जैसे करने के लिए"
+            ],
+            [
+              "Guarantee no site ever loses connectivity",
+              "गारंटी देने के लिए कि कोई साइट कभी कनेक्शन न खोए"
+            ],
+            [
+              "Reduce the chance both sites suffer the same regional disruption",
+              "एक ही क्षेत्रीय रुकावट से दोनों साइट प्रभावित होने का खतरा घटाने के लिए"
+            ],
+            [
+              "Replace the need to back up data",
+              "डेटा बैकअप की ज़रूरत हटाने के लिए"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Separation can reduce exposure to the same regional hazards.",
+            "दूरी से एक ही क्षेत्रीय खतरे से दोनों जगहों के प्रभावित होने की संभावना घट सकती है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "What should a backup storage agreement specify to support a time-critical recovery?",
+            "समय-संवेदी बहाली के लिए बैकअप स्टोरेज समझौते में क्या तय होना चाहिए?"
+          ],
+          "o": [
+            [
+              "The color of the delivery vehicle",
+              "डिलीवरी गाड़ी का रंग"
+            ],
+            [
+              "How authorized staff retrieve backups within recovery time requirements",
+              "अधिकृत कर्मचारी तय बहाली समय के भीतर बैकअप कैसे पाएँगे"
+            ],
+            [
+              "Only the size of the storage provider's office",
+              "केवल स्टोरेज प्रदाता के दफ़्तर का आकार"
+            ],
+            [
+              "A requirement to deliver every backup publicly",
+              "हर बैकअप सार्वजनिक देने की शर्त"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Recovery planning should account for actual access and retrieval time at an alternate location.",
+            "बहाली योजना में वैकल्पिक जगह से असली पहुँच और बैकअप मँगाने का समय शामिल होना चाहिए।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "What is the function of preventive controls in contingency planning?",
+            "आपातकालीन योजना में निवारक नियंत्रण का क्या काम है?"
+          ],
+          "o": [
+            [
+              "Reduce the probability or effects of a disruption before recovery is needed",
+              "बहाली की ज़रूरत से पहले रुकावट की संभावना या असर कम करना"
+            ],
+            [
+              "Authorize every recovery expense after the event",
+              "घटना के बाद हर बहाली खर्च मंज़ूर करना"
+            ],
+            [
+              "Replace every team exercise",
+              "टीम के हर अभ्यास की जगह लेना"
+            ],
+            [
+              "Write the incident's closing statement",
+              "घटना का समापन बयान लिखना"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Preventive controls address risks such as power loss before contingency procedures are invoked.",
+            "निवारक नियंत्रण आपातकालीन प्रक्रिया शुरू होने से पहले बिजली जाने जैसे जोखिम संभालते हैं।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "Which phase includes initial outage assessment and notifying the people who must respond?",
+            "किस चरण में शुरुआती रुकावट का आकलन और कार्रवाई करने वाले लोगों को सूचना देना शामिल है?"
+          ],
+          "o": [
+            [
+              "Recovery",
+              "बहाली"
+            ],
+            [
+              "Reconstitution",
+              "मूल संचालन में वापसी"
+            ],
+            [
+              "Business impact analysis",
+              "व्यावसायिक प्रभाव विश्लेषण"
+            ],
+            [
+              "Activation and notification",
+              "योजना सक्रिय करना और सूचना देना"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Activation and notification starts the coordinated response and informs relevant personnel.",
+            "योजना सक्रिय करना और सूचना देना साझा कार्रवाई शुरू करता है और संबंधित लोगों को बताता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "In which contingency phase do teams follow procedures to restore systems and data after activation?",
+            "किस आपातकालीन चरण में सक्रियता के बाद टीमें सिस्टम और डेटा बहाल करने की प्रक्रिया अपनाती हैं?"
+          ],
+          "o": [
+            [
+              "Activation and notification",
+              "योजना सक्रिय करना और सूचना देना"
+            ],
+            [
+              "Reconstitution",
+              "मूल संचालन में वापसी"
+            ],
+            [
+              "Recovery",
+              "बहाली"
+            ],
+            [
+              "Business impact analysis",
+              "व्यावसायिक प्रभाव विश्लेषण"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The recovery phase carries out the planned restoration work.",
+            "बहाली चरण तय पुनर्स्थापना कार्य पूरा करता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "Which phase validates restored operations and returns the system to normal service?",
+            "कौन-सा चरण बहाल संचालन को सत्यापित करके सिस्टम को सामान्य सेवा में लौटाता है?"
+          ],
+          "o": [
+            [
+              "Recovery",
+              "बहाली"
+            ],
+            [
+              "Reconstitution",
+              "मूल संचालन में वापसी"
+            ],
+            [
+              "Activation and notification",
+              "योजना सक्रिय करना और सूचना देना"
+            ],
+            [
+              "Business impact analysis",
+              "व्यावसायिक प्रभाव विश्लेषण"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Reconstitution covers validation and transition back to normal operations.",
+            "मूल संचालन में वापसी में सत्यापन और सामान्य काम पर लौटना शामिल है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "Why state activation criteria in a system contingency plan?",
+            "सिस्टम की आपातकालीन योजना में उसे चालू करने की शर्तें क्यों लिखें?"
+          ],
+          "o": [
+            [
+              "So authorized staff know when to invoke the plan",
+              "ताकि अधिकृत कर्मचारी जानें कि योजना कब चालू करनी है"
+            ],
+            [
+              "So every minor notification closes the system",
+              "ताकि हर छोटी सूचना पर सिस्टम बंद हो"
+            ],
+            [
+              "To hide the plan from responding staff",
+              "योजना प्रतिक्रिया टीम से छिपाने के लिए"
+            ],
+            [
+              "To make backup restoration automatic in every incident",
+              "हर घटना में बैकअप बहाली स्वचालित बनाने के लिए"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Explicit conditions help distinguish an outage that needs the plan from normal troubleshooting.",
+            "स्पष्ट शर्तें सामान्य समस्या और योजना की ज़रूरत वाली रुकावट में अंतर बताती हैं।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "What information belongs in a contingency plan's notification procedures?",
+            "आपातकालीन योजना की सूचना प्रक्रिया में कौन-सी जानकारी चाहिए?"
+          ],
+          "o": [
+            [
+              "Everyone's encryption passwords",
+              "सभी के एन्क्रिप्शन पासवर्ड"
+            ],
+            [
+              "An unrelated public mailing list",
+              "असंबंधित सार्वजनिक मेल सूची"
+            ],
+            [
+              "The name of the plan's file icon",
+              "योजना फ़ाइल के आइकन का नाम"
+            ],
+            [
+              "Who must be contacted and how to reach them",
+              "किससे संपर्क करना है और कैसे"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Contact procedures allow the right team members to be notified promptly.",
+            "संपर्क प्रक्रिया सही टीम सदस्यों को जल्दी सूचना देने में मदद करती है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "What should a contingency team check before declaring the restored application usable?",
+            "बहाल ऐप को उपयोग योग्य घोषित करने से पहले टीम क्या जाँचे?"
+          ],
+          "o": [
+            [
+              "Only whether the server room lights are on",
+              "केवल सर्वर रूम की लाइट चालू हैं या नहीं"
+            ],
+            [
+              "Only whether the first reboot was fast",
+              "सिर्फ़ पहला रीबूट तेज़ था या नहीं"
+            ],
+            [
+              "That important functions and recovered data work as expected",
+              "कि अहम सुविधाएँ और बहाल डेटा अपेक्षा के अनुसार काम करते हैं"
+            ],
+            [
+              "Whether recovery records already were deleted",
+              "बहाली रिकॉर्ड पहले ही मिटाए गए या नहीं"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Functional and data validation supports a safe return to normal operations.",
+            "सुविधा और डेटा का सत्यापन सामान्य संचालन में सुरक्षित वापसी में मदद करता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "Which exercise format discusses a simulated outage with participants without actually moving operations to another site?",
+            "कौन-सा अभ्यास बिना संचालन दूसरी साइट पर ले जाए लोगों के साथ काल्पनिक ठप होने की स्थिति पर चर्चा करता है?"
+          ],
+          "o": [
+            [
+              "Full cutover to an alternate site",
+              "वैकल्पिक साइट पर पूरा स्विच"
+            ],
+            [
+              "Tabletop exercise",
+              "टेबलटॉप चर्चा अभ्यास"
+            ],
+            [
+              "Permanent system decommissioning",
+              "सिस्टम हमेशा के लिए बंद करना"
+            ],
+            [
+              "A live data center relocation",
+              "डेटा सेंटर का असली स्थानांतरण"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "A tabletop exercise is discussion-based and tests decisions and procedures.",
+            "टेबलटॉप अभ्यास चर्चा पर आधारित है और फ़ैसलों व प्रक्रियाओं को परखता है।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "Why exercise a contingency plan after updating it?",
+            "आपातकालीन योजना अपडेट करने के बाद उसका अभ्यास क्यों करें?"
+          ],
+          "o": [
+            [
+              "Reveal gaps in the revised procedures and coordination",
+              "बदली हुई प्रक्रिया और तालमेल में कमियाँ पकड़ने के लिए"
+            ],
+            [
+              "Prove every future outage is impossible",
+              "साबित करने के लिए कि आगे कभी रुकावट नहीं होगी"
+            ],
+            [
+              "Avoid assigning recovery staff",
+              "बहाली कर्मचारी तय करने से बचने के लिए"
+            ],
+            [
+              "Dispose of previous backups immediately",
+              "पुराने बैकअप तुरंत मिटाने के लिए"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Exercises reveal whether staff and procedures work together under simulated disruptions.",
+            "अभ्यास दिखाते हैं कि काल्पनिक रुकावट में कर्मचारी और प्रक्रियाएँ साथ काम कर पाते हैं या नहीं।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        },
+        {
+          "q": [
+            "When should a contingency plan be reviewed outside its routine review cycle?",
+            "नियमित समीक्षा के अलावा आपातकालीन योजना फिर कब देखें?"
+          ],
+          "o": [
+            [
+              "Only when the document is lost",
+              "सिर्फ़ दस्तावेज़ खोने पर"
+            ],
+            [
+              "Only after all services are permanently closed",
+              "सभी सेवाएँ हमेशा के लिए बंद होने के बाद"
+            ],
+            [
+              "Never once senior management approves it",
+              "वरिष्ठ प्रबंधन की मंज़ूरी के बाद कभी नहीं"
+            ],
+            [
+              "After major changes to the system or organization",
+              "सिस्टम या संगठन में बड़े बदलाव के बाद"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Important changes can invalidate assumptions, contacts or restoration procedures.",
+            "अहम बदलाव धारणाएँ, संपर्क या बहाली प्रक्रियाएँ पुरानी बना सकते हैं।"
+          ],
+          "source": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf"
+        }
+      ],
+      "pass": 15
     }
   ]
 }
