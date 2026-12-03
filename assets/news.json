@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-03T18:36:03.548Z",
- "lastAttempt": "2026-12-03T18:36:03.548Z",
+ "lastSuccess": "2026-12-03T19:22:22.560Z",
+ "lastAttempt": "2026-12-03T19:22:22.560Z",
  "sources": [
   {
    "id": "thn",
@@ -10,8 +10,8 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T18:36:03.548Z",
-   "lastSuccess": "2026-12-03T18:36:03.548Z",
+   "checkedAt": "2026-12-03T19:22:22.560Z",
+   "lastSuccess": "2026-12-03T19:22:22.560Z",
    "etag": null,
    "lastModified": "Thu, 3 Dec 2026 17:43:58 GMT"
   },
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T18:36:03.548Z",
-   "lastSuccess": "2026-12-03T18:36:03.548Z",
-   "etag": "975f123c0dcefd7befdebc943cb4548f",
-   "lastModified": "Thu, 03 Dec 2026 18:35:22 GMT"
+   "checkedAt": "2026-12-03T19:22:22.560Z",
+   "lastSuccess": "2026-12-03T19:22:22.560Z",
+   "etag": "f51ed66009aae8be79b9bca117629ac5",
+   "lastModified": "Thu, 03 Dec 2026 19:21:39 GMT"
   },
   {
    "id": "krebs",
@@ -34,20 +34,20 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T18:36:03.548Z",
-   "lastSuccess": "2026-12-03T18:36:03.548Z",
+   "checkedAt": "2026-12-03T19:22:22.560Z",
+   "lastSuccess": "2026-12-03T19:22:22.560Z",
    "etag": null,
-   "lastModified": "Thu, 03 Dec 2026 18:19:20 GMT"
+   "lastModified": "Thu, 03 Dec 2026 19:11:33 GMT"
   },
   {
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T18:36:03.548Z",
-   "lastSuccess": "2026-12-03T18:36:03.548Z",
+   "checkedAt": "2026-12-03T19:22:22.560Z",
+   "lastSuccess": "2026-12-03T19:22:22.560Z",
    "etag": "\"47ed2ff7bd813055f8d8ecfea1fef4b7\"",
    "lastModified": "Thu, 03 Dec 2026 16:51:40 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T18:36:03.548Z",
-   "lastSuccess": "2026-12-03T18:36:03.548Z",
+   "checkedAt": "2026-12-03T19:22:22.560Z",
+   "lastSuccess": "2026-12-03T19:22:22.560Z",
    "etag": null,
-   "lastModified": "Thu, 03 Dec 2026 18:36:03 GMT"
+   "lastModified": "Thu, 03 Dec 2026 19:22:23 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,28 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T18:36:03.548Z",
-   "lastSuccess": "2026-12-03T18:36:03.548Z",
+   "checkedAt": "2026-12-03T19:22:22.560Z",
+   "lastSuccess": "2026-12-03T19:22:22.560Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "a4cff1139766222f",
+   "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-03T19:21:39.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-03T19:22:22.560Z"
+  },
   {
    "id": "5aaea9ffd02216e8",
    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
@@ -2976,18 +2991,6 @@
     "vuln"
    ],
    "firstSeen": "2026-11-25T21:53:40.263Z"
-  },
-  {
-   "id": "2d3fe69c638a5cda",
-   "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-   "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-   "summary": "TL;DR More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what a revoke will break. Validity-only triage misses 46% of critical secrets…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-11-25T11:51:48.000Z",
-   "categories": [],
-   "firstSeen": "2026-11-25T12:51:17.830Z"
   }
  ]
 }
