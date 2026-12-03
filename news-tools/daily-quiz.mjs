@@ -16,9 +16,6 @@ if(!/^\.\.\/\.\.\/assets\/quiz\.js\?v=[\w.-]+$/.test(sharedRunner??''))
 function checkQuizPage(id, html) {
   const scripts=runnerTags(html);
   const dataScript='../../assets/quiz-data.js?v='+id+'-2';
-  const order=['assets/signatures.js','assets/vendor/qrcode-generator.js','assets/certificate-renderer.js','assets/quiz.js'].map(source=>html.indexOf(source));
-  if(order.some((position,index)=>position<0||(index>0&&position<=order[index-1])))
-    throw Error('Quiz page is missing the shared certificate renderer or dependencies: '+id);
   if(!html.includes('data-quiz="'+id+'"')||scripts.length!==1||scripts[0]!==sharedRunner||
     !html.includes('src="'+dataScript+'"'))
     throw Error('Quiz page does not use the shared certificate flow: '+id);

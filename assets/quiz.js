@@ -12,6 +12,7 @@
       return title.replace(/ - \d{4}-\d{2}-\d{2}$/, "");
     }) });
   }
+  var SIG = window.AKS_SIGNATURES || {};
 
   function getLang() { try { return localStorage.getItem("aks-lang") || "en"; } catch (e) { return "en"; } }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -139,7 +140,7 @@
       '<a class="btn btn-outline" href="/quiz/">' + b(["All quizzes", "सभी क्विज़"]) + "</a></div></div>" +
       (passed ? '<div class="quiz-card cert-card"><h2>' + b(["Your certificate", "आपका सर्टिफ़िकेट"]) + "</h2>" +
         '<p class="quiz-fine" id="cert-status" role="status">' + b(["Preparing your certificate…", "आपका सर्टिफ़िकेट तैयार हो रहा है…"]) + "</p>" +
-        '<canvas id="cert-canvas" class="cert-canvas" width="3508" height="2480" role="img" hidden aria-label="Certificate of achievement for ' + esc(name) + '"></canvas>' +
+        '<canvas id="cert-canvas" class="cert-canvas" width="1754" height="1240" role="img" hidden aria-label="Certificate of achievement for ' + esc(name) + '"></canvas>' +
         '<div class="quiz-actions" id="cert-dl" hidden><button type="button" class="btn btn-primary" id="dl-png">' + b(["Download PNG image", "PNG इमेज डाउनलोड करें"]) + "</button>" +
         '<button type="button" class="btn btn-cyan" id="dl-pdf">' + b(["Download PDF", "PDF डाउनलोड करें"]) + "</button></div>" +
         '<div id="cert-share" hidden><h3 class="quiz-share-h">' + b(["Share your achievement", "अपनी उपलब्धि शेयर करें"]) + "</h3>" +
@@ -183,7 +184,7 @@
               throw new Error("Certificate unavailable");
             }
             registered = rec;
-            return requestCertificate(rec.id).then(async function (lookup) {
+            return requestCertificate(rec.id).then(function (lookup) {
               if (document.getElementById("cert-canvas") !== canvas) return;
               var verified = lookup && lookup.body;
               if (lookup.status !== 200 || !verified || verified.valid !== true ||
@@ -191,9 +192,8 @@
                   Date.parse(verified.date) !== Date.parse(rec.date)) {
                 throw new Error("Certificate lookup has not confirmed registration");
               }
-              certData = { name: verified.name, quiz: quiz.title[0], score: rec.score, total: rec.total, pct: Math.round(rec.score / rec.total * 100), passMark: quiz.pass, date: new Date(rec.date), id: rec.id };
-              await window.AKS_renderCertificate(canvas, certData);
-              if (document.getElementById("cert-canvas") !== canvas) return;
+              certData = { name: submission.name, quiz: quiz.title[0], score: rec.score, total: rec.total, pct: Math.round(rec.score / rec.total * 100), passMark: quiz.pass, date: new Date(rec.date), id: rec.id };
+              drawCertificate(canvas, certData);
               canvas.hidden = false;
               document.getElementById("cert-dl").hidden = false;
               status.innerHTML = b(["Your certificate is registered. Anyone can check it online with its Certificate ID.", "आपका सर्टिफ़िकेट रजिस्टर हो गया है। कोई भी इसकी Certificate ID से इसे ऑनलाइन जाँच सकता है।"]);
@@ -203,7 +203,7 @@
                 canvas.toBlob(function (blob) { if (blob) save(blob, fileBase() + ".png"); }, "image/png");
               });
               document.getElementById("dl-pdf").addEventListener("click", function () {
-                var jpg = dataUrlToBytes(canvas.toDataURL("image/jpeg", 0.98));
+                var jpg = dataUrlToBytes(canvas.toDataURL("image/jpeg", 0.92));
                 save(new Blob([buildPdf(jpg, canvas.width, canvas.height)], { type: "application/pdf" }), fileBase() + ".pdf");
               });
             });
@@ -297,6 +297,146 @@
     var out = new Uint8Array(pos); var o = 0;
     parts.forEach(function (p) { out.set(p, o); o += p.length; });
     return out;
+  }
+
+  /* ---------- certificate drawing (vector/text only, so the canvas can always be exported) ---------- */
+  var NAVY = "#071426", BLUE = "#1677ff", CYAN = "#0ea5c6", GOLD = "#b8892b", INK = "#1e293b", GREY = "#64748b";
+  var SERIF = "Georgia, 'Times New Roman', 'Noto Serif', 'Noto Sans Devanagari', 'Nirmala UI', Mangal, serif";
+  var SANS = "'Segoe UI', Roboto, 'Noto Sans', 'Noto Sans Devanagari', 'Nirmala UI', Arial, sans-serif";
+  var SCRIPT = "'Segoe Script','Brush Script MT','Lucida Handwriting','Snell Roundhand','Apple Chancery','URW Chancery L',cursive";
+
+  function fit(ctx, text, font, maxW, startPx, minPx) {
+    var px = startPx;
+    for (; px > minPx; px -= 2) { ctx.font = font.replace("{px}", px); if (ctx.measureText(text).width <= maxW) break; }
+    ctx.font = font.replace("{px}", px);
+    return px;
+  }
+  function centerText(ctx, text, x, y) { ctx.textAlign = "center"; ctx.fillText(text, x, y); }
+  function wrapCenter(ctx, text, x, y, maxW, lh) {
+    var words = text.split(" "), line = "", lines = [];
+    words.forEach(function (w) { var t = line ? line + " " + w : w; if (ctx.measureText(t).width > maxW && line) { lines.push(line); line = w; } else line = t; });
+    lines.push(line);
+    lines.forEach(function (l, i) { centerText(ctx, l, x, y + i * lh); });
+    return lines.length;
+  }
+  function loadImg(src) {
+    return new Promise(function (res) { if (!src) return res(null); var im = new Image(); im.onload = function () { res(im); }; im.onerror = function () { res(null); }; im.src = src; });
+  }
+
+  function drawCertificate(canvas, d) {
+    var W = canvas.width, H = canvas.height, ctx = canvas.getContext("2d");
+    var sigImgs = [null, null];
+    Promise.all([loadImg(/^data:image\//.test(SIG.head || "") ? SIG.head : ""), loadImg(/^data:image\//.test(SIG.coHead || "") ? SIG.coHead : "")]).then(function (r) {
+      sigImgs = r; paint();
+    });
+    paint();
+
+    function paint() {
+      ctx.clearRect(0, 0, W, H);
+      ctx.fillStyle = "#fdfcf8"; ctx.fillRect(0, 0, W, H);
+      /* fine diagonal guilloche-style texture */
+      ctx.save(); ctx.strokeStyle = "rgba(14,60,120,0.045)"; ctx.lineWidth = 1;
+      for (var x = -H; x < W; x += 14) { ctx.beginPath(); ctx.moveTo(x, H); ctx.lineTo(x + H, 0); ctx.stroke(); }
+      ctx.restore();
+      /* frame: navy outer, gold inner, thin cyan hairline */
+      ctx.strokeStyle = NAVY; ctx.lineWidth = 22; ctx.strokeRect(34, 34, W - 68, H - 68);
+      ctx.strokeStyle = GOLD; ctx.lineWidth = 4; ctx.strokeRect(58, 58, W - 116, H - 116);
+      ctx.strokeStyle = GOLD; ctx.lineWidth = 1.5; ctx.strokeRect(70, 70, W - 140, H - 140);
+      ctx.strokeStyle = CYAN; ctx.lineWidth = 1.5; ctx.strokeRect(80, 80, W - 160, H - 160);
+      [[80, 80, 1, 1], [W - 80, 80, -1, 1], [80, H - 80, 1, -1], [W - 80, H - 80, -1, -1]].forEach(function (c) { corner(c[0], c[1], c[2], c[3]); });
+      /* watermark shield */
+      ctx.save(); ctx.globalAlpha = 0.05; shield(ctx, W / 2, H / 2 + 30, 340, NAVY); ctx.restore();
+
+      /* emblem with ring */
+      ctx.strokeStyle = GOLD; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(W / 2, 178, 78, 0, 7); ctx.stroke();
+      ctx.strokeStyle = CYAN; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(W / 2, 178, 86, 0, 7); ctx.stroke();
+      shield(ctx, W / 2, 178, 56, BLUE);
+      ctx.strokeStyle = "#fff"; ctx.lineWidth = 8; ctx.lineCap = "round"; ctx.lineJoin = "round";
+      ctx.beginPath(); ctx.moveTo(W / 2 - 20, 178); ctx.lineTo(W / 2 - 5, 194); ctx.lineTo(W / 2 + 23, 160); ctx.stroke();
+
+      ctx.fillStyle = GREY; ctx.font = "600 24px " + SANS; spaced(ctx, "CYBER AWARENESS PROGRAM  ·  AKSHAY KUMAR SHARMA", W / 2, 306, 4);
+      ctx.fillStyle = NAVY; ctx.font = "700 92px " + SERIF; spaced(ctx, "CERTIFICATE", W / 2, 408, 10);
+      ctx.fillStyle = GOLD; ctx.font = "600 31px " + SANS; spaced(ctx, "OF ACHIEVEMENT", W / 2, 462, 12);
+      ornament(W / 2, 492);
+
+      ctx.fillStyle = GREY; ctx.font = "italic 29px " + SERIF; centerText(ctx, "This certificate is proudly presented to", W / 2, 548);
+      ctx.fillStyle = NAVY;
+      fit(ctx, d.name, "italic 700 {px}px " + SERIF, W - 440, 100, 44);
+      centerText(ctx, d.name, W / 2, 648);
+      var nw = Math.min(ctx.measureText(d.name).width + 120, W - 360);
+      ctx.strokeStyle = GOLD; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(W / 2 - nw / 2, 674); ctx.lineTo(W / 2 + nw / 2, 674); ctx.stroke();
+
+      ctx.fillStyle = INK; ctx.font = "29px " + SANS; centerText(ctx, "for successfully passing the cyber awareness assessment", W / 2, 734);
+      ctx.fillStyle = BLUE; fit(ctx, d.quiz, "700 {px}px " + SANS, W - 380, 52, 30);
+      centerText(ctx, d.quiz, W / 2, 800);
+      ctx.fillStyle = INK; ctx.font = "26px " + SANS;
+      centerText(ctx, "Score: " + d.score + " / " + d.total + " (" + d.pct + "%)   ·   Pass mark: " + d.passMark + " / " + d.total, W / 2, 850);
+
+      /* signatures */
+      var lx = W / 2 - 440, rx = W / 2 + 440, ly = 1005;
+      sign(lx, ly, DATA.head.name, DATA.head.title, sigImgs[0]);
+      sign(rx, ly, DATA.coHead.name, DATA.coHead.title, sigImgs[1]);
+
+      /* seal with ribbon tails */
+      ctx.save(); ctx.translate(W / 2, 960);
+      ctx.fillStyle = "#8f6a1c"; ctx.beginPath(); ctx.moveTo(-34, 40); ctx.lineTo(-58, 118); ctx.lineTo(-30, 100); ctx.lineTo(-8, 122); ctx.lineTo(4, 50); ctx.closePath(); ctx.fill();
+      ctx.beginPath(); ctx.moveTo(34, 40); ctx.lineTo(58, 118); ctx.lineTo(30, 100); ctx.lineTo(8, 122); ctx.lineTo(-4, 50); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = GOLD; ctx.beginPath();
+      for (var i = 0; i < 32; i++) { var a = (i / 32) * Math.PI * 2, r = i % 2 ? 66 : 76; ctx.lineTo(Math.cos(a) * r, Math.sin(a) * r); }
+      ctx.closePath(); ctx.fill();
+      ctx.fillStyle = "#fff8e6"; ctx.beginPath(); ctx.arc(0, 0, 54, 0, 7); ctx.fill();
+      ctx.strokeStyle = GOLD; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(0, 0, 54, 0, 7); ctx.stroke();
+      ctx.strokeStyle = NAVY; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(0, 0, 46, 0, 7); ctx.stroke();
+      ctx.fillStyle = NAVY; ctx.font = "700 21px " + SANS; centerText(ctx, "PASSED", 0, -4); ctx.font = "600 17px " + SANS; centerText(ctx, d.pct + "%", 0, 20);
+      ctx.restore();
+
+      /* meta */
+      var ds = d.date.toLocaleDateString("en-GB", { timeZone: "Asia/Kolkata", day: "numeric", month: "long", year: "numeric" });
+      ctx.fillStyle = GREY; ctx.font = "22px " + SANS;
+      ctx.textAlign = "left"; ctx.fillText("Date: " + ds, 150, 1118);
+      ctx.textAlign = "right"; ctx.fillText("Certificate ID: " + d.id, W - 150, 1118);
+      ctx.font = "18px " + SANS;
+      centerText(ctx, DATA.note, W / 2, 1150);
+    }
+
+    function spaced(c, text, x, y, gap) {
+      var w = 0, i; for (i = 0; i < text.length; i++) w += c.measureText(text[i]).width + gap; w -= gap;
+      var cx = x - w / 2; c.textAlign = "left";
+      for (i = 0; i < text.length; i++) { c.fillText(text[i], cx, y); cx += c.measureText(text[i]).width + gap; }
+    }
+    function ornament(cx, cy) {
+      ctx.strokeStyle = GOLD; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(cx - 260, cy); ctx.lineTo(cx - 24, cy); ctx.moveTo(cx + 24, cy); ctx.lineTo(cx + 260, cy); ctx.stroke();
+      ctx.fillStyle = GOLD; ctx.beginPath(); ctx.moveTo(cx, cy - 9); ctx.lineTo(cx + 9, cy); ctx.lineTo(cx, cy + 9); ctx.lineTo(cx - 9, cy); ctx.closePath(); ctx.fill();
+    }
+    function corner(x, y, sx, sy) {
+      ctx.save(); ctx.translate(x, y); ctx.scale(sx, sy);
+      ctx.strokeStyle = GOLD; ctx.lineWidth = 3;
+      for (var r = 30; r <= 70; r += 20) { ctx.beginPath(); ctx.arc(0, 0, r, 0, Math.PI / 2); ctx.stroke(); }
+      ctx.fillStyle = CYAN; ctx.beginPath(); ctx.arc(0, 0, 9, 0, 7); ctx.fill();
+      ctx.restore();
+    }
+
+    function sign(x, y, nm, title, img) {
+      if (img) {
+        var s = Math.min(320 / img.width, 120 / img.height);
+        ctx.drawImage(img, x - (img.width * s) / 2, y - 14 - img.height * s, img.width * s, img.height * s);
+      } else {
+        ctx.fillStyle = "#0b2a6b"; fit(ctx, nm, "{px}px " + SCRIPT, 330, 62, 34); centerText(ctx, nm, x, y - 18);
+      }
+      ctx.strokeStyle = INK; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(x - 190, y); ctx.lineTo(x + 190, y); ctx.stroke();
+      ctx.fillStyle = NAVY; ctx.font = "700 27px " + SANS; centerText(ctx, nm, x, y + 38);
+      ctx.fillStyle = GREY; ctx.font = "22px " + SANS; centerText(ctx, title, x, y + 68);
+    }
+  }
+
+  function shield(ctx, cx, cy, s, color) {
+    ctx.fillStyle = color; ctx.beginPath();
+    ctx.moveTo(cx, cy - s); ctx.bezierCurveTo(cx + s * 0.35, cy - s * 0.82, cx + s * 0.8, cy - s * 0.78, cx + s * 0.82, cy - s * 0.7);
+    ctx.bezierCurveTo(cx + s * 0.86, cy + s * 0.2, cx + s * 0.5, cy + s * 0.68, cx, cy + s);
+    ctx.bezierCurveTo(cx - s * 0.5, cy + s * 0.68, cx - s * 0.86, cy + s * 0.2, cx - s * 0.82, cy - s * 0.7);
+    ctx.bezierCurveTo(cx - s * 0.8, cy - s * 0.78, cx - s * 0.35, cy - s * 0.82, cx, cy - s);
+    ctx.closePath(); ctx.fill();
   }
 
   showIntro();
