@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-03T01:58:26.170Z",
- "lastAttempt": "2026-12-03T01:58:26.170Z",
+ "lastSuccess": "2026-12-03T02:04:33.393Z",
+ "lastAttempt": "2026-12-03T02:04:33.393Z",
  "sources": [
   {
    "id": "thn",
@@ -10,8 +10,8 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T01:58:26.170Z",
-   "lastSuccess": "2026-12-03T01:58:26.170Z",
+   "checkedAt": "2026-12-03T02:04:33.393Z",
+   "lastSuccess": "2026-12-03T02:04:33.393Z",
    "etag": null,
    "lastModified": "Thu, 3 Dec 2026 01:19:03 GMT"
   },
@@ -22,22 +22,22 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T01:58:26.170Z",
-   "lastSuccess": "2026-12-03T01:58:26.170Z",
-   "etag": "a35484ae280f9b63c660c6a0402eb387",
-   "lastModified": "Thu, 03 Dec 2026 01:52:39 GMT"
+   "checkedAt": "2026-12-03T02:04:33.393Z",
+   "lastSuccess": "2026-12-03T02:04:33.393Z",
+   "etag": "83ec61fc22355cfad4f5e780a3579b6a",
+   "lastModified": "Thu, 03 Dec 2026 02:02:39 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T01:58:26.170Z",
-   "lastSuccess": "2026-12-03T01:58:26.170Z",
+   "checkedAt": "2026-12-03T02:04:33.393Z",
+   "lastSuccess": "2026-12-03T02:04:33.393Z",
    "etag": null,
-   "lastModified": "Wed, 02 Dec 2026 19:46:17 GMT"
+   "lastModified": "Thu, 03 Dec 2026 01:53:36 GMT"
   },
   {
    "id": "securityweek",
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T01:58:26.170Z",
-   "lastSuccess": "2026-12-03T01:58:26.170Z",
+   "checkedAt": "2026-12-03T02:04:33.393Z",
+   "lastSuccess": "2026-12-03T02:04:33.393Z",
    "etag": "\"f8752837e5823b6d39cb1b343f6ff213\"",
    "lastModified": "Wed, 02 Dec 2026 14:41:39 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T01:58:26.170Z",
-   "lastSuccess": "2026-12-03T01:58:26.170Z",
+   "checkedAt": "2026-12-03T02:04:33.393Z",
+   "lastSuccess": "2026-12-03T02:04:33.393Z",
    "etag": null,
-   "lastModified": "Thu, 03 Dec 2026 01:58:26 GMT"
+   "lastModified": "Thu, 03 Dec 2026 02:04:33 GMT"
   },
   {
    "id": "cisa",
@@ -70,8 +70,8 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T01:58:26.170Z",
-   "lastSuccess": "2026-12-03T01:58:26.170Z",
+   "checkedAt": "2026-12-03T02:04:33.393Z",
+   "lastSuccess": "2026-12-03T02:04:33.393Z",
    "etag": null,
    "lastModified": null
   }
