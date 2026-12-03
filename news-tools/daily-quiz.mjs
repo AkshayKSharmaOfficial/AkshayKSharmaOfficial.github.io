@@ -7,6 +7,24 @@ const pos=original.indexOf(prefix);
 if(pos<0) throw Error('Quiz data format changed');
 const data=JSON.parse(original.slice(pos+prefix.length).trim().replace(/;$/,''));
 const bank=JSON.parse(read('news-tools/question-bank.json'));
+const templatePath='quiz/ai-based-scams/index.html';
+const template=read(templatePath);
+const runnerTags=html=>Array.from(html.matchAll(/<script\b[^>]*\bsrc=["']([^"']*\/assets\/quiz\.js(?:\?[^"']*)?)["']/gi),match=>match[1]);
+const sharedRunner=runnerTags(template)[0];
+if(!/^\.\.\/\.\.\/assets\/quiz\.js\?v=[\w.-]+$/.test(sharedRunner??''))
+  throw Error('Quiz template must use the versioned shared certificate runner');
+function checkQuizPage(id, html) {
+  const scripts=runnerTags(html);
+  const dataScript='../../assets/quiz-data.js?v='+id+'-2';
+  if(!html.includes('data-quiz="'+id+'"')||scripts.length!==1||scripts[0]!==sharedRunner||
+    !html.includes('src="'+dataScript+'"'))
+    throw Error('Quiz page does not use the shared certificate flow: '+id);
+}
+for(const id of Object.keys(data.quizzes)) checkQuizPage(id,read(path.join('quiz',id,'index.html')));
+if(process.argv.includes('--audit-certificate-pages')){
+  console.log('Audited '+Object.keys(data.quizzes).length+' published certificate entry points');
+  process.exit(0);
+}
 const normalized=text=>text.normalize('NFKC').trim().replace(/\s+/g,' ').toLowerCase();
 const pair=value=>Array.isArray(value)&&value.length===2&&value.every(text=>typeof text==='string'&&text.trim());
 const published=[new Set(),new Set()];
@@ -50,9 +68,9 @@ const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&q
 const b=x=>'<span data-l="en">'+esc(x[0])+'</span><span data-l="hi" lang="hi" hidden>'+esc(x[1])+'</span>';
 const title=next.title;
 const desc=['Test your practical cyber security knowledge.','अपने व्यावहारिक साइबर सुरक्षा ज्ञान की जाँच करें।'];
-let page=read('quiz/ai-based-scams/index.html');
+let page=template;
 for(const [a,z] of [['ai-based-scams',slug],['AI-Based Scams',esc(title[0])],['AI आधारित ठगी',esc(title[1])],['Understand deepfakes and voice cloning, and how to verify what you see and hear.',esc(desc[0])],['डीपफ़ेक और आवाज़ की नक़ल को समझें, और जो देखें-सुनें उसकी पुष्टि करना सीखें।',esc(desc[1])]])page=page.replaceAll(a,z);
-if(!page.includes('data-quiz="'+slug+'"'))throw Error('Template mismatch');
+checkQuizPage(slug,page);
 const index=read(indexPath), marker='<div class="grid grid-3 quiz-grid">';
 if(index.split(marker).length!==2)throw Error('Listing marker changed');
 const card='<a class="card" href="../quiz/'+slug+'/index.html"><span class="quiz-level">'+b(['Daily Quiz','दैनिक क्विज़'])+'</span><h3>'+b(title)+'</h3><p>'+b(desc)+'</p><p class="quiz-meta">'+b(['20 questions · pass 15/20','20 प्रश्न · पास होने के लिए 15/20'])+'</p><span class="card-foot">'+b(['Start quiz','क्विज़ शुरू करें'])+'</span></a>';

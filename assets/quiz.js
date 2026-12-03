@@ -34,7 +34,7 @@
       '<ul class="quiz-points">' +
       "<li>" + b([total + " multiple-choice questions. Pass mark: " + quiz.pass + " correct answers.", total + " बहुविकल्पीय प्रश्न। पास होने के लिए " + quiz.pass + " सही उत्तर चाहिए।"]) + "</li>" +
       "<li>" + b(["Only candidates who pass receive the certificate, ready instantly and signed by the Head and Co-Head.", "सिर्फ़ पास होने वालों को सर्टिफ़िकेट मिलता है, जो तुरंत तैयार होता है और जिस पर हेड और को-हेड के हस्ताक्षर हैं।"]) + "</li>" +
-      "<li>" + b(["Your name and mobile number are saved on our server only to issue and verify your certificate. They are not shown publicly or shared.", "आपका नाम और मोबाइल नंबर सिर्फ़ आपका सर्टिफ़िकेट जारी और सत्यापित करने के लिए हमारे सर्वर पर सेव होते हैं। इन्हें सार्वजनिक रूप से दिखाया या साझा नहीं किया जाता।"]) + "</li>" +
+      "<li>" + b(["Your name and mobile number are saved when we issue a certificate. Verification shows the name, quiz, score and date. Your mobile number stays private.", "सर्टिफ़िकेट जारी करते समय आपका नाम और मोबाइल नंबर सेव होते हैं। सत्यापन में नाम, क्विज़, स्कोर और तारीख दिखते हैं। मोबाइल नंबर निजी रहता है।"]) + "</li>" +
       "<li>" + b(["You can retake the quiz as many times as you like.", "आप क्विज़ जितनी बार चाहें दोबारा दे सकते हैं।"]) + "</li>" +
       "</ul>" +
       '<form id="quiz-start" novalidate>' +
@@ -155,12 +155,12 @@
     document.getElementById("quiz-retry").addEventListener("click", function () { showIntro(); window.scrollTo(0, 0); });
     if (passed) {
       var canvas = document.getElementById("cert-canvas");
-      var attemptToken;
+      var attemptToken, registered;
       var submission = { quizId: quizId, name: name, phone: phone, answers: answers.map(function (answer) { return answer.chosen; }) };
       function prepare() {
         var status = document.getElementById("cert-status");
         status.textContent = getLang() === "hi" ? "सर्टिफ़िकेट तैयार हो रहा है…" : "Preparing your certificate…";
-        (attemptToken ? Promise.resolve(attemptToken) : requestCertificate({ action: "begin", quizId: quizId })
+        (registered ? Promise.resolve({ status: 201, body: registered }) : (attemptToken ? Promise.resolve(attemptToken) : requestCertificate({ action: "begin", quizId: quizId })
           .then(function (response) {
             if (response.status !== 200 || typeof response.body.token !== "string") throw new Error("Attempt unavailable");
             return response.body.token;
@@ -170,7 +170,7 @@
             attemptToken = token;
             submission.attempt = token;
             return requestCertificate({ action: "issue", input: submission });
-          })
+          }))
           .then(function (response) {
             if (document.getElementById("cert-canvas") !== canvas) return;
             var rec = response && response.body;
@@ -183,21 +183,30 @@
               }
               throw new Error("Certificate unavailable");
             }
-        if (document.getElementById("cert-canvas") !== canvas) return;   /* user already retook the quiz */
-        certData = { name: submission.name, quiz: quiz.title[0], score: rec.score, total: rec.total, pct: Math.round(rec.score / rec.total * 100), passMark: quiz.pass, date: new Date(rec.date), id: rec.id };
-        drawCertificate(canvas, certData);
-        canvas.hidden = false;
-        document.getElementById("cert-dl").hidden = false;
-        status.innerHTML = b(["Your certificate is registered. Anyone can check it online with its Certificate ID.", "आपका सर्टिफ़िकेट रजिस्टर हो गया है। कोई भी इसकी Certificate ID से इसे ऑनलाइन जाँच सकता है।"]);
-        document.getElementById("cert-share").hidden = false;
-        wireShare(certData.id);
-        document.getElementById("dl-png").addEventListener("click", function () {
-          canvas.toBlob(function (blob) { if (blob) save(blob, fileBase() + ".png"); }, "image/png");
-        });
-        document.getElementById("dl-pdf").addEventListener("click", function () {
-          var jpg = dataUrlToBytes(canvas.toDataURL("image/jpeg", 0.92));
-          save(new Blob([buildPdf(jpg, canvas.width, canvas.height)], { type: "application/pdf" }), fileBase() + ".pdf");
-        });
+            registered = rec;
+            return requestCertificate(rec.id).then(function (lookup) {
+              if (document.getElementById("cert-canvas") !== canvas) return;
+              var verified = lookup && lookup.body;
+              if (lookup.status !== 200 || !verified || verified.valid !== true ||
+                  verified.id !== rec.id || verified.score !== rec.score || verified.total !== rec.total ||
+                  Date.parse(verified.date) !== Date.parse(rec.date)) {
+                throw new Error("Certificate lookup has not confirmed registration");
+              }
+              certData = { name: submission.name, quiz: quiz.title[0], score: rec.score, total: rec.total, pct: Math.round(rec.score / rec.total * 100), passMark: quiz.pass, date: new Date(rec.date), id: rec.id };
+              drawCertificate(canvas, certData);
+              canvas.hidden = false;
+              document.getElementById("cert-dl").hidden = false;
+              status.innerHTML = b(["Your certificate is registered. Anyone can check it online with its Certificate ID.", "आपका सर्टिफ़िकेट रजिस्टर हो गया है। कोई भी इसकी Certificate ID से इसे ऑनलाइन जाँच सकता है।"]);
+              document.getElementById("cert-share").hidden = false;
+              wireShare(certData.id);
+              document.getElementById("dl-png").addEventListener("click", function () {
+                canvas.toBlob(function (blob) { if (blob) save(blob, fileBase() + ".png"); }, "image/png");
+              });
+              document.getElementById("dl-pdf").addEventListener("click", function () {
+                var jpg = dataUrlToBytes(canvas.toDataURL("image/jpeg", 0.92));
+                save(new Blob([buildPdf(jpg, canvas.width, canvas.height)], { type: "application/pdf" }), fileBase() + ".pdf");
+              });
+            });
           })
           .catch(function () {
             if (document.getElementById("cert-canvas") !== canvas) return;
@@ -216,7 +225,7 @@
 
   function requestCertificate(payload) {
     return fetch("https://script.google.com/macros/s/AKfycbyVuyo9txOmlOoCPPnzcM3I1gVoQXplDb7xulTIih4G-QG8GI1j_FiaoE5anJzrQBFFXQ/exec", {
-      method: "POST", body: JSON.stringify(payload), credentials: "omit",
+      method: "POST", body: typeof payload === "string" ? payload : JSON.stringify(payload), credentials: "omit",
       referrerPolicy: "no-referrer", cache: "no-store"
     }).then(function (response) {
       if (!response.ok || !/^application\/json\b/i.test(response.headers.get("content-type") || "")) {
@@ -252,13 +261,6 @@
     });
   }
 
-  function makeId() {
-    var d = new Date();
-    var ymd = d.getFullYear() + ("0" + (d.getMonth() + 1)).slice(-2) + ("0" + d.getDate()).slice(-2);
-    var rnd = ""; var chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-    for (var i = 0; i < 6; i++) rnd += chars.charAt(Math.floor(Math.random() * chars.length));
-    return "AKS-" + ymd + "-" + rnd;
-  }
   function fileBase() { return "certificate-" + (root.getAttribute("data-quiz")) + "-" + (name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "participant"); }
   function save(blob, filename) {
     var url = URL.createObjectURL(blob);
