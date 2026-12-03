@@ -63,7 +63,7 @@
           out.innerHTML = '<div class="quiz-card verify-result"><div class="notice ok"><p><strong>' + b(["Genuine certificate", "असली सर्टिफ़िकेट"]) + "</strong><br>" +
             b(["This certificate was issued by this website.", "यह सर्टिफ़िकेट इसी वेबसाइट द्वारा जारी किया गया है।"]) + "</p></div><dl>" +
             "<dt>" + b(["Name", "नाम"]) + "</dt><dd>" + esc(j.name) + "</dd>" +
-            "<dt>" + b(["Quiz", "क्विज़"]) + "</dt><dd>" + esc(hi && j.quizHi ? j.quizHi : j.quiz) + "</dd>" +
+            "<dt>" + b(["Quiz", "क्विज़"]) + "</dt><dd>" + esc(String(hi && j.quizHi ? j.quizHi : j.quiz).replace(/ - \d{4}-\d{2}-\d{2}$/, "")) + "</dd>" +
             "<dt>" + b(["Score", "स्कोर"]) + "</dt><dd>" + esc(j.score) + (j.total ? " / " + esc(j.total) + " (" + esc(j.pct) + "%)" : "") + "</dd>" +
             "<dt>" + b(["Date", "तारीख"]) + "</dt><dd>" + esc(fmtDate(j.date)) + "</dd>" +
             "<dt>" + b(["Certificate ID", "Certificate ID"]) + "</dt><dd>" + esc(j.id) + "</dd></dl>" +

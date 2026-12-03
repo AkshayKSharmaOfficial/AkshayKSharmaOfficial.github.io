@@ -1,12 +1,17 @@
-/* Quiz runner + certificate generator. The quiz runs in the browser; after a pass, name/mobile/score are sent to /api/certificate so the certificate can be verified.
-   Data comes from assets/quiz-data.js (generated from content/quizzes.mjs). */
+/* Quiz runner and certificate renderer. The server grades submitted answers and registers every downloadable certificate. */
 (function () {
   "use strict";
   var root = document.getElementById("quiz-root");
   var DATA = window.AKS_QUIZ;
   if (!root || !DATA) return;
-  var quiz = DATA.quizzes[root.getAttribute("data-quiz")];
+  var quizId = root.getAttribute("data-quiz");
+  var quiz = DATA.quizzes[quizId];
   if (!quiz) return;
+  if (/^daily-\d{4}-\d{2}-\d{2}$/.test(quizId)) {
+    quiz = Object.assign({}, quiz, { title: quiz.title.map(function (title) {
+      return title.replace(/ - \d{4}-\d{2}-\d{2}$/, "");
+    }) });
+  }
   var SIG = window.AKS_SIGNATURES || {};
 
   function getLang() { try { return localStorage.getItem("aks-lang") || "en"; } catch (e) { return "en"; } }
@@ -129,7 +134,7 @@
     var html = '<div class="quiz-card quiz-result ' + (passed ? "is-pass" : "is-fail") + '">' +
       '<p class="quiz-score">' + score + " / " + total + " <span>(" + pct + "%)</span></p>" +
       "<h2 tabindex=\"-1\" id=\"quiz-res-h\">" + (passed ? b(["Congratulations, " + name + "! You passed.", "बधाई हो, " + name + "! आप पास हो गए।"]) : b(["You did not reach the pass mark this time.", "इस बार आप पास अंक तक नहीं पहुँच पाए।"])) + "</h2>" +
-      "<p>" + (passed ? b(["Your certificate is ready below.", "आपका सर्टिफ़िकेट नीचे तैयार है।"]) : b(["You need " + quiz.pass + " correct answers to pass. Review the answers and try again.", "पास होने के लिए " + quiz.pass + " सही उत्तर चाहिए। उत्तर देखें और दोबारा कोशिश करें।"])) + "</p>" +
+      "<p>" + (passed ? b(["Your certificate will be available after server verification.", "सर्वर की जाँच के बाद आपका सर्टिफ़िकेट उपलब्ध होगा।"]) : b(["You need " + quiz.pass + " correct answers to pass. Review the answers and try again.", "पास होने के लिए " + quiz.pass + " सही उत्तर चाहिए। उत्तर देखें और दोबारा कोशिश करें।"])) + "</p>" +
       '<div class="quiz-actions">' +
       '<button type="button" class="btn ' + (passed ? "btn-outline" : "btn-primary") + '" id="quiz-retry">' + b(["Retake quiz", "क्विज़ दोबारा दें"]) + "</button>" +
       '<a class="btn btn-outline" href="/quiz/">' + b(["All quizzes", "सभी क्विज़"]) + "</a></div></div>" +
@@ -150,17 +155,42 @@
     document.getElementById("quiz-retry").addEventListener("click", function () { showIntro(); window.scrollTo(0, 0); });
     if (passed) {
       var canvas = document.getElementById("cert-canvas");
-      register().then(function (rec) {
+      var attemptToken;
+      var submission = { quizId: quizId, name: name, phone: phone, answers: answers.map(function (answer) { return answer.chosen; }) };
+      function prepare() {
+        var status = document.getElementById("cert-status");
+        status.textContent = getLang() === "hi" ? "सर्टिफ़िकेट तैयार हो रहा है…" : "Preparing your certificate…";
+        (attemptToken ? Promise.resolve(attemptToken) : requestCertificate({ action: "begin", quizId: quizId })
+          .then(function (response) {
+            if (response.status !== 200 || typeof response.body.token !== "string") throw new Error("Attempt unavailable");
+            return response.body.token;
+          }))
+          .then(function (token) {
+            if (document.getElementById("cert-canvas") !== canvas) return null;
+            attemptToken = token;
+            submission.attempt = token;
+            return requestCertificate({ action: "issue", input: submission });
+          })
+          .then(function (response) {
+            if (document.getElementById("cert-canvas") !== canvas) return;
+            var rec = response && response.body;
+            if (!rec || response.status !== 201 || !/^AKS-\d{8}-[0-9A-F]{24}$/.test(rec.id) ||
+                !Number.isFinite(Date.parse(rec.date)) || rec.total !== total ||
+                !Number.isInteger(rec.score) || rec.score < quiz.pass || rec.score > total) {
+              if (response && response.status === 422) {
+                status.innerHTML = b(["The server did not confirm a passing score. Retake the quiz to try again.", "सर्वर ने पास होने की पुष्टि नहीं की। फिर से क्विज़ दें।"]);
+                return;
+              }
+              throw new Error("Certificate unavailable");
+            }
         if (document.getElementById("cert-canvas") !== canvas) return;   /* user already retook the quiz */
-        certData = { name: name, quiz: quiz.title[0], score: score, total: total, pct: pct, passMark: quiz.pass, date: rec ? new Date(rec.date) : new Date(), id: rec ? rec.id : makeId() };
+        certData = { name: submission.name, quiz: quiz.title[0], score: rec.score, total: rec.total, pct: Math.round(rec.score / rec.total * 100), passMark: quiz.pass, date: new Date(rec.date), id: rec.id };
         drawCertificate(canvas, certData);
         canvas.hidden = false;
         document.getElementById("cert-dl").hidden = false;
-        document.getElementById("cert-status").innerHTML = rec
-          ? b(["Your certificate is registered. Anyone can check it online with its Certificate ID.", "आपका सर्टिफ़िकेट रजिस्टर हो गया है। कोई भी इसकी Certificate ID से इसे ऑनलाइन जाँच सकता है।"])
-          : b(["We could not reach the server, so this certificate is not registered and cannot be verified online. You can still download it.", "सर्वर से संपर्क नहीं हो पाया, इसलिए यह सर्टिफ़िकेट रजिस्टर नहीं हुआ और ऑनलाइन सत्यापित नहीं हो सकता। आप इसे फिर भी डाउनलोड कर सकते हैं।"]);
+        status.innerHTML = b(["Your certificate is registered. Anyone can check it online with its Certificate ID.", "आपका सर्टिफ़िकेट रजिस्टर हो गया है। कोई भी इसकी Certificate ID से इसे ऑनलाइन जाँच सकता है।"]);
         document.getElementById("cert-share").hidden = false;
-        wireShare(rec ? certData.id : null);
+        wireShare(certData.id);
         document.getElementById("dl-png").addEventListener("click", function () {
           canvas.toBlob(function (blob) { if (blob) save(blob, fileBase() + ".png"); }, "image/png");
         });
@@ -168,38 +198,33 @@
           var jpg = dataUrlToBytes(canvas.toDataURL("image/jpeg", 0.92));
           save(new Blob([buildPdf(jpg, canvas.width, canvas.height)], { type: "application/pdf" }), fileBase() + ".pdf");
         });
-      });
+          })
+          .catch(function () {
+            if (document.getElementById("cert-canvas") !== canvas) return;
+            status.innerHTML = b(["Certificate registration is unavailable. Try again before downloading.", "सर्टिफ़िकेट रजिस्ट्रेशन उपलब्ध नहीं है। डाउनलोड करने से पहले फिर कोशिश करें।"]) + " ";
+            var retry = document.createElement("button");
+            retry.type = "button";
+            retry.className = "btn btn-outline";
+            retry.innerHTML = b(["Retry registration", "रजिस्ट्रेशन फिर करें"]);
+            retry.addEventListener("click", prepare);
+            status.appendChild(retry);
+          });
+      }
+      prepare();
     }
   }
 
-  /* ---------- save the result on the server (returns {id,date} or null if the server is unreachable) ---------- */
-  function register() {
-  var url = "https://script.google.com/macros/s/AKfycbwDiO4csGSpxUXkq8ZA7QsM4PhTFPtbCgWyC7464s5Ou84uWz10FGlZuAj-V1eAf4n9mg/exec";
-
-  return fetch(url, {
-    method: "POST",
-    headers: {
-      "Content-Type": "text/plain;charset=utf-8"
-    },
-    body: JSON.stringify({
-      name: name,
-      mobile: phone,
-      quizName: quiz.title[0],
-      score: score
-    })
-  })
-  .then(function (r) {
-    return r.json();
-  })
-  .then(function (j) {
-    return j && j.status === "success" &&
-      /^AKS-\d{8}-[A-Z0-9]{6}$/.test(j.id) &&
-      !isNaN(new Date(j.date)) ? j : null;
-  })
-  .catch(function () {
-    return null;
-  });
-}
+  function requestCertificate(payload) {
+    return fetch("https://script.google.com/macros/s/AKfycbyVuyo9txOmlOoCPPnzcM3I1gVoQXplDb7xulTIih4G-QG8GI1j_FiaoE5anJzrQBFFXQ/exec", {
+      method: "POST", body: JSON.stringify(payload), credentials: "omit",
+      referrerPolicy: "no-referrer", cache: "no-store"
+    }).then(function (response) {
+      if (!response.ok || !/^application\/json\b/i.test(response.headers.get("content-type") || "")) {
+        throw new Error("Unexpected certificate response");
+      }
+      return response.json();
+    });
+  }
 
   /* ---------- WhatsApp / LinkedIn / copy link ---------- */
   function wireShare(verifiedId) {

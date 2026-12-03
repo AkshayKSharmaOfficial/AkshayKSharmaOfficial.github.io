@@ -48,7 +48,7 @@ const next=bank.quizzes.find(quiz=>quiz.questions.every(({q})=>
 if(!next){console.log('No unused quiz available');process.exit(0);}
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const b=x=>'<span data-l="en">'+esc(x[0])+'</span><span data-l="hi" lang="hi" hidden>'+esc(x[1])+'</span>';
-const title=[next.title[0]+' - '+date,next.title[1]+' - '+date];
+const title=next.title;
 const desc=['Test your practical cyber security knowledge.','अपने व्यावहारिक साइबर सुरक्षा ज्ञान की जाँच करें।'];
 let page=read('quiz/ai-based-scams/index.html');
 for(const [a,z] of [['ai-based-scams',slug],['AI-Based Scams',esc(title[0])],['AI आधारित ठगी',esc(title[1])],['Understand deepfakes and voice cloning, and how to verify what you see and hear.',esc(desc[0])],['डीपफ़ेक और आवाज़ की नक़ल को समझें, और जो देखें-सुनें उसकी पुष्टि करना सीखें।',esc(desc[1])]])page=page.replaceAll(a,z);
