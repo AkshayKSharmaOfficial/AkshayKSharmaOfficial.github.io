@@ -1,7 +1,7 @@
 name: Test certificate verification
 on:
   push:
-    branches: [certificate-verification-test]
+    branches: [certificate-verification-test, apps-script-certificate-staging]
 permissions:
   contents: read
 jobs:
