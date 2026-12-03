@@ -174,7 +174,7 @@
           .then(function (response) {
             if (document.getElementById("cert-canvas") !== canvas) return;
             var rec = response && response.body;
-            if (!rec || response.status !== 201 || !/^AKS-\d{8}-[0-9A-F]{24}$/.test(rec.id) ||
+            if (!rec || response.status !== 201 || !/^AKS-\d{8}-(?:[0-9A-F]{8}|[0-9A-F]{24})$/.test(rec.id) ||
                 !Number.isFinite(Date.parse(rec.date)) || rec.total !== total ||
                 !Number.isInteger(rec.score) || rec.score < quiz.pass || rec.score > total) {
               if (response && response.status === 422) {
@@ -391,7 +391,7 @@
       ctx.restore();
 
       /* meta */
-      var ds = d.date.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+      var ds = d.date.toLocaleDateString("en-GB", { timeZone: "Asia/Kolkata", day: "numeric", month: "long", year: "numeric" });
       ctx.fillStyle = GREY; ctx.font = "22px " + SANS;
       ctx.textAlign = "left"; ctx.fillText("Date: " + ds, 150, 1118);
       ctx.textAlign = "right"; ctx.fillText("Certificate ID: " + d.id, W - 150, 1118);

@@ -11,7 +11,7 @@
     var l = getLang();
     return '<span data-l="en"' + (l === "en" ? "" : " hidden") + ">" + esc(pair[0]) + '</span><span data-l="hi" lang="hi"' + (l === "hi" ? "" : " hidden") + ">" + esc(pair[1]) + "</span>";
   }
-  var ID_RE = /^AKS-\d{8}-(?:[A-Z0-9]{6}|[0-9A-F]{24})$/;
+  var ID_RE = /^AKS-\d{8}-(?:[A-Z0-9]{6}|[0-9A-F]{8}|[0-9A-F]{24})$/;
   var activeCheck = 0;
 
   root.innerHTML =
@@ -29,7 +29,7 @@
   function fmtDate(iso) {
     var d = new Date(iso);
     if (isNaN(d)) return "";
-    return d.toLocaleDateString(getLang() === "hi" ? "hi-IN" : "en-GB", { day: "numeric", month: "long", year: "numeric" });
+    return d.toLocaleDateString(getLang() === "hi" ? "hi-IN" : "en-GB", { timeZone: "Asia/Kolkata", day: "numeric", month: "long", year: "numeric" });
   }
 
   function check(raw) {
