@@ -32,7 +32,7 @@
       '<h2>' + b(["Before you start", "शुरू करने से पहले"]) + "</h2>" +
       '<ul class="quiz-points">' +
       "<li>" + b([total + " multiple-choice questions. Pass mark: " + quiz.pass + " correct answers.", total + " बहुविकल्पीय प्रश्न। पास होने के लिए " + quiz.pass + " सही उत्तर चाहिए।"]) + "</li>" +
-      "<li>" + b(["Only candidates who pass receive the certificate, ready instantly and signed by the Head and Co-Head.", "सिर्फ़ पास होने वालों को सर्टिफ़िकेट मिलता है, जो तुरंत तैयार होता है और जिस पर हेड और को-हेड के हस्ताक्षर हैं।"]) + "</li>" +
+      "<li>" + b(["Only candidates who pass receive the CyberBharat certificate signed by Akshay Kumar Sharma.", "सिर्फ़ पास होने वालों को अक्षय कुमार शर्मा के हस्ताक्षर वाला CyberBharat सर्टिफ़िकेट मिलता है।"]) + "</li>" +
       "<li>" + b(["Your name and mobile number are saved when we issue a certificate. Verification shows the name, quiz, score and date. Your mobile number stays private.", "सर्टिफ़िकेट जारी करते समय आपका नाम और मोबाइल नंबर सेव होते हैं। सत्यापन में नाम, क्विज़, स्कोर और तारीख दिखते हैं। मोबाइल नंबर निजी रहता है।"]) + "</li>" +
       "<li>" + b(["You can retake the quiz as many times as you like.", "आप क्विज़ जितनी बार चाहें दोबारा दे सकते हैं।"]) + "</li>" +
       "</ul>" +

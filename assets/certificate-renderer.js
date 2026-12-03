@@ -47,7 +47,6 @@
     }
     var images = await Promise.all([
       loadImage(new URL("cyberbharat-template.webp", assetBase).href),
-      loadImage(new URL("cyberbharat-logo.webp", assetBase).href),
       loadImage(signature)
     ]);
     if (document.fonts) await document.fonts.ready;
@@ -55,8 +54,7 @@
     ctx.save();
     ctx.scale(canvas.width / 1492, canvas.height / 1054);
     ctx.drawImage(images[0], 0, 0, 1492, 1054);
-    ctx.drawImage(images[1], 438, 20, 157, 170);
-    var sig = images[2], sigScale = Math.min(244 / sig.naturalWidth, 90 / sig.naturalHeight);
+    var sig = images[1], sigScale = Math.min(244 / sig.naturalWidth, 90 / sig.naturalHeight);
     var sw = sig.naturalWidth * sigScale, sh = sig.naturalHeight * sigScale;
     ctx.drawImage(sig, 366 - sw / 2, 706 - sh / 2, sw, sh);
     label(ctx, data.name, 746, 465, 1000, 84, "italic bold SIZE Georgia, serif", navy);
