@@ -1,0 +1,26 @@
+name: Quiz publisher authentication check
+on:
+  push:
+    branches: [daily-quiz-publisher-auth-check]
+permissions:
+  contents: read
+jobs:
+  authenticate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Mint a short-lived token scoped to this repository
+        id: publisher
+        uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1
+        with:
+          client-id: ${{ vars.DAILY_QUIZ_APP_CLIENT_ID }}
+          private-key: ${{ secrets.DAILY_QUIZ_APP_PRIVATE_KEY }}
+          permission-contents: write
+      - name: Verify the repository scope
+        env:
+          GH_TOKEN: ${{ steps.publisher.outputs.token }}
+        run: |
+          set -eu
+          scope=$(gh api installation/repositories --jq '[.repositories[].full_name] | join(",")')
+          test "$scope" = "$GITHUB_REPOSITORY"
+          echo "App authenticated for the single expected repository."
