@@ -76,20 +76,22 @@ test('daily publishing preserves old quizzes, follows bank order and is idempote
     assert.doesNotMatch(result.root.innerHTML, /id="cert-canvas"/);
     assert.equal(result.requests.length, 0);
   });
-  await t.test('15/20 submits the Apps Script payload and displays the registered certificate', async () => {
+  await t.test('15/20 submits selected answers to the certificate backend and displays the registered certificate', async () => {
     const result = await play(data, id, 15);
     assert.match(result.root.innerHTML, /is-pass/);
     assert.equal(result.requests.length, 1);
     const [{ url, options }] = result.requests;
-    assert.match(url, /^https:\/\/script\.google\.com\/macros\/s\/[^/]+\/exec$/);
+    assert.equal(url, "/api/certificate");
     assert.equal(options.method, 'POST');
-    assert.equal(options.headers['Content-Type'], 'text/plain;charset=utf-8');
+    assert.equal(options.headers['Content-Type'], 'application/json');
     assert.deepEqual(JSON.parse(options.body), {
-      name: 'Quiz Test', mobile: '6000000000', quizName: quiz.title[0], score: 15
+      quizId: id, name: 'Quiz Test', phone: '6000000000',
+      answers: quiz.questions.map((question, index) => index < 15 ? question.a : (question.a + 1) % 4),
+      attemptId: '46553c85-121b-412f-84a3-7baddfd6f534'
     });
     assert.match(result.elements.get('cert-status').innerHTML, /certificate is registered/);
     assert.equal(result.elements.get('cert-canvas').hidden, false);
-    assert.ok(result.labels.includes('Certificate ID: AKS-20990101-ABC234'));
+    assert.ok(result.labels.includes('Certificate ID: AKS-20990101-0123456789ABCDEF12345678'));
     assert.ok(result.labels.includes('Score: 15 / 20 (75%)   ·   Pass mark: 15 / 20'));
     result.elements.get('dl-png').handlers.click();
     result.elements.get('dl-pdf').handlers.click();
@@ -103,11 +105,11 @@ test('daily publishing preserves old quizzes, follows bank order and is idempote
     assert.match(body, /\/Count 1/);
     assert.ok(body.trimEnd().endsWith('%%EOF'));
   });
-  await t.test('an Apps Script failure still displays the downloadable certificate', async () => {
+  await t.test('an unavailable backend cannot issue a downloadable certificate', async () => {
     const result = await play(data, id, 15, false);
     assert.equal(result.requests.length, 1);
-    assert.match(result.elements.get('cert-status').innerHTML, /not registered/);
-    assert.equal(result.elements.get('cert-dl').hidden, false);
+    assert.match(result.elements.get('cert-status').innerHTML, /could not be issued/);
+    assert.equal(result.elements.has('dl-png'), false);
   });
 });
 
@@ -159,7 +161,7 @@ async function play(data, id, score, registered = true) {
     toDataURL() { return 'data:image/jpeg;base64,/9j/2Q=='; }
   });
   vm.runInNewContext(runner, {
-    window: { AKS_QUIZ: data }, document, Blob, TextEncoder, atob,
+    window: { AKS_QUIZ: data, crypto: { randomUUID: () => "46553c85-121b-412f-84a3-7baddfd6f534" } }, document, Blob, TextEncoder, atob, AbortSignal,
     setTimeout(callback) { callback(); },
     URL: {
       createObjectURL(blob) {
@@ -173,7 +175,7 @@ async function play(data, id, score, registered = true) {
     fetch: async (url, options) => {
       requests.push({ url, options });
       if (!registered) throw new Error('Mock connection failure');
-      return { json: async () => ({ status: 'success', id: 'AKS-20990101-ABC234', date: '2099-01-01' }) };
+      return { ok: true, json: async () => ({ id: 'AKS-20990101-0123456789ABCDEF12345678', date: '2099-01-01', score, total: 20 }) };
     }
   });
   nodes.get('quiz-name').value = 'Quiz Test';

@@ -11,11 +11,13 @@ import { fileURLToPath } from "node:url";
 import { SOURCES } from "./sources.mjs";
 import { runAndStore, withLock } from "./job.mjs";
 import { createCertApi } from "./certs.mjs";
+import { configureSheetCertificateApi } from "./sheet-certificate-api.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const arg = (n, d) => { const i = process.argv.indexOf(n); return i > -1 ? process.argv[i + 1] : d; };
 const siteDir = path.resolve(arg("--site", path.join(here, "..")));
 try { process.loadEnvFile(path.join(siteDir, ".env")); } catch { /* .env is optional */ }
+const sheetCertApi = configureSheetCertificateApi(siteDir, process.env);
 const certApi = createCertApi({ siteDir, dataFile: path.join(siteDir, "data", "certificates.json") });
 const port = Number(arg("--port", process.env.PORT || 8080));
 const host = process.env.HOST || "127.0.0.1";                       // use HOST=0.0.0.0 on a real server
@@ -60,10 +62,11 @@ async function newsApi(p, req, res) {
 
 const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".json": "application/json; charset=utf-8", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp", ".pdf": "application/pdf", ".xml": "application/xml", ".txt": "text/plain; charset=utf-8", ".ico": "image/x-icon" };
 
-const server = http.createServer(async (req, res) => {
+const server = http.createServer({ requestTimeout: 15_000, headersTimeout: 10_000, maxHeaderSize: 8192 }, async (req, res) => {
   try {
     const u = new URL(req.url, "http://x");
     if (u.pathname === "/api/news" || u.pathname === "/api/health") { await newsApi(u.pathname, req, res); return; }
+    if (await sheetCertApi(req, res, u)) return;
     if (await certApi(req, res, u)) return;
     if (req.method !== "GET" && req.method !== "HEAD") { res.writeHead(405).end(); return; }
     let p = decodeURIComponent(u.pathname);

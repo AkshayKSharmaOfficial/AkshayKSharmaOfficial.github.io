@@ -19,7 +19,7 @@
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 
   var total = quiz.questions.length;
-  var order, idx, score, answers, name, phone;
+  var order, idx, score, answers, name, phone, attemptId;
 
   /* ---------- views ---------- */
   function showIntro() {
@@ -29,7 +29,7 @@
       '<ul class="quiz-points">' +
       "<li>" + b([total + " multiple-choice questions. Pass mark: " + quiz.pass + " correct answers.", total + " बहुविकल्पीय प्रश्न। पास होने के लिए " + quiz.pass + " सही उत्तर चाहिए।"]) + "</li>" +
       "<li>" + b(["Only candidates who pass receive the certificate, ready instantly and signed by the Head and Co-Head.", "सिर्फ़ पास होने वालों को सर्टिफ़िकेट मिलता है, जो तुरंत तैयार होता है और जिस पर हेड और को-हेड के हस्ताक्षर हैं।"]) + "</li>" +
-      "<li>" + b(["Your name and mobile number are saved on our server only to issue and verify your certificate. They are not shown publicly or shared.", "आपका नाम और मोबाइल नंबर सिर्फ़ आपका सर्टिफ़िकेट जारी और सत्यापित करने के लिए हमारे सर्वर पर सेव होते हैं। इन्हें सार्वजनिक रूप से दिखाया या साझा नहीं किया जाता।"]) + "</li>" +
+      "<li>" + b(["Your name, quiz, score, and issue date are visible to anyone with your Certificate ID. Your mobile number is kept private.", "आपका Certificate ID रखने वाले व्यक्ति को आपका नाम, क्विज़, स्कोर और जारी करने की तारीख दिखती है। आपका मोबाइल नंबर निजी रहता है।"]) + "</li>" +
       "<li>" + b(["You can retake the quiz as many times as you like.", "आप क्विज़ जितनी बार चाहें दोबारा दे सकते हैं।"]) + "</li>" +
       "</ul>" +
       '<form id="quiz-start" novalidate>' +
@@ -61,7 +61,7 @@
   }
 
   function start() {
-    idx = 0; score = 0; answers = [];
+    idx = 0; score = 0; answers = []; attemptId = window.crypto?.randomUUID?.();
     order = quiz.questions.map(function (q) { return shuffle([0, 1, 2, 3]); });
     showQuestion();
   }
@@ -129,7 +129,7 @@
     var html = '<div class="quiz-card quiz-result ' + (passed ? "is-pass" : "is-fail") + '">' +
       '<p class="quiz-score">' + score + " / " + total + " <span>(" + pct + "%)</span></p>" +
       "<h2 tabindex=\"-1\" id=\"quiz-res-h\">" + (passed ? b(["Congratulations, " + name + "! You passed.", "बधाई हो, " + name + "! आप पास हो गए।"]) : b(["You did not reach the pass mark this time.", "इस बार आप पास अंक तक नहीं पहुँच पाए।"])) + "</h2>" +
-      "<p>" + (passed ? b(["Your certificate is ready below.", "आपका सर्टिफ़िकेट नीचे तैयार है।"]) : b(["You need " + quiz.pass + " correct answers to pass. Review the answers and try again.", "पास होने के लिए " + quiz.pass + " सही उत्तर चाहिए। उत्तर देखें और दोबारा कोशिश करें।"])) + "</p>" +
+      "<p>" + (passed ? b(["We’ll check your answers before issuing your certificate.", "सर्टिफ़िकेट जारी करने से पहले हम आपके जवाब जाँचेंगे।"]) : b(["You need " + quiz.pass + " correct answers to pass. Review the answers and try again.", "पास होने के लिए " + quiz.pass + " सही उत्तर चाहिए। उत्तर देखें और दोबारा कोशिश करें।"])) + "</p>" +
       '<div class="quiz-actions">' +
       '<button type="button" class="btn ' + (passed ? "btn-outline" : "btn-primary") + '" id="quiz-retry">' + b(["Retake quiz", "क्विज़ दोबारा दें"]) + "</button>" +
       '<a class="btn btn-outline" href="/quiz/">' + b(["All quizzes", "सभी क्विज़"]) + "</a></div></div>" +
@@ -152,15 +152,17 @@
       var canvas = document.getElementById("cert-canvas");
       register().then(function (rec) {
         if (document.getElementById("cert-canvas") !== canvas) return;   /* user already retook the quiz */
-        certData = { name: name, quiz: quiz.title[0], score: score, total: total, pct: pct, passMark: quiz.pass, date: rec ? new Date(rec.date) : new Date(), id: rec ? rec.id : makeId() };
+        if (!rec) {
+          document.getElementById("cert-status").innerHTML = b(["Your certificate could not be issued. Please try the quiz again later.", "सर्टिफ़िकेट जारी नहीं हो सका। कृपया बाद में फिर क्विज़ दें।"]);
+          return;
+        }
+        certData = { name: name, quiz: quiz.title[0], score: rec.score, total: rec.total, pct: Math.round(rec.score / rec.total * 100), passMark: quiz.pass, date: new Date(rec.date), id: rec.id };
         drawCertificate(canvas, certData);
         canvas.hidden = false;
         document.getElementById("cert-dl").hidden = false;
-        document.getElementById("cert-status").innerHTML = rec
-          ? b(["Your certificate is registered. Anyone can check it online with its Certificate ID.", "आपका सर्टिफ़िकेट रजिस्टर हो गया है। कोई भी इसकी Certificate ID से इसे ऑनलाइन जाँच सकता है।"])
-          : b(["We could not reach the server, so this certificate is not registered and cannot be verified online. You can still download it.", "सर्वर से संपर्क नहीं हो पाया, इसलिए यह सर्टिफ़िकेट रजिस्टर नहीं हुआ और ऑनलाइन सत्यापित नहीं हो सकता। आप इसे फिर भी डाउनलोड कर सकते हैं।"]);
+        document.getElementById("cert-status").innerHTML = b(["Your certificate is registered. Anyone can check it online with its Certificate ID.", "आपका सर्टिफ़िकेट रजिस्टर हो गया है। कोई भी इसकी Certificate ID से इसे ऑनलाइन जाँच सकता है।"]);
         document.getElementById("cert-share").hidden = false;
-        wireShare(rec ? certData.id : null);
+        wireShare(certData.id);
         document.getElementById("dl-png").addEventListener("click", function () {
           canvas.toBlob(function (blob) { if (blob) save(blob, fileBase() + ".png"); }, "image/png");
         });
@@ -173,33 +175,31 @@
   }
 
   /* ---------- save the result on the server (returns {id,date} or null if the server is unreachable) ---------- */
-  function register() {
-  var url = "https://script.google.com/macros/s/AKfycbwDiO4csGSpxUXkq8ZA7QsM4PhTFPtbCgWyC7464s5Ou84uWz10FGlZuAj-V1eAf4n9mg/exec";
-
-  return fetch(url, {
-    method: "POST",
-    headers: {
-      "Content-Type": "text/plain;charset=utf-8"
-    },
-    body: JSON.stringify({
-      name: name,
-      mobile: phone,
-      quizName: quiz.title[0],
-      score: score
-    })
-  })
-  .then(function (r) {
-    return r.json();
-  })
-  .then(function (j) {
-    return j && j.status === "success" &&
-      /^AKS-\d{8}-[A-Z0-9]{6}$/.test(j.id) &&
-      !isNaN(new Date(j.date)) ? j : null;
-  })
-  .catch(function () {
-    return null;
-  });
-}
+  async function register() {
+    if (!attemptId) return null;
+    try {
+      var response = await fetch("/api/certificate", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          quizId: root.getAttribute("data-quiz"),
+          name: name,
+          phone: phone,
+          answers: answers.map(function (answer) { return answer.chosen; }),
+          attemptId: attemptId
+        }),
+        signal: AbortSignal.timeout(25000)
+      });
+      if (!response.ok) return null;
+      var record = await response.json();
+      return record && /^AKS-\d{8}-[0-9A-F]{24}$/.test(record.id) &&
+        typeof record.date === "string" && !isNaN(new Date(record.date)) &&
+        record.total === total && Number.isInteger(record.score) &&
+        record.score >= quiz.pass && record.score <= total ? record : null;
+    } catch {
+      return null;
+    }
+  }
 
   /* ---------- WhatsApp / LinkedIn / copy link ---------- */
   function wireShare(verifiedId) {
@@ -227,13 +227,6 @@
     });
   }
 
-  function makeId() {
-    var d = new Date();
-    var ymd = d.getFullYear() + ("0" + (d.getMonth() + 1)).slice(-2) + ("0" + d.getDate()).slice(-2);
-    var rnd = ""; var chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-    for (var i = 0; i < 6; i++) rnd += chars.charAt(Math.floor(Math.random() * chars.length));
-    return "AKS-" + ymd + "-" + rnd;
-  }
   function fileBase() { return "certificate-" + (root.getAttribute("data-quiz")) + "-" + (name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "participant"); }
   function save(blob, filename) {
     var url = URL.createObjectURL(blob);
