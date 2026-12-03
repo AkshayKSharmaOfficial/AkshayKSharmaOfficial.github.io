@@ -1,0 +1,58 @@
+name: Daily cyber quiz
+on:
+  schedule:
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: daily-cyber-quiz
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate and generate
+        run: |
+          node --check news-tools/daily-quiz.mjs
+          node news-tools/daily-quiz.mjs --dry-run
+          node news-tools/daily-quiz.mjs
+      - name: Stage only quiz additions
+        id: stage
+        run: |
+          git add assets/quiz-data.js quiz/index.html
+          shopt -s nullglob
+          for quiz in quiz/daily-*/index.html; do
+            git add -- "$quiz"
+          done
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Get short-lived quiz publishing credential
+        id: publisher
+        if: github.ref == 'refs/heads/main' && vars.DAILY_QUIZ_PUBLISH_ENABLED == 'true' && steps.stage.outputs.changed == 'true'
+        uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3.2.0
+        with:
+          client-id: ${{ vars.DAILY_QUIZ_APP_CLIENT_ID }}
+          private-key: ${{ secrets.DAILY_QUIZ_APP_PRIVATE_KEY }}
+          permission-contents: write
+      - name: Publish by pushing as the quiz app
+        if: steps.publisher.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ steps.publisher.outputs.token }}
+        run: |
+          gh auth setup-git --hostname github.com
+          git config user.name "daily-quiz-bot"
+          git config user.email "daily-quiz-bot@users.noreply.github.com"
+          git commit -m "Add daily cyber awareness quiz"
+          git pull --rebase origin main
+          git push origin HEAD:main
