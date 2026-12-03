@@ -15774,6 +15774,615 @@
         }
       ],
       "pass": 15
+    },
+    {
+      "title": [
+        "Home Wi-Fi and Camera Security",
+        "घर के Wi-Fi और कैमरे की सुरक्षा"
+      ],
+      "questions": [
+        {
+          "q": [
+            "All your devices support WPA3. Which of these personal Wi-Fi modes does the FTC recommend as the strongest available choice?",
+            "सभी डिवाइस WPA3 सपोर्ट करते हैं। इनमें से किस घरेलू Wi-Fi मोड को FTC सबसे मज़बूत विकल्प बताती है?"
+          ],
+          "o": [
+            [
+              "WPA3 Personal",
+              "WPA3 Personal सुरक्षा"
+            ],
+            [
+              "WPA2 Personal",
+              "WPA2 Personal सुरक्षा"
+            ],
+            [
+              "WEP",
+              "WEP सुरक्षा"
+            ],
+            [
+              "Original WPA",
+              "पुरानी WPA सुरक्षा"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "WPA3 Personal is newer than WPA2 Personal and is preferred when your equipment supports it.",
+            "WPA3 Personal, WPA2 Personal से नया है। उपकरण इसे सपोर्ट करें तो इसे प्राथमिकता दें।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network"
+        },
+        {
+          "q": [
+            "A home router still only offers WEP or original WPA after updating. What does the FTC suggest considering?",
+            "अपडेट करने के बाद भी घरेलू राउटर सिर्फ़ WEP या पुराना WPA देता है। FTC किस विकल्प पर विचार करने को कहती है?"
+          ],
+          "o": [
+            [
+              "Choose WEP and hide the label",
+              "WEP चुनें और लेबल छिपाएँ"
+            ],
+            [
+              "Set the wireless network to open access",
+              "वायरलेस नेटवर्क बिना रोक के खोल दें"
+            ],
+            [
+              "Keep the old router and turn off password protection",
+              "पुराना राउटर रखें और पासवर्ड सुरक्षा बंद करें"
+            ],
+            [
+              "Replace it with a router that supports WPA2 or WPA3",
+              "WPA2 या WPA3 वाला राउटर लें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "WEP and original WPA are outdated, so replacement may be needed if the router cannot offer modern encryption.",
+            "WEP और पुराना WPA पुराने हो चुके हैं। नया एन्क्रिप्शन न मिले तो राउटर बदलना पड़ सकता है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network"
+        },
+        {
+          "q": [
+            "What is the primary benefit of home Wi-Fi encryption?",
+            "घर के Wi-Fi एन्क्रिप्शन का मुख्य लाभ क्या है?"
+          ],
+          "o": [
+            [
+              "It extends the range of every connected device",
+              "हर जुड़े डिवाइस की रेंज बढ़ती है"
+            ],
+            [
+              "It makes internet subscriptions free",
+              "इंटरनेट सदस्यता मुफ़्त होती है"
+            ],
+            [
+              "It makes wireless traffic harder for outsiders to read",
+              "बाहरी लोगों के लिए वायरलेस ट्रैफ़िक पढ़ना कठिन होता है"
+            ],
+            [
+              "It verifies the honesty of every website visited",
+              "हर खोली गई वेबसाइट की ईमानदारी सत्यापित होती है"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Wi-Fi encryption protects data sent over the local wireless connection.",
+            "Wi-Fi एन्क्रिप्शन स्थानीय वायरलेस कनेक्शन पर भेजे डेटा की रक्षा करता है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network"
+        },
+        {
+          "q": [
+            "Which password lets you change the router's Wi-Fi security settings?",
+            "राउटर की Wi-Fi सुरक्षा सेटिंग बदलने के लिए कौन-सा पासवर्ड चाहिए?"
+          ],
+          "o": [
+            [
+              "The Wi-Fi password used to join the network",
+              "नेटवर्क से जुड़ने के लिए Wi-Fi पासवर्ड"
+            ],
+            [
+              "The router administrator password",
+              "राउटर का एडमिन पासवर्ड"
+            ],
+            [
+              "The phone's screen unlock code",
+              "फ़ोन का स्क्रीन अनलॉक कोड"
+            ],
+            [
+              "The browser's saved shopping password",
+              "ब्राउज़र में सहेजा शॉपिंग पासवर्ड"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Router administration and joining Wi-Fi are separate functions with separate credentials.",
+            "राउटर प्रबंधन और Wi-Fi से जुड़ना अलग काम हैं और इनके अलग क्रेडेंशियल होते हैं।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network"
+        },
+        {
+          "q": [
+            "Which detail should you avoid putting in a visible home Wi-Fi network name?",
+            "दिखाई देने वाले घरेलू Wi-Fi नेटवर्क नाम में कौन-सी जानकारी डालने से बचें?"
+          ],
+          "o": [
+            [
+              "Your family name and home address",
+              "अपना पारिवारिक नाम और घर का पता"
+            ],
+            [
+              "A neutral name that does not identify your household",
+              "ऐसा सामान्य नाम जो आपके घर की पहचान न बताए"
+            ],
+            [
+              "A generic label unrelated to your identity",
+              "आपकी पहचान से असंबंधित सामान्य लेबल"
+            ],
+            [
+              "A made-up name with no personal details",
+              "बिना निजी विवरण वाला बनाया हुआ नाम"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Network names are visible nearby. Avoid names that reveal personal information.",
+            "नेटवर्क नाम आस-पास दिखते हैं। निजी जानकारी बताने वाले नाम से बचें।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network"
+        },
+        {
+          "q": [
+            "Which feature lets an administrator change router settings over the internet when enabled?",
+            "चालू होने पर कौन-सी सुविधा एडमिन को इंटरनेट के ज़रिए राउटर सेटिंग बदलने देती है?"
+          ],
+          "o": [
+            [
+              "Wi-Fi Protected Setup",
+              "Wi-Fi Protected Setup सुविधा"
+            ],
+            [
+              "Universal Plug and Play",
+              "यूनिवर्सल प्लग एंड प्ले"
+            ],
+            [
+              "Router firewall",
+              "राउटर फ़ायरवॉल"
+            ],
+            [
+              "Remote management",
+              "रिमोट प्रबंधन"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Remote management exposes an administration path over the internet.",
+            "रिमोट प्रबंधन इंटरनेट के ज़रिए एडमिन सेटिंग तक पहुँच खोलता है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network"
+        },
+        {
+          "q": [
+            "Which setup feature can let a device join a router through a button press instead of typing the Wi-Fi password?",
+            "कौन-सी सुविधा Wi-Fi पासवर्ड टाइप करने की जगह बटन दबाकर डिवाइस को राउटर से जोड़ सकती है?"
+          ],
+          "o": [
+            [
+              "Remote management",
+              "रिमोट प्रबंधन"
+            ],
+            [
+              "Universal Plug and Play",
+              "यूनिवर्सल प्लग एंड प्ले"
+            ],
+            [
+              "Wi-Fi Protected Setup",
+              "Wi-Fi Protected Setup सुविधा"
+            ],
+            [
+              "Router firewall",
+              "राउटर फ़ायरवॉल"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "WPS can simplify joining. The FTC recommends turning it off to avoid unnecessary risk.",
+            "WPS से जुड़ना आसान हो सकता है। गैरज़रूरी जोखिम से बचने के लिए FTC इसे बंद करने को कहती है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network"
+        },
+        {
+          "q": [
+            "Which router feature helps devices on the network find each other automatically?",
+            "राउटर की कौन-सी सुविधा नेटवर्क पर डिवाइस को अपने आप एक-दूसरे को खोजने देती है?"
+          ],
+          "o": [
+            [
+              "Remote management",
+              "रिमोट प्रबंधन"
+            ],
+            [
+              "Universal Plug and Play",
+              "यूनिवर्सल प्लग एंड प्ले"
+            ],
+            [
+              "Wi-Fi Protected Setup",
+              "Wi-Fi Protected Setup सुविधा"
+            ],
+            [
+              "Router firewall",
+              "राउटर फ़ायरवॉल"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "UPnP supports automatic device discovery. Disable it if you do not need it.",
+            "UPnP अपने आप डिवाइस खोजने देता है। ज़रूरत न हो तो इसे बंद रखें।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network"
+        },
+        {
+          "q": [
+            "You received a router from your internet service provider. Whom should you ask whether it receives automatic updates?",
+            "आपको राउटर इंटरनेट सेवा प्रदाता से मिला। अपने आप अपडेट मिलने के बारे में किससे पूछें?"
+          ],
+          "o": [
+            [
+              "Your internet service provider",
+              "अपने इंटरनेट सेवा प्रदाता से"
+            ],
+            [
+              "A caller who asks for your OTP",
+              "OTP माँगने वाले कॉलर से"
+            ],
+            [
+              "Any guest connecting to Wi-Fi",
+              "Wi-Fi से जुड़े किसी भी मेहमान से"
+            ],
+            [
+              "The maker of your laptop battery",
+              "लैपटॉप बैटरी बनाने वाली कंपनी से"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The provider can confirm how it distributes firmware updates to its routers.",
+            "प्रदाता बता सकता है कि वह अपने राउटर को फ़र्मवेयर अपडेट कैसे देता है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network"
+        },
+        {
+          "q": [
+            "After changing router settings from a shared computer, what should you do in the router's admin interface?",
+            "साझा कंप्यूटर से राउटर सेटिंग बदलने के बाद एडमिन इंटरफ़ेस में क्या करें?"
+          ],
+          "o": [
+            [
+              "Save the admin login for the next visitor",
+              "अगले व्यक्ति के लिए एडमिन लॉगिन सहेजें"
+            ],
+            [
+              "Leave the session open to simplify maintenance",
+              "रखरखाव आसान करने के लिए सेशन खुला छोड़ दें"
+            ],
+            [
+              "Share the browser session with guests",
+              "ब्राउज़र सेशन मेहमानों को दें"
+            ],
+            [
+              "Sign out of the router administrator session",
+              "राउटर एडमिन सेशन से साइन आउट करें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Signing out helps prevent the next person from using that administrative session.",
+            "साइन आउट करने से अगला व्यक्ति उस एडमिन सेशन का इस्तेमाल नहीं कर पाता।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network"
+        },
+        {
+          "q": [
+            "Which router control helps limit unwanted network traffic to home devices?",
+            "कौन-सा राउटर नियंत्रण घरेलू डिवाइस तक अनचाहा नेटवर्क ट्रैफ़िक सीमित करने में मदद करता है?"
+          ],
+          "o": [
+            [
+              "Remote management",
+              "रिमोट प्रबंधन"
+            ],
+            [
+              "Wi-Fi Protected Setup",
+              "Wi-Fi Protected Setup सुविधा"
+            ],
+            [
+              "Router firewall",
+              "राउटर फ़ायरवॉल"
+            ],
+            [
+              "Universal Plug and Play",
+              "यूनिवर्सल प्लग एंड प्ले"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "A router firewall filters traffic according to its rules.",
+            "राउटर फ़ायरवॉल अपने नियमों के अनुसार ट्रैफ़िक फ़िल्टर करता है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network"
+        },
+        {
+          "q": [
+            "Before buying a security camera, which kind of encryption coverage should you look for?",
+            "सुरक्षा कैमरा खरीदने से पहले एन्क्रिप्शन किस-किस चीज़ पर देखना चाहिए?"
+          ],
+          "o": [
+            [
+              "Only the box label and manual",
+              "सिर्फ़ डिब्बे के लेबल और मैनुअल पर"
+            ],
+            [
+              "Account information, livestreams and saved recordings",
+              "खाते की जानकारी, लाइव वीडियो और सहेजी रिकॉर्डिंग पर"
+            ],
+            [
+              "Only the camera's display name",
+              "केवल कैमरे के दिखाई देने वाले नाम पर"
+            ],
+            [
+              "Only notification tones",
+              "सिर्फ़ नोटिफ़िकेशन की आवाज़ पर"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Protecting saved and live video reduces exposure across different camera features.",
+            "लाइव और सहेजे वीडियो की सुरक्षा से कैमरे की अलग सुविधाओं में वीडियो उजागर होने का खतरा घटता है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras"
+        },
+        {
+          "q": [
+            "You update the camera firmware. Which separate software also needs updates for secure remote viewing?",
+            "आपने कैमरे का फ़र्मवेयर अपडेट किया। सुरक्षित रिमोट व्यूइंग के लिए कौन-सा अलग सॉफ़्टवेयर भी अपडेट रखें?"
+          ],
+          "o": [
+            [
+              "The app used to watch livestreams and recordings",
+              "लाइव वीडियो और रिकॉर्डिंग देखने वाला ऐप"
+            ],
+            [
+              "Only a mobile wallpaper app",
+              "केवल मोबाइल वॉलपेपर ऐप"
+            ],
+            [
+              "Only an offline calculator",
+              "सिर्फ़ ऑफ़लाइन कैलकुलेटर"
+            ],
+            [
+              "A music app unrelated to the camera",
+              "कैमरे से असंबंधित संगीत ऐप"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The viewing app and the camera have separate software update lifecycles.",
+            "देखने वाले ऐप और कैमरे के सॉफ़्टवेयर अलग-अलग अपडेट होते हैं।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras"
+        },
+        {
+          "q": [
+            "Your camera streams video through a cloud account. Which available account setting adds a second sign-in check?",
+            "कैमरा क्लाउड खाते से वीडियो दिखाता है। कौन-सी उपलब्ध खाता सेटिंग लॉगिन की दूसरी जाँच जोड़ती है?"
+          ],
+          "o": [
+            [
+              "A public profile setting",
+              "सार्वजनिक प्रोफ़ाइल सेटिंग"
+            ],
+            [
+              "Unrestricted sharing",
+              "बिना रोक शेयरिंग"
+            ],
+            [
+              "A new camera nickname",
+              "कैमरे का नया उपनाम"
+            ],
+            [
+              "Two-factor authentication",
+              "दो-कारक प्रमाणीकरण"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "A second verification step helps protect the account that can access the camera feed.",
+            "दूसरा सत्यापन चरण कैमरा फ़ीड देखने वाले खाते को सुरक्षित करता है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras"
+        },
+        {
+          "q": [
+            "A camera's login page uses HTTPS, but the livestream page changes to HTTP. What is the main concern?",
+            "कैमरे का लॉगिन पेज HTTPS पर है लेकिन लाइव वीडियो पेज HTTP पर आ जाता है। मुख्य चिंता क्या है?"
+          ],
+          "o": [
+            [
+              "Every previous password has expired",
+              "सभी पुराने पासवर्ड की मियाद खत्म हो गई है"
+            ],
+            [
+              "The camera firmware must be updated already",
+              "कैमरा फ़र्मवेयर ज़रूर पहले से अपडेट है"
+            ],
+            [
+              "The livestream connection may lack encryption",
+              "लाइव वीडियो कनेक्शन पर एन्क्रिप्शन नहीं हो सकता"
+            ],
+            [
+              "The stream is automatically visible only to its owner",
+              "वीडियो अपने आप सिर्फ़ मालिक को दिखेगा"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Check that HTTPS remains in use after login and during video viewing.",
+            "लॉगिन के बाद और वीडियो देखते समय भी HTTPS चल रहा है या नहीं देखें।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras"
+        },
+        {
+          "q": [
+            "If you want a camera to operate locally but never watch from outside your home, which feature is useful?",
+            "कैमरा घर के अंदर चलाना है लेकिन बाहर से कभी नहीं देखना। कौन-सी सुविधा उपयोगी है?"
+          ],
+          "o": [
+            [
+              "Public streaming by default",
+              "डिफ़ॉल्ट रूप से सार्वजनिक स्ट्रीमिंग"
+            ],
+            [
+              "The ability to disable remote viewing",
+              "दूर से देखने की सुविधा बंद करने का विकल्प"
+            ],
+            [
+              "An unchangeable shared login",
+              "बदल न सकने वाला साझा लॉगिन"
+            ],
+            [
+              "Automatic forwarding to any account",
+              "किसी भी खाते को अपने आप भेजना"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Disabling remote viewing when unnecessary limits remote access to the feed.",
+            "ज़रूरत न हो तो दूर से देखने की सुविधा बंद करना फ़ीड की रिमोट पहुँच सीमित करता है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras"
+        },
+        {
+          "q": [
+            "A relative needs to watch a camera feed but should not change settings. Which camera access should you assign?",
+            "रिश्तेदार को कैमरा फ़ीड देखनी है लेकिन सेटिंग नहीं बदलनी। कैसी पहुँच दें?"
+          ],
+          "o": [
+            [
+              "Viewer access without administrator privileges",
+              "एडमिन अधिकार के बिना दर्शक की पहुँच"
+            ],
+            [
+              "The main administrator login",
+              "मुख्य एडमिन लॉगिन"
+            ],
+            [
+              "Permission to create other users",
+              "दूसरे यूज़र बनाने की अनुमति"
+            ],
+            [
+              "A shared master password",
+              "साझा मास्टर पासवर्ड"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "A viewer role can allow video access without granting camera management powers.",
+            "दर्शक की भूमिका कैमरा सेटिंग का अधिकार दिए बिना वीडियो देखने देती है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras"
+        },
+        {
+          "q": [
+            "Your camera supports giving a caregiver access only during working hours. Why prefer that option?",
+            "कैमरा देखभालकर्ता को सिर्फ़ काम के समय पहुँच दे सकता है। यह विकल्प क्यों चुनें?"
+          ],
+          "o": [
+            [
+              "It makes the camera's old firmware secure forever",
+              "यह कैमरे का पुराना फ़र्मवेयर हमेशा सुरक्षित करता है"
+            ],
+            [
+              "It eliminates the need for authentication",
+              "यह प्रमाणीकरण की ज़रूरत हटाता है"
+            ],
+            [
+              "It grants the caregiver all administrative privileges",
+              "यह देखभालकर्ता को सभी एडमिन अधिकार देता है"
+            ],
+            [
+              "It limits viewing to the time it is needed",
+              "यह देखने की पहुँच ज़रूरत के समय तक सीमित करता है"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Scheduling limits the window in which another person can see the feed.",
+            "समय तय करने से किसी दूसरे व्यक्ति के फ़ीड देखने की अवधि सीमित होती है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras"
+        },
+        {
+          "q": [
+            "What should you verify about a camera's video access in its user guide before installing it?",
+            "कैमरा लगाने से पहले उसकी यूज़र गाइड में वीडियो पहुँच के बारे में क्या जाँचें?"
+          ],
+          "o": [
+            [
+              "That any nearby device can watch without a login",
+              "कि कोई भी पास का डिवाइस बिना लॉगिन देख सकता है"
+            ],
+            [
+              "That every archived recording is published",
+              "कि हर पुरानी रिकॉर्डिंग प्रकाशित होती है"
+            ],
+            [
+              "That a password is actually required to view the video",
+              "कि वीडियो देखने के लिए पासवर्ड सच में ज़रूरी है"
+            ],
+            [
+              "That all viewer passwords match the factory value",
+              "कि सभी दर्शकों का पासवर्ड फ़ैक्टरी वाला है"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Consult the guide to confirm that video access requires authentication.",
+            "गाइड से पुष्टि करें कि वीडियो देखने के लिए प्रमाणीकरण ज़रूरी है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras"
+        },
+        {
+          "q": [
+            "Why should you consider a camera's field of view before enabling remote streaming?",
+            "रिमोट स्ट्रीमिंग चालू करने से पहले कैमरा कहाँ तक देखता है, यह क्यों सोचना चाहिए?"
+          ],
+          "o": [
+            [
+              "It will automatically prevent anyone from saving the livestream",
+              "यह किसी को लाइव वीडियो सहेजने से अपने आप रोकता है"
+            ],
+            [
+              "It might capture private areas that you would not want exposed",
+              "वह निजी जगह रिकॉर्ड कर सकता है जिसे आप उजागर नहीं करना चाहते"
+            ],
+            [
+              "It determines your router's software version",
+              "यह राउटर का सॉफ़्टवेयर संस्करण तय करता है"
+            ],
+            [
+              "It changes the strength of your account password",
+              "यह खाते के पासवर्ड की मज़बूती बदलता है"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Remote access increases the consequence of exposing a feed from private spaces.",
+            "निजी जगह की फ़ीड उजागर हो जाए तो रिमोट पहुँच के कारण उसका असर बढ़ सकता है।"
+          ],
+          "source": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras"
+        }
+      ],
+      "pass": 15
     }
   ]
 }
