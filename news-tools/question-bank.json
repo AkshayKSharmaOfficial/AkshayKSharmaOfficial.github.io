@@ -13338,6 +13338,1224 @@
         }
       ],
       "pass": 15
+    },
+    {
+      "title": [
+        "Confidentiality and Impact Categorization",
+        "गोपनीयता और प्रभाव का वर्गीकरण"
+      ],
+      "questions": [
+        {
+          "q": [
+            "A vendor sees payroll records without permission. Which FIPS 199 objective did the disclosure compromise?",
+            "विक्रेता बिना अनुमति वेतन रिकॉर्ड देख लेता है। इस जानकारी के उजागर होने से FIPS 199 का कौन-सा उद्देश्य प्रभावित हुआ?"
+          ],
+          "o": [
+            [
+              "Confidentiality",
+              "गोपनीयता"
+            ],
+            [
+              "Integrity",
+              "अखंडता"
+            ],
+            [
+              "Availability",
+              "उपलब्धता"
+            ],
+            [
+              "Retention",
+              "डेटा रखने की अवधि"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Confidentiality limits access and disclosure to authorized parties.",
+            "गोपनीयता जानकारी की पहुँच और उसे साझा करने का अधिकार अधिकृत पक्षों तक सीमित करती है।"
+          ],
+          "source": "https://csrc.nist.gov/files/pubs/fips/199/final/docs/fips-pub-199-final.pdf"
+        },
+        {
+          "q": [
+            "An intruder changes exam marks while the portal remains online. Which objective did the change directly violate?",
+            "घुसपैठिया परीक्षा के अंक बदल देता है, लेकिन पोर्टल चालू रहता है। बदलाव से सीधे कौन-सा उद्देश्य प्रभावित हुआ?"
+          ],
+          "o": [
+            [
+              "Confidentiality",
+              "गोपनीयता"
+            ],
+            [
+              "Availability",
+              "उपलब्धता"
+            ],
+            [
+              "Retention",
+              "डेटा रखने की अवधि"
+            ],
+            [
+              "Integrity",
+              "अखंडता"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Integrity protects records against unauthorized alteration.",
+            "अखंडता रिकॉर्ड को बिना अनुमति बदलाव से बचाती है।"
+          ],
+          "source": "https://csrc.nist.gov/files/pubs/fips/199/final/docs/fips-pub-199-final.pdf"
+        },
+        {
+          "q": [
+            "During a prolonged outage, authorized staff cannot read their records. The contents have not changed or leaked. Which objective failed?",
+            "लंबी खराबी के दौरान अधिकृत कर्मचारी रिकॉर्ड नहीं पढ़ पाते। सामग्री बदली या लीक नहीं हुई। कौन-सा उद्देश्य प्रभावित हुआ?"
+          ],
+          "o": [
+            [
+              "Confidentiality",
+              "गोपनीयता"
+            ],
+            [
+              "Integrity",
+              "अखंडता"
+            ],
+            [
+              "Availability",
+              "उपलब्धता"
+            ],
+            [
+              "Retention",
+              "डेटा रखने की अवधि"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Availability means authorized users can access information when needed.",
+            "उपलब्धता का मतलब है कि अधिकृत यूज़र ज़रूरत के समय जानकारी पा सकें।"
+          ],
+          "source": "https://csrc.nist.gov/files/pubs/fips/199/final/docs/fips-pub-199-final.pdf"
+        },
+        {
+          "q": [
+            "FIPS 199 calls the expected harm from a security loss limited. Which impact level fits?",
+            "FIPS 199 के अनुसार सुरक्षा प्रभावित होने से अपेक्षित नुकसान सीमित है। कौन-सा प्रभाव स्तर लागू होगा?"
+          ],
+          "o": [
+            [
+              "Moderate",
+              "मध्यम"
+            ],
+            [
+              "Low",
+              "कम"
+            ],
+            [
+              "High",
+              "उच्च"
+            ],
+            [
+              "Not applicable",
+              "लागू नहीं"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Limited harm maps to a low potential impact.",
+            "सीमित नुकसान कम संभावित प्रभाव में आता है।"
+          ],
+          "source": "https://csrc.nist.gov/files/pubs/fips/199/final/docs/fips-pub-199-final.pdf"
+        },
+        {
+          "q": [
+            "A security loss seriously degrades a mission, but the agency still performs its primary functions. Which FIPS 199 impact description best fits?",
+            "सुरक्षा घटना से मिशन गंभीर रूप से प्रभावित है, लेकिन एजेंसी अपने मुख्य काम कर पा रही है। FIPS 199 का कौन-सा प्रभाव स्तर सबसे उपयुक्त है?"
+          ],
+          "o": [
+            [
+              "Moderate",
+              "मध्यम"
+            ],
+            [
+              "Low",
+              "कम"
+            ],
+            [
+              "High",
+              "उच्च"
+            ],
+            [
+              "Not applicable",
+              "लागू नहीं"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Significant degradation while primary functions remain possible is an example of moderate impact.",
+            "मुख्य काम संभव रहें, लेकिन उनका संचालन काफ़ी प्रभावित हो, तो यह मध्यम प्रभाव का उदाहरण है।"
+          ],
+          "source": "https://csrc.nist.gov/files/pubs/fips/199/final/docs/fips-pub-199-final.pdf"
+        },
+        {
+          "q": [
+            "A security loss is expected to cause life-threatening injuries. Which FIPS 199 impact level fits?",
+            "सुरक्षा घटना से जानलेवा चोट होने की आशंका है। FIPS 199 में कौन-सा प्रभाव स्तर लागू होगा?"
+          ],
+          "o": [
+            [
+              "Low",
+              "कम"
+            ],
+            [
+              "Moderate",
+              "मध्यम"
+            ],
+            [
+              "Not applicable",
+              "लागू नहीं"
+            ],
+            [
+              "High",
+              "उच्च"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Severe harm such as life-threatening injury is an example of high impact.",
+            "जानलेवा चोट जैसा गंभीर नुकसान उच्च प्रभाव का उदाहरण है।"
+          ],
+          "source": "https://csrc.nist.gov/files/pubs/fips/199/final/docs/fips-pub-199-final.pdf"
+        },
+        {
+          "q": [
+            "For an information type already intended for public release, which FIPS 199 objective alone may be marked not applicable?",
+            "सार्वजनिक रिलीज़ के लिए बनी जानकारी के प्रकार में FIPS 199 का कौन-सा उद्देश्य अकेला लागू नहीं माना जा सकता है?"
+          ],
+          "o": [
+            [
+              "Integrity",
+              "अखंडता"
+            ],
+            [
+              "Availability",
+              "उपलब्धता"
+            ],
+            [
+              "Confidentiality",
+              "गोपनीयता"
+            ],
+            [
+              "Retention",
+              "डेटा रखने की अवधि"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The not-applicable option for an information type is specific to confidentiality.",
+            "जानकारी के प्रकार में लागू नहीं वाला विकल्प केवल गोपनीयता के लिए है।"
+          ],
+          "source": "https://csrc.nist.gov/files/pubs/fips/199/final/docs/fips-pub-199-final.pdf"
+        },
+        {
+          "q": [
+            "What is the lowest permitted impact value for any objective when categorizing an entire system under FIPS 199?",
+            "FIPS 199 में पूरे सिस्टम का वर्गीकरण करते समय किसी भी उद्देश्य का सबसे कम मान क्या हो सकता है?"
+          ],
+          "o": [
+            [
+              "Moderate",
+              "मध्यम"
+            ],
+            [
+              "Low",
+              "कम"
+            ],
+            [
+              "High",
+              "उच्च"
+            ],
+            [
+              "Not applicable",
+              "लागू नहीं"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Every system-level objective has at least a low impact value.",
+            "सिस्टम स्तर पर हर उद्देश्य का प्रभाव मान कम से कम कम स्तर का होता है।"
+          ],
+          "source": "https://csrc.nist.gov/files/pubs/fips/199/final/docs/fips-pub-199-final.pdf"
+        },
+        {
+          "q": [
+            "One hosted information type has high integrity impact and another has low integrity impact. What integrity impact does FIPS 199 assign to the system?",
+            "सिस्टम में एक सूचना प्रकार की अखंडता का प्रभाव उच्च है और दूसरे का कम है। FIPS 199 में सिस्टम की अखंडता का प्रभाव क्या होगा?"
+          ],
+          "o": [
+            [
+              "High",
+              "उच्च"
+            ],
+            [
+              "Moderate",
+              "मध्यम"
+            ],
+            [
+              "Low",
+              "कम"
+            ],
+            [
+              "Not applicable",
+              "लागू नहीं"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Take the highest impact among hosted information types for the same objective.",
+            "उसी उद्देश्य के लिए रखे गए सूचना प्रकारों में सबसे ऊँचा प्रभाव लें।"
+          ],
+          "source": "https://csrc.nist.gov/files/pubs/fips/199/final/docs/fips-pub-199-final.pdf"
+        },
+        {
+          "q": [
+            "A system has low confidentiality, moderate integrity and low availability impacts. What is its overall FIPS 200 impact level?",
+            "सिस्टम में गोपनीयता का प्रभाव कम, अखंडता का मध्यम और उपलब्धता का कम है। FIPS 200 में कुल प्रभाव स्तर क्या होगा?"
+          ],
+          "o": [
+            [
+              "Low",
+              "कम"
+            ],
+            [
+              "High",
+              "उच्च"
+            ],
+            [
+              "Not applicable",
+              "लागू नहीं"
+            ],
+            [
+              "Moderate",
+              "मध्यम"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The overall system impact is the highest of the three objective values.",
+            "सिस्टम का कुल प्रभाव तीनों उद्देश्यों में सबसे ऊँचा मान होता है।"
+          ],
+          "source": "https://csrc.nist.gov/files/pubs/fips/200/final/docs/fips-200-final-march.pdf"
+        },
+        {
+          "q": [
+            "Which impacts must all be low for a federal information system to have an overall low impact under FIPS 200?",
+            "FIPS 200 में अमेरिकी संघीय सूचना सिस्टम का कुल प्रभाव कम होने के लिए कौन-से प्रभाव कम होने चाहिए?"
+          ],
+          "o": [
+            [
+              "Confidentiality and integrity only",
+              "केवल गोपनीयता और अखंडता"
+            ],
+            [
+              "Availability and retention only",
+              "केवल उपलब्धता और डेटा रखने की अवधि"
+            ],
+            [
+              "Confidentiality, integrity and availability",
+              "गोपनीयता, अखंडता और उपलब्धता"
+            ],
+            [
+              "Integrity and retention only",
+              "केवल अखंडता और डेटा रखने की अवधि"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "An overall low rating requires a low rating on each of the three security objectives.",
+            "कुल प्रभाव कम होने के लिए तीनों सुरक्षा उद्देश्यों पर कम रेटिंग चाहिए।"
+          ],
+          "source": "https://csrc.nist.gov/files/pubs/fips/200/final/docs/fips-200-final-march.pdf"
+        },
+        {
+          "q": [
+            "Can a printed case file be subject to FIPS 199 information-type categorization?",
+            "क्या कागज़ पर छपी केस फ़ाइल FIPS 199 में सूचना के प्रकार के आधार पर वर्गीकृत हो सकती है?"
+          ],
+          "o": [
+            [
+              "No, the file must use a digital signature",
+              "नहीं, फ़ाइल में डिजिटल हस्ताक्षर होना चाहिए"
+            ],
+            [
+              "Yes, information can be in electronic or non-electronic form",
+              "हाँ, सूचना इलेक्ट्रॉनिक या गैर-इलेक्ट्रॉनिक हो सकती है"
+            ],
+            [
+              "Only after it is emailed",
+              "केवल ईमेल करने के बाद"
+            ],
+            [
+              "Only when it is stored in a cloud account",
+              "केवल क्लाउड खाते में रखने पर"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "FIPS 199 applies information-type categories to both electronic and non-electronic information.",
+            "FIPS 199 में इलेक्ट्रॉनिक और गैर-इलेक्ट्रॉनिक सूचना दोनों का प्रकार वर्गीकृत किया जा सकता है।"
+          ],
+          "source": "https://csrc.nist.gov/files/pubs/fips/199/final/docs/fips-pub-199-final.pdf"
+        },
+        {
+          "q": [
+            "Which publication sets minimum security requirements for US federal information systems?",
+            "कौन-सा प्रकाशन अमेरिकी संघीय सूचना सिस्टम के लिए न्यूनतम सुरक्षा आवश्यकताएँ तय करता है?"
+          ],
+          "o": [
+            [
+              "FIPS 200 standard",
+              "FIPS 200 मानक"
+            ],
+            [
+              "FIPS 199 standard",
+              "FIPS 199 मानक"
+            ],
+            [
+              "SP 800-88 guidance",
+              "SP 800-88 मार्गदर्शन"
+            ],
+            [
+              "RFC 7858 standard",
+              "RFC 7858 मानक"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "FIPS 200 covers minimum requirements across management, operational and technical security areas.",
+            "FIPS 200 प्रबंधन, संचालन और तकनीकी सुरक्षा क्षेत्रों की न्यूनतम आवश्यकताएँ बताता है।"
+          ],
+          "source": "https://csrc.nist.gov/files/pubs/fips/200/final/docs/fips-200-final-march.pdf"
+        },
+        {
+          "q": [
+            "What should an organization determine before selecting its federal system's initial security controls under FIPS 200?",
+            "FIPS 200 में संघीय सिस्टम के शुरुआती सुरक्षा नियंत्रण चुनने से पहले संगठन को क्या तय करना चाहिए?"
+          ],
+          "o": [
+            [
+              "The color of the dashboard",
+              "डैशबोर्ड का रंग"
+            ],
+            [
+              "The size of the policy document",
+              "नीति दस्तावेज़ का आकार"
+            ],
+            [
+              "The name of the monitoring vendor",
+              "निगरानी विक्रेता का नाम"
+            ],
+            [
+              "The system's impact level",
+              "सिस्टम का प्रभाव स्तर"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Categorization informs impact, which in turn guides the starting control baseline.",
+            "वर्गीकरण से प्रभाव तय होता है। प्रभाव शुरुआती नियंत्रण बेसलाइन चुनने में मदद करता है।"
+          ],
+          "source": "https://csrc.nist.gov/files/pubs/fips/200/final/docs/fips-200-final-march.pdf"
+        },
+        {
+          "q": [
+            "How many security control baselines does NIST SP 800-53B define for the impact levels?",
+            "NIST SP 800-53B प्रभाव स्तरों के लिए कितनी सुरक्षा नियंत्रण बेसलाइन देता है?"
+          ],
+          "o": [
+            [
+              "One baseline",
+              "एक बेसलाइन"
+            ],
+            [
+              "Four security baselines",
+              "चार सुरक्षा बेसलाइन"
+            ],
+            [
+              "Three baselines",
+              "तीन बेसलाइन"
+            ],
+            [
+              "Seven baselines",
+              "सात बेसलाइन"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "There is one security baseline each for low, moderate and high impact.",
+            "कम, मध्यम और उच्च प्रभाव के लिए एक-एक सुरक्षा बेसलाइन है।"
+          ],
+          "source": "https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final"
+        },
+        {
+          "q": [
+            "Does a low security impact rating alone exclude a federal system from the SP 800-53B privacy baseline?",
+            "क्या कम सुरक्षा प्रभाव की रेटिंग अपने आप संघीय सिस्टम को SP 800-53B की गोपनीयता बेसलाइन से बाहर कर देती है?"
+          ],
+          "o": [
+            [
+              "Yes. Privacy controls are only for high impact",
+              "हाँ। गोपनीयता नियंत्रण सिर्फ़ उच्च प्रभाव के लिए हैं"
+            ],
+            [
+              "No. The privacy baseline applies independently of system impact level",
+              "नहीं। गोपनीयता बेसलाइन सिस्टम के प्रभाव स्तर से स्वतंत्र है"
+            ],
+            [
+              "Yes. Low impact systems may never process personal data",
+              "हाँ। कम प्रभाव वाले सिस्टम निजी डेटा कभी प्रोसेस नहीं कर सकते"
+            ],
+            [
+              "Only if the system uses a firewall",
+              "केवल अगर सिस्टम फ़ायरवॉल चलाता हो"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "The publication supplies a separate privacy baseline irrespective of impact level.",
+            "प्रकाशन प्रभाव स्तर से अलग एक गोपनीयता बेसलाइन देता है।"
+          ],
+          "source": "https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final"
+        },
+        {
+          "q": [
+            "In SP 800-53B, what is an overlay intended to help an organization do?",
+            "SP 800-53B में ओवरले किस काम में संगठन की मदद करता है?"
+          ],
+          "o": [
+            [
+              "Customize a control baseline for a technology, environment or community",
+              "तकनीक, एनवायरनमेंट या समुदाय के लिए नियंत्रण बेसलाइन ढालना"
+            ],
+            [
+              "Make all systems share one login",
+              "सभी सिस्टम का एक लॉगिन बनाना"
+            ],
+            [
+              "Assign vendor invoices to accounts",
+              "विक्रेता के बिल खातों में बाँटना"
+            ],
+            [
+              "Change the national impact definitions",
+              "राष्ट्रीय स्तर की प्रभाव परिभाषाएँ बदलना"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Overlays help apply baseline adjustments to common operating contexts.",
+            "ओवरले समान संचालन संदर्भों के अनुसार बेसलाइन में बदलाव लागू करने में मदद करते हैं।"
+          ],
+          "source": "https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final"
+        },
+        {
+          "q": [
+            "Why does SP 800-53B include tailoring guidance alongside the baseline tables?",
+            "SP 800-53B में बेसलाइन तालिकाओं के साथ टेलरिंग मार्गदर्शन क्यों है?"
+          ],
+          "o": [
+            [
+              "Every security issue must use a different rating scale",
+              "हर सुरक्षा समस्या की रेटिंग का पैमाना अलग होना चाहिए"
+            ],
+            [
+              "All risk decisions should be made by vendors",
+              "सभी जोखिम फ़ैसले विक्रेता करें"
+            ],
+            [
+              "The baseline applies only after every control is installed",
+              "हर नियंत्रण लगने के बाद ही बेसलाइन लागू होती है"
+            ],
+            [
+              "A baseline is a starting point that can be adjusted for system needs",
+              "बेसलाइन शुरुआती सूची है जिसे सिस्टम की ज़रूरत के अनुसार बदला जा सकता है"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Tailoring supports control selection for the circumstances of the system.",
+            "टेलरिंग से सिस्टम की परिस्थितियों के अनुसार नियंत्रण चुने जा सकते हैं।"
+          ],
+          "source": "https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final"
+        },
+        {
+          "q": [
+            "Which FIPS 200 requirement area covers formal preparation for disruption and restoration of operations?",
+            "FIPS 200 की कौन-सी आवश्यकता संचालन रुकने और उसे बहाल करने की तैयारी से जुड़ी है?"
+          ],
+          "o": [
+            [
+              "Media protection",
+              "मीडिया सुरक्षा"
+            ],
+            [
+              "Personnel security",
+              "कार्मिक सुरक्षा"
+            ],
+            [
+              "Contingency planning",
+              "आपातकालीन संचालन की योजना"
+            ],
+            [
+              "Identification and authentication",
+              "पहचान और प्रमाणीकरण"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Contingency planning addresses how the organization maintains or restores operations during disruption.",
+            "आपातकालीन संचालन की योजना बताती है कि रुकावट में संगठन काम कैसे जारी रखे या दोबारा शुरू करे।"
+          ],
+          "source": "https://csrc.nist.gov/files/pubs/fips/200/final/docs/fips-200-final-march.pdf"
+        },
+        {
+          "q": [
+            "Which FIPS 200 area covers physical access to information system facilities and environmental risks such as fire?",
+            "FIPS 200 का कौन-सा क्षेत्र सूचना सिस्टम वाले परिसर की भौतिक पहुँच और आग जैसे पर्यावरणीय जोखिम शामिल करता है?"
+          ],
+          "o": [
+            [
+              "Awareness and training",
+              "जागरूकता और प्रशिक्षण"
+            ],
+            [
+              "Physical and environmental protection",
+              "भौतिक और पर्यावरणीय सुरक्षा"
+            ],
+            [
+              "Audit and accountability",
+              "ऑडिट और जवाबदेही"
+            ],
+            [
+              "System and information integrity",
+              "सिस्टम और सूचना की अखंडता"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "The area combines physical access safeguards with protection from environmental hazards.",
+            "यह क्षेत्र भौतिक पहुँच के बचाव उपायों को पर्यावरणीय खतरों से सुरक्षा के साथ जोड़ता है।"
+          ],
+          "source": "https://csrc.nist.gov/files/pubs/fips/200/final/docs/fips-200-final-march.pdf"
+        }
+      ],
+      "pass": 15
+    },
+    {
+      "title": [
+        "NIST Risk Management Framework Operations",
+        "NIST जोखिम प्रबंधन फ़्रेमवर्क के चरण"
+      ],
+      "questions": [
+        {
+          "q": [
+            "Which RMF step establishes organizational readiness before a team carries out system-specific risk management tasks?",
+            "सिस्टम से जुड़े जोखिम प्रबंधन के काम से पहले संगठन को तैयार करना किस RMF चरण का काम है?"
+          ],
+          "o": [
+            [
+              "Categorize",
+              "वर्गीकरण"
+            ],
+            [
+              "Prepare",
+              "तैयारी"
+            ],
+            [
+              "Assess",
+              "आकलन"
+            ],
+            [
+              "Authorize",
+              "अधिकृत करना"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Prepare establishes roles, context and priorities for carrying out the RMF.",
+            "तैयारी में RMF लागू करने के लिए भूमिकाएँ, संदर्भ और प्राथमिकताएँ तय होती हैं।"
+          ],
+          "source": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+        },
+        {
+          "q": [
+            "Which RMF step formally records the potential impact of losing confidentiality, integrity or availability?",
+            "गोपनीयता, अखंडता या उपलब्धता खोने का संभावित प्रभाव औपचारिक रूप से किस RMF चरण में दर्ज होता है?"
+          ],
+          "o": [
+            [
+              "Categorize",
+              "वर्गीकरण"
+            ],
+            [
+              "Prepare",
+              "तैयारी"
+            ],
+            [
+              "Select",
+              "चयन"
+            ],
+            [
+              "Monitor",
+              "निगरानी"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Categorize documents the security impact of the system and its information.",
+            "वर्गीकरण में सिस्टम और उसकी सूचना पर सुरक्षा प्रभाव दर्ज होता है।"
+          ],
+          "source": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+        },
+        {
+          "q": [
+            "Which RMF step chooses controls to address the system's security and privacy needs?",
+            "सिस्टम की सुरक्षा और गोपनीयता ज़रूरतों के लिए नियंत्रण किस RMF चरण में चुने जाते हैं?"
+          ],
+          "o": [
+            [
+              "Categorize",
+              "वर्गीकरण"
+            ],
+            [
+              "Implement",
+              "लागू करना"
+            ],
+            [
+              "Authorize",
+              "अधिकृत करना"
+            ],
+            [
+              "Select",
+              "चयन"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Select identifies and tailors controls appropriate to the system.",
+            "चयन में सिस्टम के लिए उचित नियंत्रण चुने और ज़रूरत के अनुसार ढाले जाते हैं।"
+          ],
+          "source": "https://csrc.nist.gov/projects/risk-management/about-rmf/select-step"
+        },
+        {
+          "q": [
+            "A team already chose multifactor authentication and now deploys it and records its configuration. Which RMF step covers this work?",
+            "टीम ने बहु-कारक प्रमाणीकरण चुन लिया। अब उसे लगाकर कॉन्फ़िगरेशन दर्ज करती है। यह किस RMF चरण में आता है?"
+          ],
+          "o": [
+            [
+              "Select",
+              "चयन"
+            ],
+            [
+              "Categorize",
+              "वर्गीकरण"
+            ],
+            [
+              "Implement",
+              "लागू करना"
+            ],
+            [
+              "Assess",
+              "आकलन"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Implement puts selected controls in place and documents how they operate.",
+            "लागू करने के चरण में चुने नियंत्रण लगाए जाते हैं और उनका संचालन दर्ज किया जाता है।"
+          ],
+          "source": "https://csrc.nist.gov/projects/risk-management/about-rmf/implement-step"
+        },
+        {
+          "q": [
+            "At which RMF step does a team verify whether installed controls produce the expected security outcomes?",
+            "लगाए गए नियंत्रण अपेक्षित सुरक्षा परिणाम देते हैं या नहीं, यह किस RMF चरण में परखा जाता है?"
+          ],
+          "o": [
+            [
+              "Select",
+              "चयन"
+            ],
+            [
+              "Assess",
+              "आकलन"
+            ],
+            [
+              "Prepare",
+              "तैयारी"
+            ],
+            [
+              "Authorize",
+              "अधिकृत करना"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "Assess examines whether controls are implemented correctly, operate as intended and produce the desired outcome.",
+            "आकलन जाँचता है कि नियंत्रण सही लगे हैं, तय तरीके से चलते हैं और अपेक्षित परिणाम देते हैं।"
+          ],
+          "source": "https://csrc.nist.gov/projects/risk-management/about-rmf/assess-step"
+        },
+        {
+          "q": [
+            "Which RMF step asks a senior official to decide if the risk of operating the system is acceptable?",
+            "सिस्टम चलाने का जोखिम स्वीकार करने योग्य है या नहीं, यह वरिष्ठ अधिकारी किस RMF चरण में तय करता है?"
+          ],
+          "o": [
+            [
+              "Authorize",
+              "अधिकृत करना"
+            ],
+            [
+              "Categorize",
+              "वर्गीकरण"
+            ],
+            [
+              "Select",
+              "चयन"
+            ],
+            [
+              "Implement",
+              "लागू करना"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Authorize assigns accountability for the decision to accept or reject the risk.",
+            "अधिकृत करने में जोखिम स्वीकार या अस्वीकार करने के फ़ैसले की जवाबदेही तय होती है।"
+          ],
+          "source": "https://csrc.nist.gov/projects/risk-management/about-rmf/authorize-step"
+        },
+        {
+          "q": [
+            "Which RMF step tracks changes and control effectiveness during ongoing operations?",
+            "सिस्टम के लगातार संचालन में बदलाव और नियंत्रणों का असर किस RMF चरण में देखा जाता है?"
+          ],
+          "o": [
+            [
+              "Categorize",
+              "वर्गीकरण"
+            ],
+            [
+              "Prepare",
+              "तैयारी"
+            ],
+            [
+              "Select",
+              "चयन"
+            ],
+            [
+              "Monitor",
+              "निगरानी"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "Monitor gathers continuing evidence about system changes, controls and risk.",
+            "निगरानी सिस्टम बदलाव, नियंत्रण और जोखिम के बारे में लगातार प्रमाण जुटाती है।"
+          ],
+          "source": "https://csrc.nist.gov/projects/risk-management/about-rmf/monitor-step"
+        },
+        {
+          "q": [
+            "Why identify a system's authorization boundary during RMF preparation?",
+            "RMF की तैयारी में सिस्टम की ऑथराइज़ेशन बाउंड्री क्यों पहचानें?"
+          ],
+          "o": [
+            [
+              "To give every connected system the same owner",
+              "हर जुड़े सिस्टम का एक ही मालिक तय करने के लिए"
+            ],
+            [
+              "To avoid listing system dependencies",
+              "सिस्टम की निर्भरताएँ दर्ज करने से बचने के लिए"
+            ],
+            [
+              "To define what is covered by the authorization",
+              "यह तय करने के लिए कि मंज़ूरी के दायरे में क्या है"
+            ],
+            [
+              "To remove the need to assess controls",
+              "नियंत्रण के आकलन की ज़रूरत हटाने के लिए"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The boundary defines which system elements the authorization covers.",
+            "बाउंड्री बताती है कि सिस्टम के कौन-से हिस्से मंज़ूरी के दायरे में हैं।"
+          ],
+          "source": "https://csrc.nist.gov/projects/risk-management/about-rmf/prepare-step"
+        },
+        {
+          "q": [
+            "What is a common control in the RMF?",
+            "RMF में कॉमन कंट्रोल क्या है?"
+          ],
+          "o": [
+            [
+              "A control that every public visitor can change",
+              "ऐसा नियंत्रण जिसे हर सार्वजनिक विज़िटर बदल सके"
+            ],
+            [
+              "A control available for inheritance by one or more systems",
+              "एक या अधिक सिस्टम के उपयोग के लिए उपलब्ध साझा नियंत्रण"
+            ],
+            [
+              "A control used only once per incident",
+              "ऐसा नियंत्रण जिसका प्रति घटना एक बार उपयोग हो"
+            ],
+            [
+              "A control exempt from assessment",
+              "आकलन से छूट वाला नियंत्रण"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "A common control can protect systems that inherit it from a provider.",
+            "कॉमन कंट्रोल उन सिस्टम की रक्षा कर सकता है जो प्रदाता का साझा नियंत्रण अपनाते हैं।"
+          ],
+          "source": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+        },
+        {
+          "q": [
+            "How is a hybrid control divided?",
+            "हाइब्रिड कंट्रोल कैसे बँटा होता है?"
+          ],
+          "o": [
+            [
+              "Part common and part system-specific",
+              "कुछ हिस्सा साझा और कुछ उस सिस्टम के लिए खास"
+            ],
+            [
+              "All external and undocumented",
+              "पूरा बाहरी और बिना दस्तावेज़"
+            ],
+            [
+              "All voluntary and unmeasured",
+              "पूरा स्वैच्छिक और बिना माप"
+            ],
+            [
+              "Half implemented and half cancelled",
+              "आधा लागू और आधा रद्द"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "A hybrid control has both inherited and system-specific parts.",
+            "हाइब्रिड कंट्रोल में साझा और सिस्टम के अपने हिस्से दोनों होते हैं।"
+          ],
+          "source": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+        },
+        {
+          "q": [
+            "What should a team record if a selected control's implementation differs from the original plan?",
+            "चुना नियंत्रण मूल योजना से अलग तरीके से लागू हो तो टीम क्या दर्ज करे?"
+          ],
+          "o": [
+            [
+              "Keep the old description as the only record",
+              "पुराना विवरण ही एकमात्र रिकॉर्ड रखें"
+            ],
+            [
+              "Change the system name instead",
+              "इसके बजाय सिस्टम का नाम बदलें"
+            ],
+            [
+              "Delete the control from the inventory without review",
+              "बिना समीक्षा नियंत्रण सूची से हटाएँ"
+            ],
+            [
+              "Update the plan to reflect the implementation",
+              "लागू किए गए तरीके के अनुसार योजना अपडेट करें"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The implementation documentation needs to reflect how the control is actually implemented.",
+            "लागू करने के दस्तावेज़ में नियंत्रण का असली तरीका दर्ज होना चाहिए।"
+          ],
+          "source": "https://csrc.nist.gov/projects/risk-management/about-rmf/implement-step"
+        },
+        {
+          "q": [
+            "Which artifact presents the assessor's findings to the authorization decision maker?",
+            "कौन-सा दस्तावेज़ आकलनकर्ता के नतीजे मंज़ूरी का फ़ैसला लेने वाले तक पहुँचाता है?"
+          ],
+          "o": [
+            [
+              "System purchase order",
+              "सिस्टम खरीद आदेश"
+            ],
+            [
+              "A user training sign-in sheet",
+              "यूज़र प्रशिक्षण उपस्थिति पत्र"
+            ],
+            [
+              "Security or privacy assessment report",
+              "सुरक्षा या गोपनीयता आकलन रिपोर्ट"
+            ],
+            [
+              "A hardware shipping receipt",
+              "हार्डवेयर डिलीवरी रसीद"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The assessment report documents the outcome of control assessment for review.",
+            "आकलन रिपोर्ट समीक्षा के लिए नियंत्रण जाँच के नतीजे दर्ज करती है।"
+          ],
+          "source": "https://csrc.nist.gov/projects/risk-management/about-rmf/authorize-step"
+        },
+        {
+          "q": [
+            "Which authorization artifact tracks planned remediation and target milestones for weaknesses?",
+            "कौन-सा मंज़ूरी दस्तावेज़ कमियों के लिए तय सुधार और लक्ष्य पड़ाव दर्ज करता है?"
+          ],
+          "o": [
+            [
+              "Executive summary only",
+              "केवल कार्यकारी सारांश"
+            ],
+            [
+              "Plan of action and milestones",
+              "कार्य योजना और लक्ष्य पड़ाव"
+            ],
+            [
+              "System purchase order",
+              "सिस्टम खरीद आदेश"
+            ],
+            [
+              "An inventory of office furniture",
+              "दफ़्तर के फ़र्नीचर की सूची"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "The plan of action and milestones tracks corrective work and its planned milestones.",
+            "कार्य योजना और लक्ष्य पड़ाव सुधार कार्य तथा उसके तय पड़ाव दर्ज करते हैं।"
+          ],
+          "source": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+        },
+        {
+          "q": [
+            "What is the purpose of an executive summary in the authorization package?",
+            "मंज़ूरी पैकेज में कार्यकारी सारांश का उद्देश्य क्या है?"
+          ],
+          "o": [
+            [
+              "Give decision makers a concise overview of the system and risk",
+              "निर्णय लेने वालों को सिस्टम और जोखिम की संक्षिप्त जानकारी देना"
+            ],
+            [
+              "Substitute for all control evidence",
+              "सभी नियंत्रण प्रमाण की जगह लेना"
+            ],
+            [
+              "List authorized users' passwords",
+              "अधिकृत यूज़र के पासवर्ड दर्ज करना"
+            ],
+            [
+              "Record only the proposed project logo",
+              "सिर्फ़ प्रस्तावित प्रोजेक्ट लोगो दर्ज करना"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "The summary helps senior officials review the key facts in the authorization package.",
+            "सारांश वरिष्ठ अधिकारियों को मंज़ूरी पैकेज में मुख्य बातें देखने में मदद करता है।"
+          ],
+          "source": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+        },
+        {
+          "q": [
+            "Can common controls themselves be authorized under NIST's RMF?",
+            "क्या NIST RMF में कॉमन कंट्रोल को भी मंज़ूरी दी जा सकती है?"
+          ],
+          "o": [
+            [
+              "No, the RMF covers only unpublished software",
+              "नहीं, RMF केवल अप्रकाशित सॉफ़्टवेयर देखता है"
+            ],
+            [
+              "Only after every dependent system is retired",
+              "केवल हर निर्भर सिस्टम हटाने के बाद"
+            ],
+            [
+              "Only if the controls have no provider",
+              "सिर्फ़ जब नियंत्रणों का कोई प्रदाता न हो"
+            ],
+            [
+              "Yes, an authorization decision can cover common controls",
+              "हाँ, मंज़ूरी के फ़ैसले में कॉमन कंट्रोल आ सकते हैं"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "NIST describes authorization decisions for systems and for common controls.",
+            "NIST सिस्टम और कॉमन कंट्रोल दोनों की मंज़ूरी का वर्णन करता है।"
+          ],
+          "source": "https://csrc.nist.gov/projects/risk-management/about-rmf/authorize-step"
+        },
+        {
+          "q": [
+            "What is one use of continuous monitoring evidence after initial authorization?",
+            "पहली मंज़ूरी के बाद लगातार निगरानी से मिले प्रमाण का एक काम क्या है?"
+          ],
+          "o": [
+            [
+              "Replace all future security documentation",
+              "आगे के सभी सुरक्षा दस्तावेज़ों की जगह लेना"
+            ],
+            [
+              "Ensure an old approval never changes",
+              "पक्का करना कि पुरानी मंज़ूरी कभी न बदले"
+            ],
+            [
+              "Support ongoing authorization and risk decisions",
+              "लगातार मंज़ूरी और जोखिम फ़ैसलों में मदद"
+            ],
+            [
+              "Set the organization chart automatically",
+              "संगठन चार्ट अपने आप बनाना"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "Continuing evidence helps officials revisit risk decisions as conditions change.",
+            "लगातार प्रमाण से स्थिति बदलने पर अधिकारी जोखिम फ़ैसले फिर देख सकते हैं।"
+          ],
+          "source": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+        },
+        {
+          "q": [
+            "What relationship does the RMF recommend between security work and the system development lifecycle?",
+            "RMF सुरक्षा कार्य और सिस्टम विकास चक्र के बीच क्या संबंध सुझाता है?"
+          ],
+          "o": [
+            [
+              "Wait until all production systems are deployed",
+              "सभी प्रोडक्शन सिस्टम लगने तक इंतज़ार करें"
+            ],
+            [
+              "Integrate security and privacy throughout the lifecycle",
+              "पूरे विकास चक्र में सुरक्षा और गोपनीयता शामिल करें"
+            ],
+            [
+              "Use the RMF only after a breach",
+              "RMF सिर्फ़ सेंध लगने के बाद इस्तेमाल करें"
+            ],
+            [
+              "Start security work when the system is retired",
+              "सिस्टम हटाते समय सुरक्षा कार्य शुरू करें"
+            ]
+          ],
+          "a": 1,
+          "w": [
+            "The RMF integrates security and privacy into the system's development lifecycle.",
+            "RMF सुरक्षा और गोपनीयता को सिस्टम के विकास चक्र में शामिल करता है।"
+          ],
+          "source": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+        },
+        {
+          "q": [
+            "What can compensating controls address when inherited controls do not meet system protection needs?",
+            "साझा नियंत्रण सिस्टम की सुरक्षा ज़रूरत पूरी न करें तो पूरक नियंत्रण क्या संभाल सकते हैं?"
+          ],
+          "o": [
+            [
+              "Protection gaps left by the inherited controls",
+              "साझा नियंत्रणों से बची सुरक्षा की कमियाँ"
+            ],
+            [
+              "The owner's preferred screen layout",
+              "मालिक को पसंद स्क्रीन लेआउट"
+            ],
+            [
+              "The billing frequency of all suppliers",
+              "सभी विक्रेताओं के बिल देने की अवधि"
+            ],
+            [
+              "The need to erase every audit trail",
+              "हर ऑडिट रिकॉर्ड मिटाने की ज़रूरत"
+            ]
+          ],
+          "a": 0,
+          "w": [
+            "Additional or compensating controls can address requirements that common controls leave unmet.",
+            "अतिरिक्त या पूरक नियंत्रण उन ज़रूरतों को पूरा कर सकते हैं जो कॉमन कंट्रोल से पूरी नहीं हुईं।"
+          ],
+          "source": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+        },
+        {
+          "q": [
+            "Which plan describes the security and privacy requirements and controls for the system in the authorization package?",
+            "मंज़ूरी पैकेज में कौन-सी योजना सिस्टम की सुरक्षा और गोपनीयता की शर्तें तथा नियंत्रण बताती है?"
+          ],
+          "o": [
+            [
+              "The system's sales forecast",
+              "सिस्टम की बिक्री का अनुमान"
+            ],
+            [
+              "The user's help request history",
+              "यूज़र के मदद अनुरोधों की हिस्ट्री"
+            ],
+            [
+              "The supplier's public status page",
+              "विक्रेता का सार्वजनिक स्टेटस पेज"
+            ],
+            [
+              "The system security and privacy plan",
+              "सिस्टम सुरक्षा और गोपनीयता योजना"
+            ]
+          ],
+          "a": 3,
+          "w": [
+            "The system plan documents requirements and controls considered during authorization.",
+            "सिस्टम योजना मंज़ूरी में देखी जाने वाली ज़रूरतें और नियंत्रण दर्ज करती है।"
+          ],
+          "source": "https://csrc.nist.gov/projects/risk-management/about-rmf/authorize-step"
+        },
+        {
+          "q": [
+            "What should an RMF monitoring team do when a system is permanently removed from service?",
+            "सिस्टम हमेशा के लिए सेवा से हटे तो RMF निगरानी टीम को क्या करना चाहिए?"
+          ],
+          "o": [
+            [
+              "Ignore it because authorization lasts forever",
+              "उसे छोड़ दें क्योंकि मंज़ूरी हमेशा रहती है"
+            ],
+            [
+              "Declare every other system retired",
+              "दूसरे सभी सिस्टम हटे हुए घोषित करें"
+            ],
+            [
+              "Carry out the applicable system disposal actions",
+              "लागू सिस्टम निपटान कार्रवाइयाँ पूरी करें"
+            ],
+            [
+              "Give every user an unrestricted backup",
+              "हर यूज़र को असीमित बैकअप दें"
+            ]
+          ],
+          "a": 2,
+          "w": [
+            "The Monitor step includes managing system disposal as part of the lifecycle.",
+            "निगरानी चरण में जीवनचक्र के हिस्से के रूप में सिस्टम का निपटान संभालना भी शामिल है।"
+          ],
+          "source": "https://csrc.nist.gov/projects/risk-management/about-rmf/monitor-step"
+        }
+      ],
+      "pass": 15
     }
   ]
 }
