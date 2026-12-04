@@ -24,6 +24,38 @@
 
   var total = quiz.questions.length;
   var order, idx, score, answers, name, phone;
+  var attempt, generation = 0, timer, pending = [], warning = "";
+  var timedKey = "aks-active-timed-quiz";
+  var interrupted = ["Attempt reset. Stay on this page and start again.", "प्रयास रीसेट हुआ। इसी पेज पर रहें और फिर शुरू करें।"];
+  var unavailable = ["The server could not confirm your attempt. Please start again.", "सर्वर प्रयास की पुष्टि नहीं कर पाया। कृपया फिर शुरू करें।"];
+  function readActive() {
+    try { return JSON.parse(sessionStorage.getItem(timedKey) || "null"); } catch (e) { return null; }
+  }
+  function storeActive(value) {
+    try {
+      if (value) sessionStorage.setItem(timedKey, JSON.stringify(value));
+      else sessionStorage.removeItem(timedKey);
+    } catch (e) {}
+  }
+  function cancel(value) {
+    if (value) requestCertificate({ action:"cancel", input:{ attempt:value.token, quizId:value.quizId } }, true).catch(function () {});
+  }
+  function invalidate() {
+    if (!attempt && !readActive() && !root.querySelector("#quiz-start button:disabled")) return;
+    generation++;
+    clearInterval(timer);
+    cancel(attempt || readActive());
+    attempt = null;
+    answers = [];
+    pending = [];
+    score = 0;
+    warning = interrupted;
+    showIntro();
+  }
+  document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") invalidate(); });
+  window.addEventListener("pagehide", invalidate);
+  var abandoned = readActive();
+  if (abandoned) { cancel(abandoned); storeActive(null); warning = interrupted; }
 
   /* ---------- views ---------- */
   function showIntro() {
@@ -36,6 +68,8 @@
       "<li>" + b(["Your name and mobile number are saved when we issue a certificate. Verification shows the name, quiz, score and date. Your mobile number stays private.", "सर्टिफ़िकेट जारी करते समय आपका नाम और मोबाइल नंबर सेव होते हैं। सत्यापन में नाम, क्विज़, स्कोर और तारीख दिखते हैं। मोबाइल नंबर निजी रहता है।"]) + "</li>" +
       "<li>" + b(["You can retake the quiz as many times as you like.", "आप क्विज़ जितनी बार चाहें दोबारा दे सकते हैं।"]) + "</li>" +
       "</ul>" +
+      '<p class="quiz-fine">' + b(["You have 10 minutes. Leaving this tab or reloading resets the attempt.", "आपके पास 10 मिनट हैं। टैब बदलने या पेज रीलोड करने पर प्रयास रीसेट होगा।"]) + '</p>' +
+      (warning ? '<p class="quiz-err" role="status">' + b(warning) + '</p>' : '') +
       '<form id="quiz-start" novalidate>' +
       '<label for="quiz-name">' + b(["Your full name (printed on the certificate)", "आपका पूरा नाम (सर्टिफ़िकेट पर छपेगा)"]) + "</label>" +
       '<input id="quiz-name" type="text" maxlength="50" autocomplete="name" required>' +
@@ -60,14 +94,69 @@
       if (!nameOk) { input.setAttribute("aria-invalid", "true"); input.focus(); return; }
       if (!phoneOk) { phoneInput.setAttribute("aria-invalid", "true"); phoneInput.focus(); return; }
       name = v; phone = digits;
-      start();
+      start(form.querySelector('button[type="submit"]'));
     });
   }
 
-  function start() {
-    idx = 0; score = 0; answers = [];
-    order = quiz.questions.map(function (q) { return shuffle([0, 1, 2, 3]); });
-    showQuestion();
+  async function start(button) {
+    var current = ++generation, sent = performance.now();
+    button.disabled = true;
+    try {
+      var reply = await requestCertificate({ action:"begin", quizId:quizId });
+      var ticket = reply && reply.body;
+      if (!ticket || reply.status !== 200 || typeof ticket.token !== "string" ||
+          ticket.deadline - ticket.serverTime !== 600000) throw new Error("Timed attempt unavailable");
+      var opened = { token:ticket.token, quizId:quizId, ends:sent + (ticket.deadline - ticket.serverTime) };
+      if (current !== generation || document.visibilityState === "hidden") { cancel(opened); return; }
+      attempt = opened;
+      storeActive(opened);
+      warning = "";
+      pending = [];
+      idx = 0; score = 0; answers = [];
+      order = quiz.questions.map(function () { return shuffle([0, 1, 2, 3]); });
+      showQuestion();
+      timer = setInterval(updateTimer, 200);
+    } catch (e) {
+      if (current !== generation) return;
+      warning = unavailable;
+      showIntro();
+    }
+  }
+  function updateTimer() {
+    if (!attempt) return;
+    var left = Math.max(0, Math.ceil((attempt.ends - performance.now()) / 1000));
+    var clock = root.querySelector("#quiz-timer");
+    if (clock) clock.textContent = Math.floor(left / 60) + ":" + String(left % 60).padStart(2, "0");
+    if (!left) finishQuiz();
+  }
+  async function finishQuiz() {
+    if (!attempt) return;
+    var ticket = attempt, current = generation, submissions = pending;
+    attempt = null;
+    storeActive(null);
+    clearInterval(timer);
+    root.querySelectorAll("button").forEach(function (button) { button.disabled = true; });
+    if (!root.querySelector("#quiz-submitting")) {
+      var status = document.createElement("p");
+      status.id = "quiz-submitting";
+      status.className = "quiz-fine";
+      status.setAttribute("role","status");
+      status.innerHTML = b(["Submitting quiz…","क्विज़ जमा हो रहा है…"]);
+      root.appendChild(status);
+    }
+    try {
+      await Promise.allSettled(submissions);
+      var result = await requestCertificate({ action:"issue", input:{ attempt:ticket.token, quizId:quizId, name:name, phone:phone } });
+      if (current !== generation) return;
+      if (!result || !result.body || (result.status !== 201 && result.status !== 422) ||
+          result.body.total !== total || !Number.isInteger(result.body.score)) throw new Error("Unconfirmed result");
+      score = result.body.score;
+      showResult(result);
+    } catch (e) {
+      if (current !== generation) return;
+      warning = unavailable;
+      showIntro();
+    }
   }
 
   function showQuestion() {
@@ -76,7 +165,7 @@
     var html =
       '<div class="quiz-card">' +
       '<div class="quiz-progress" role="progressbar" aria-valuemin="0" aria-valuemax="' + total + '" aria-valuenow="' + idx + '"><span class="qp-bar"></span></div>' +
-      '<p class="quiz-count">' + b(["Question " + (idx + 1) + " of " + total, "प्रश्न " + (idx + 1) + " / " + total]) + "</p>" +
+      '<p class="quiz-count"><span style="float:inline-end"><span class="sr-only">' + b(["Time remaining", "शेष समय"]) + '</span><time id="quiz-timer" role="timer" aria-live="off"></time></span>' + b(["Question " + (idx + 1) + " of " + total, "प्रश्न " + (idx + 1) + " / " + total]) + "</p>" +
       '<h2 class="quiz-q" tabindex="-1">' + b(q.q) + "</h2>" +
       '<div class="quiz-opts" role="group" aria-label="Answer options">' +
       opts.map(function (o, i) {
@@ -89,10 +178,13 @@
     root.innerHTML = html;
     root.querySelector(".qp-bar").style.width = Math.round((idx / total) * 100) + "%";
     root.querySelector(".quiz-q").focus({ preventScroll: true });
+    updateTimer();
     var btns = root.querySelectorAll(".quiz-opt");
     btns.forEach(function (btn) {
       btn.addEventListener("click", function () {
+        if (!attempt || performance.now() >= attempt.ends) { finishQuiz(); return; }
         var chosen = Number(btn.getAttribute("data-o"));
+        pending.push(requestCertificate({ action:"answer", input:{ attempt:attempt.token, quizId:quizId, index:idx, choice:chosen } }).catch(function () {}));
         var ok = chosen === q.a;
         if (ok) score++;
         answers.push({ chosen: chosen, ok: ok });
@@ -109,7 +201,7 @@
         next.focus();
         next.addEventListener("click", function () {
           idx++;
-          if (idx < total) showQuestion(); else showResult();
+          if (idx < total) showQuestion(); else finishQuiz();
         });
       });
     });
@@ -119,15 +211,15 @@
     return '<details class="quiz-review"><summary>' + b(["Review your answers", "अपने उत्तर देखें"]) + "</summary><ol>" +
       quiz.questions.map(function (q, i) {
         var a = answers[i];
-        return '<li class="' + (a.ok ? "rv-ok" : "rv-bad") + '"><p><strong>' + b(q.q) + "</strong></p>" +
+        return '<li class="' + (a && a.ok ? "rv-ok" : "rv-bad") + '"><p><strong>' + b(q.q) + "</strong></p>" +
           '<p>' + b(["Correct answer: ", "सही उत्तर: "]) + b(q.o[q.a]) + "</p>" +
-          (a.ok ? "" : "<p>" + b(["Your answer: ", "आपका उत्तर: "]) + b(q.o[a.chosen]) + "</p>") +
+          (!a ? "<p>" + b(["Unanswered", "अनुत्तरित"]) + "</p>" : a.ok ? "" : "<p>" + b(["Your answer: ", "आपका उत्तर: "]) + b(q.o[a.chosen]) + "</p>") +
           "<p class=\"rv-why\">" + b(q.w) + "</p></li>";
       }).join("") + "</ol></details>";
   }
 
   var certData = null;
-  function showResult() {
+  function showResult(issued) {
     var pct = Math.round((score / total) * 100);
     var passed = score >= quiz.pass;
     var html = '<div class="quiz-card quiz-result ' + (passed ? "is-pass" : "is-fail") + '">' +
@@ -154,24 +246,11 @@
     document.getElementById("quiz-retry").addEventListener("click", function () { showIntro(); window.scrollTo(0, 0); });
     if (passed) {
       var canvas = document.getElementById("cert-canvas");
-      var attemptToken, registered;
-      var submission = { quizId: quizId, name: name, phone: phone, answers: answers.map(function (answer) { return answer.chosen; }) };
       function prepare() {
         var status = document.getElementById("cert-status");
         status.textContent = getLang() === "hi" ? "सर्टिफ़िकेट तैयार हो रहा है…" : "Preparing your certificate…";
-        (registered ? Promise.resolve({ status: 201, body: registered }) : (attemptToken ? Promise.resolve(attemptToken) : requestCertificate({ action: "begin", quizId: quizId })
-          .then(function (response) {
-            if (response.status !== 200 || typeof response.body.token !== "string") throw new Error("Attempt unavailable");
-            return response.body.token;
-          }))
-          .then(function (token) {
-            if (document.getElementById("cert-canvas") !== canvas) return null;
-            attemptToken = token;
-            submission.attempt = token;
-            return requestCertificate({ action: "issue", input: submission });
-          }))
-          .then(function (response) {
-            if (document.getElementById("cert-canvas") !== canvas) return;
+        Promise.resolve(issued).then(function (response) {
+          if (document.getElementById("cert-canvas") !== canvas) return;
             var rec = response && response.body;
             if (!rec || response.status !== 201 || !/^AKS-\d{8}-(?:[0-9A-F]{8}|[0-9A-F]{24})$/.test(rec.id) ||
                 !Number.isFinite(Date.parse(rec.date)) || rec.total !== total ||
@@ -182,7 +261,6 @@
               }
               throw new Error("Certificate unavailable");
             }
-            registered = rec;
             return requestCertificate(rec.id).then(async function (lookup) {
               if (document.getElementById("cert-canvas") !== canvas) return;
               var verified = lookup && lookup.body;
@@ -223,10 +301,11 @@
     }
   }
 
-  function requestCertificate(payload) {
+  function requestCertificate(payload, keepalive) {
     return fetch("https://script.google.com/macros/s/AKfycbyVuyo9txOmlOoCPPnzcM3I1gVoQXplDb7xulTIih4G-QG8GI1j_FiaoE5anJzrQBFFXQ/exec", {
       method: "POST", body: typeof payload === "string" ? payload : JSON.stringify(payload), credentials: "omit",
-      referrerPolicy: "no-referrer", cache: "no-store"
+      referrerPolicy: "no-referrer", cache: "no-store", keepalive: !!keepalive,
+      signal: typeof AbortSignal !== "undefined" && AbortSignal.timeout ? AbortSignal.timeout(10000) : undefined
     }).then(function (response) {
       if (!response.ok || !/^application\/json\b/i.test(response.headers.get("content-type") || "")) {
         throw new Error("Unexpected certificate response");
