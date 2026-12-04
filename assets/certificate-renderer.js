@@ -59,7 +59,7 @@
     ctx.drawImage(sig, 366 - sw / 2, 706 - sh / 2, sw, sh);
     label(ctx, data.name, 746, 465, 1000, 84, "italic bold SIZE Georgia, serif", navy);
     label(ctx, data.quiz, 796, 596, 447, 38, "bold SIZE Arial, sans-serif", white);
-    label(ctx, "Score: " + data.score + " / " + data.total + " (" + data.pct + "%)   |   Pass mark: " + data.passMark + " / " + data.total,
+    label(ctx, "Score: " + data.score + " / " + data.total + " (" + data.pct + "%)",
       745, 651, 540, 24, "bold SIZE Arial, sans-serif", navy);
     label(ctx, data.pct + "%", 747, 785, 101, 27, "bold SIZE Arial, sans-serif", white);
     label(ctx, new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", day: "numeric", month: "long", year: "numeric" }).format(data.date),
