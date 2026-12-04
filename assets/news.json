@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-04T04:34:41.218Z",
- "lastAttempt": "2026-12-04T04:34:41.218Z",
+ "lastSuccess": "2026-12-04T05:02:02.821Z",
+ "lastAttempt": "2026-12-04T05:02:02.821Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-04T04:34:41.218Z",
-   "lastSuccess": "2026-12-04T04:34:41.218Z",
+   "checkedAt": "2026-12-04T05:02:02.821Z",
+   "lastSuccess": "2026-12-04T05:02:02.821Z",
    "etag": null,
-   "lastModified": "Fri, 4 Dec 2026 03:52:39 GMT"
+   "lastModified": "Fri, 4 Dec 2026 04:50:04 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-04T04:34:41.218Z",
-   "lastSuccess": "2026-12-04T04:34:41.218Z",
-   "etag": "a828f5aea82c028c97d6b382c3147120",
-   "lastModified": "Fri, 04 Dec 2026 04:27:29 GMT"
+   "checkedAt": "2026-12-04T05:02:02.821Z",
+   "lastSuccess": "2026-12-04T05:02:02.821Z",
+   "etag": "9379a40e17f16d2027e8a25689e8fa66",
+   "lastModified": "Fri, 04 Dec 2026 04:57:29 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-04T04:34:41.218Z",
-   "lastSuccess": "2026-12-04T04:34:41.218Z",
+   "checkedAt": "2026-12-04T05:02:02.821Z",
+   "lastSuccess": "2026-12-04T05:02:02.821Z",
    "etag": null,
    "lastModified": "Thu, 03 Dec 2026 20:01:32 GMT"
   },
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-04T04:34:41.218Z",
-   "lastSuccess": "2026-12-04T04:34:41.218Z",
+   "checkedAt": "2026-12-04T05:02:02.821Z",
+   "lastSuccess": "2026-12-04T05:02:02.821Z",
    "etag": "\"47ed2ff7bd813055f8d8ecfea1fef4b7\"",
    "lastModified": "Thu, 03 Dec 2026 16:51:40 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-04T04:34:41.218Z",
-   "lastSuccess": "2026-12-04T04:34:41.218Z",
+   "checkedAt": "2026-12-04T05:02:02.821Z",
+   "lastSuccess": "2026-12-04T05:02:02.821Z",
    "etag": null,
-   "lastModified": "Fri, 04 Dec 2026 04:34:42 GMT"
+   "lastModified": "Fri, 04 Dec 2026 05:02:03 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,28 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-04T04:34:41.218Z",
-   "lastSuccess": "2026-12-04T04:34:41.218Z",
+   "checkedAt": "2026-12-04T05:02:02.821Z",
+   "lastSuccess": "2026-12-04T05:02:02.821Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "7dc9a163ecc1c162",
+   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-04T04:19:14.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-04T05:02:02.821Z"
+  },
   {
    "id": "5c69e1ec276ba7a0",
    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
@@ -2983,18 +2998,6 @@
     "vuln",
     "attack"
    ],
-   "firstSeen": "2026-11-25T15:33:44.742Z"
-  },
-  {
-   "id": "9488a865db05f78a",
-   "title": "It's a Bot World. We're Just Living in It",
-   "url": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
-   "summary": "Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-11-25T15:20:27.000Z",
-   "categories": [],
    "firstSeen": "2026-11-25T15:33:44.742Z"
   }
  ]
