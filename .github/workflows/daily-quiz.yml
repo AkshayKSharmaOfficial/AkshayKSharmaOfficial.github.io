@@ -1,7 +1,10 @@
 name: Daily cyber quiz
 on:
   schedule:
-    - cron: '30 3 * * *'
+    - cron: '30 3 * * *' # 09:00 IST
+    - cron: '45 3 * * *' # 09:15 IST
+    - cron: '0 4 * * *'  # 09:30 IST
+    - cron: '30 4 * * *' # 10:00 IST
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,8 +25,7 @@ jobs:
       - name: Validate and generate
         run: |
           node --check news-tools/daily-quiz.mjs
-          node news-tools/daily-quiz.mjs --dry-run
-          node news-tools/daily-quiz.mjs
+          node news-tools/daily-quiz.mjs --catch-up
       - name: Stage only quiz additions
         id: stage
         run: |

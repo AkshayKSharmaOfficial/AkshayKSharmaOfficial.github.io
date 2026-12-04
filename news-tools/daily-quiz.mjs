@@ -57,30 +57,57 @@ if(process.argv.includes('--validate-bank')){
   console.log('Validated '+bank.quizzes.length+' daily quizzes');
   process.exit(0);
 }
+const pilotStart=Date.parse('2026-12-03T00:00:00Z');
+const dayMs=86_400_000;
 const override=process.argv.find(arg=>arg.startsWith('--date='))?.slice(7);
 const date=override??new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const utcDate=new Date(date+'T00:00:00Z');
 if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!Number.isFinite(+utcDate)||utcDate.toISOString().slice(0,10)!==date)
   throw Error('Invalid publication date');
-const slug='daily-'+date;
-if(data.quizzes[slug]) {console.log('Already published');process.exit(0);}
-const next=bank.quizzes.find(quiz=>quiz.questions.every(({q})=>
-  q.every((text,language)=>!published[language].has(normalized(text)))));
-if(!next){console.log('No unused quiz available');process.exit(0);}
-const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const b=x=>'<span data-l="en">'+esc(x[0])+'</span><span data-l="hi" lang="hi" hidden>'+esc(x[1])+'</span>';
-const title=next.title;
-const desc=['Test your practical cyber security knowledge.','अपने व्यावहारिक साइबर सुरक्षा ज्ञान की जाँच करें।'];
-let page=template;
-for(const [a,z] of [['ai-based-scams',slug],['AI-Based Scams',esc(title[0])],['AI आधारित ठगी',esc(title[1])],['Understand deepfakes and voice cloning, and how to verify what you see and hear.',esc(desc[0])],['डीपफ़ेक और आवाज़ की नक़ल को समझें, और जो देखें-सुनें उसकी पुष्टि करना सीखें।',esc(desc[1])]])page=page.replaceAll(a,z);
-checkQuizPage(slug,page);
-const index=read(indexPath), marker='<div class="grid grid-3 quiz-grid">';
-if(index.split(marker).length!==2)throw Error('Listing marker changed');
-const card='<a class="card" href="../quiz/'+slug+'/index.html"><span class="quiz-level">'+b(['Daily Quiz','दैनिक क्विज़'])+'</span><h3>'+b(title)+'</h3><p>'+b(desc)+'</p><p class="quiz-meta">'+b(['20 questions · pass 15/20','20 प्रश्न · पास होने के लिए 15/20'])+'</p><span class="card-foot">'+b(['Start quiz','क्विज़ शुरू करें'])+'</span></a>';
-data.quizzes[slug]={...next,title};
-if(process.argv.includes('--dry-run')){console.log('Validated '+slug);process.exit(0);}
-fs.mkdirSync(path.join('quiz',slug),{recursive:true});
-fs.writeFileSync(path.join('quiz',slug,'index.html'),page);
-fs.writeFileSync(dataPath,original.slice(0,pos)+prefix+JSON.stringify(data)+';\n');
-fs.writeFileSync(indexPath,index.replace(marker,marker+'\n'+card));
-console.log('Generated '+slug);
+const targetIndex=(+utcDate-pilotStart)/dayMs;
+const catchUp=process.argv.includes('--catch-up');
+const dryRun=process.argv.includes('--dry-run');
+const first=catchUp?0:targetIndex;
+const last=Math.min(targetIndex,bank.quizzes.length-1);
+let index=read(indexPath);
+for(let slot=Math.max(first,0);slot<=last;slot++){
+  const day=new Date(pilotStart+slot*dayMs).toISOString().slice(0,10);
+  publish(day,bank.quizzes[slot]);
+}
+if(last<Math.max(first,0)) console.log('No pilot quiz due for '+date);
+
+function publish(date,next){
+  const slug='daily-'+date;
+  const file=path.join('quiz',slug,'index.html');
+  const link='href="../quiz/'+slug+'/index.html"';
+  const cardCount=index.split(link).length-1;
+  if(data.quizzes[slug]){
+    if(JSON.stringify(data.quizzes[slug].questions)!==JSON.stringify(next.questions)||cardCount!==1)
+      throw Error('Existing publication conflicts with the pilot schedule: '+slug);
+    console.log('Already published '+slug);
+    return;
+  }
+  if(fs.existsSync(file)||cardCount!==0)
+    throw Error('Partial publication requires review: '+slug);
+  if(next.questions.some(({q})=>q.some((title,language)=>published[language].has(normalized(title)))))
+    throw Error('Scheduled questions are already assigned to another date: '+slug);
+  const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const b=x=>'<span data-l="en">'+esc(x[0])+'</span><span data-l="hi" lang="hi" hidden>'+esc(x[1])+'</span>';
+  const title=next.title;
+  const desc=['Test your practical cyber security knowledge.','अपने व्यावहारिक साइबर सुरक्षा ज्ञान की जाँच करें।'];
+  let page=template;
+  for(const [a,z] of [['ai-based-scams',slug],['AI-Based Scams',esc(title[0])],['AI आधारित ठगी',esc(title[1])],['Understand deepfakes and voice cloning, and how to verify what you see and hear.',esc(desc[0])],['डीपफ़ेक और आवाज़ की नक़ल को समझें, और जो देखें-सुनें उसकी पुष्टि करना सीखें।',esc(desc[1])]])page=page.replaceAll(a,z);
+  checkQuizPage(slug,page);
+  const marker='<div class="grid grid-3 quiz-grid">';
+  if(index.split(marker).length!==2)throw Error('Listing marker changed');
+  const card='<a class="card" href="../quiz/'+slug+'/index.html"><span class="quiz-level">'+b(['Daily Quiz','दैनिक क्विज़'])+'</span><h3>'+b(title)+'</h3><p>'+b(desc)+'</p><p class="quiz-meta">'+b(['20 questions · pass 15/20','20 प्रश्न · पास होने के लिए 15/20'])+'</p><span class="card-foot">'+b(['Start quiz','क्विज़ शुरू करें'])+'</span></a>';
+  data.quizzes[slug]={...next,title};
+  for(const {q} of next.questions) q.forEach((text,language)=>published[language].add(normalized(text)));
+  index=index.replace(marker,marker+'\n'+card);
+  if(dryRun){console.log('Validated '+slug);return;}
+  fs.mkdirSync(path.dirname(file),{recursive:true});
+  fs.writeFileSync(file,page,{flag:'wx'});
+  fs.writeFileSync(dataPath,original.slice(0,pos)+prefix+JSON.stringify(data)+';\n');
+  fs.writeFileSync(indexPath,index);
+  console.log('Generated '+slug);
+}
