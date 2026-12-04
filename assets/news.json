@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-04T14:01:19.206Z",
- "lastAttempt": "2026-12-04T14:01:19.206Z",
+ "lastSuccess": "2026-12-04T22:00:30.610Z",
+ "lastAttempt": "2026-12-04T22:00:30.610Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-04T14:01:19.206Z",
-   "lastSuccess": "2026-12-04T14:01:19.206Z",
+   "checkedAt": "2026-12-04T22:00:30.610Z",
+   "lastSuccess": "2026-12-04T22:00:30.610Z",
    "etag": null,
-   "lastModified": "Fri, 4 Dec 2026 13:28:07 GMT"
+   "lastModified": "Fri, 4 Dec 2026 21:14:06 GMT"
   },
   {
    "id": "bleeping",
@@ -22,20 +22,20 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-04T14:01:19.206Z",
-   "lastSuccess": "2026-12-04T14:01:19.206Z",
-   "etag": "c62b1f335fe0d4b4c0387765c53a5fe0",
-   "lastModified": "Fri, 04 Dec 2026 13:55:26 GMT"
+   "checkedAt": "2026-12-04T22:00:30.610Z",
+   "lastSuccess": "2026-12-04T22:00:30.610Z",
+   "etag": "6ecd5681c769cac81261909b7ea117be",
+   "lastModified": "Fri, 04 Dec 2026 21:56:42 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-04T14:01:19.206Z",
-   "lastSuccess": "2026-12-04T14:01:19.206Z",
+   "checkedAt": "2026-12-04T22:00:30.610Z",
+   "lastSuccess": "2026-12-04T22:00:30.610Z",
    "etag": null,
    "lastModified": "Fri, 04 Dec 2026 13:50:20 GMT"
   },
@@ -46,10 +46,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-04T14:01:19.206Z",
-   "lastSuccess": "2026-12-04T14:01:19.206Z",
-   "etag": "\"502c8878e560560ccfc7952051bb2d82\"",
-   "lastModified": "Fri, 04 Dec 2026 13:49:53 GMT"
+   "checkedAt": "2026-12-04T22:00:30.610Z",
+   "lastSuccess": "2026-12-04T22:00:30.610Z",
+   "etag": "\"39c7c0580004cec78f047a8eadd75eb9\"",
+   "lastModified": "Fri, 04 Dec 2026 15:15:25 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-04T14:01:19.206Z",
-   "lastSuccess": "2026-12-04T14:01:19.206Z",
+   "checkedAt": "2026-12-04T22:00:30.610Z",
+   "lastSuccess": "2026-12-04T22:00:30.610Z",
    "etag": null,
-   "lastModified": "Fri, 04 Dec 2026 14:01:19 GMT"
+   "lastModified": "Fri, 04 Dec 2026 22:00:31 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,171 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-04T14:01:19.206Z",
-   "lastSuccess": "2026-12-04T14:01:19.206Z",
+   "checkedAt": "2026-12-04T22:00:30.610Z",
+   "lastSuccess": "2026-12-04T22:00:30.610Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "e80e67fbcd6926b5",
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-04T21:56:42.000Z",
+   "categories": [
+    "malware",
+    "attack"
+   ],
+   "firstSeen": "2026-12-04T22:00:30.610Z"
+  },
+  {
+   "id": "93f664635003b7a4",
+   "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+   "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+   "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-04T20:39:25.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-04T22:00:30.610Z"
+  },
+  {
+   "id": "eeb06351a6f1a372",
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-04T19:18:19.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-04T22:00:30.610Z"
+  },
+  {
+   "id": "ba33ce4b1b12471f",
+   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-04T18:09:49.000Z",
+   "categories": [],
+   "firstSeen": "2026-12-04T22:00:30.610Z"
+  },
+  {
+   "id": "3ee255a9dd6d4e32",
+   "title": "November's Outages Are a Resilience Wake-up Call",
+   "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+   "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-04T16:25:19.000Z",
+   "categories": [],
+   "firstSeen": "2026-12-04T22:00:30.610Z"
+  },
+  {
+   "id": "aed08a179ce440aa",
+   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-04T16:16:11.000Z",
+   "categories": [
+    "malware",
+    "attack"
+   ],
+   "firstSeen": "2026-12-04T22:00:30.610Z"
+  },
+  {
+   "id": "d6ac87b10eb0611e",
+   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+   "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+   "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities…",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-04T15:13:53.000Z",
+   "categories": [
+    "vuln",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-04T22:00:30.610Z"
+  },
+  {
+   "id": "5023c28e64b215fd",
+   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they…",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-04T15:00:10.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-04T22:00:30.610Z"
+  },
+  {
+   "id": "9642554f994d7f68",
+   "title": "Who's Responsible for the AI Agents Running in Your Network?",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+   "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-04T15:00:00.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-04T22:00:30.610Z"
+  },
+  {
+   "id": "85984880e4858a58",
+   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+   "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-04T14:15:23.000Z",
+   "categories": [
+    "malware",
+    "attack"
+   ],
+   "firstSeen": "2026-12-04T22:00:30.610Z"
+  },
+  {
+   "id": "1c2eae12c5fc54da",
+   "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+   "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+   "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-04T14:14:58.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-04T22:00:30.610Z"
+  },
   {
    "id": "aa7f0e719c8c80a7",
    "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
@@ -119,6 +277,21 @@
     "attack"
    ],
    "firstSeen": "2026-12-04T14:01:19.206Z"
+  },
+  {
+   "id": "129aea584623b97a",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity…",
+   "source": "CISA (US government)",
+   "sourceId": "cisa",
+   "kind": "official",
+   "published": "2026-12-04T12:00:00.000Z",
+   "categories": [
+    "advisory",
+    "vuln"
+   ],
+   "firstSeen": "2026-12-04T22:00:30.610Z"
   },
   {
    "id": "7bb3f130afa2ef00",
@@ -2706,21 +2879,6 @@
    "firstSeen": "2026-11-24T21:51:53.918Z"
   },
   {
-   "id": "3fee6348fd6fbfb2",
-   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect Authorization Vulnerability…",
-   "source": "CISA (US government)",
-   "sourceId": "cisa",
-   "kind": "official",
-   "published": "2026-11-27T12:00:00.000Z",
-   "categories": [
-    "advisory",
-    "vuln"
-   ],
-   "firstSeen": "2026-11-27T20:39:08.700Z"
-  },
-  {
    "id": "c60eeeaa334b435f",
    "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
    "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
@@ -2835,162 +2993,6 @@
     "attack"
    ],
    "firstSeen": "2026-11-27T11:52:33.132Z"
-  },
-  {
-   "id": "d1159dad6f4a83a6",
-   "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-   "summary": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-27T09:08:16.000Z",
-   "categories": [],
-   "firstSeen": "2026-11-27T09:50:28.896Z"
-  },
-  {
-   "id": "3a682d5dd798bf02",
-   "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-   "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-   "summary": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-27T08:06:58.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-11-27T08:44:35.902Z"
-  },
-  {
-   "id": "87f9b5930d3d7c81",
-   "title": "Hex Package Manager Warns of Potential Data Breach",
-   "url": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-   "summary": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. The post Hex Package Manager Warns of Potential Data Breach appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-11-27T07:44:49.000Z",
-   "categories": [
-    "breach",
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-11-27T08:44:35.902Z"
-  },
-  {
-   "id": "d952f398681c05da",
-   "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-   "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-   "summary": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-11-27T07:36:14.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-11-27T08:44:35.902Z"
-  },
-  {
-   "id": "979e934b372966d4",
-   "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-   "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-   "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-11-27T06:04:20.000Z",
-   "categories": [
-    "breach",
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-11-27T07:16:21.112Z"
-  },
-  {
-   "id": "27f1645ed04a4e7e",
-   "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-   "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-   "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-11-27T05:48:20.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-11-27T07:16:21.112Z"
-  },
-  {
-   "id": "be5a85c0eb55c464",
-   "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-   "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-   "summary": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-26T21:06:22.000Z",
-   "categories": [
-    "ai"
-   ],
-   "firstSeen": "2026-11-26T21:50:21.832Z"
-  },
-  {
-   "id": "0b75246ced860331",
-   "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-   "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-   "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-11-26T19:39:57.000Z",
-   "categories": [
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-11-26T20:55:44.829Z"
-  },
-  {
-   "id": "b510f66bd1369a7f",
-   "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-   "url": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-   "summary": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-26T17:58:42.000Z",
-   "categories": [],
-   "firstSeen": "2026-11-26T18:52:27.869Z"
-  },
-  {
-   "id": "ce082820261970e8",
-   "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-   "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-   "summary": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-26T17:15:27.000Z",
-   "categories": [
-    "phishing"
-   ],
-   "firstSeen": "2026-11-26T17:51:15.815Z"
-  },
-  {
-   "id": "64b3d030b3f49e9d",
-   "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
-   "url": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
-   "summary": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information. The post FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’ appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-11-26T17:06:55.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-11-26T17:51:15.815Z"
   }
  ]
 }
