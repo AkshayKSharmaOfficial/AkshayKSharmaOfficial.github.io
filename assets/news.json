@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-03T20:15:33.517Z",
- "lastAttempt": "2026-12-03T20:15:33.517Z",
+ "lastSuccess": "2026-12-04T04:34:41.218Z",
+ "lastAttempt": "2026-12-04T04:34:41.218Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T20:15:33.517Z",
-   "lastSuccess": "2026-12-03T20:15:33.517Z",
+   "checkedAt": "2026-12-04T04:34:41.218Z",
+   "lastSuccess": "2026-12-04T04:34:41.218Z",
    "etag": null,
-   "lastModified": "Thu, 3 Dec 2026 17:43:58 GMT"
+   "lastModified": "Fri, 4 Dec 2026 03:52:39 GMT"
   },
   {
    "id": "bleeping",
@@ -22,20 +22,20 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T20:15:33.517Z",
-   "lastSuccess": "2026-12-03T20:15:33.517Z",
-   "etag": "236f8689db50d33ca4e01b8d5f86649c",
-   "lastModified": "Thu, 03 Dec 2026 20:11:42 GMT"
+   "checkedAt": "2026-12-04T04:34:41.218Z",
+   "lastSuccess": "2026-12-04T04:34:41.218Z",
+   "etag": "a828f5aea82c028c97d6b382c3147120",
+   "lastModified": "Fri, 04 Dec 2026 04:27:29 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T20:15:33.517Z",
-   "lastSuccess": "2026-12-03T20:15:33.517Z",
+   "checkedAt": "2026-12-04T04:34:41.218Z",
+   "lastSuccess": "2026-12-04T04:34:41.218Z",
    "etag": null,
    "lastModified": "Thu, 03 Dec 2026 20:01:32 GMT"
   },
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T20:15:33.517Z",
-   "lastSuccess": "2026-12-03T20:15:33.517Z",
+   "checkedAt": "2026-12-04T04:34:41.218Z",
+   "lastSuccess": "2026-12-04T04:34:41.218Z",
    "etag": "\"47ed2ff7bd813055f8d8ecfea1fef4b7\"",
    "lastModified": "Thu, 03 Dec 2026 16:51:40 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T20:15:33.517Z",
-   "lastSuccess": "2026-12-03T20:15:33.517Z",
+   "checkedAt": "2026-12-04T04:34:41.218Z",
+   "lastSuccess": "2026-12-04T04:34:41.218Z",
    "etag": null,
-   "lastModified": "Thu, 03 Dec 2026 20:15:34 GMT"
+   "lastModified": "Fri, 04 Dec 2026 04:34:42 GMT"
   },
   {
    "id": "cisa",
@@ -70,16 +70,130 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-03T20:15:33.517Z",
-   "lastSuccess": "2026-12-03T20:15:33.517Z",
+   "checkedAt": "2026-12-04T04:34:41.218Z",
+   "lastSuccess": "2026-12-04T04:34:41.218Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
   {
+   "id": "5c69e1ec276ba7a0",
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-04T01:08:48.000Z",
+   "categories": [
+    "breach",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-04T04:34:41.218Z"
+  },
+  {
+   "id": "4ea6fe019298b7be",
+   "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
+   "url": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
+   "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-03T22:51:31.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-04T04:34:41.218Z"
+  },
+  {
+   "id": "d7f02542eb5ea58c",
+   "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
+   "url": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
+   "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-03T22:27:31.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-04T04:34:41.218Z"
+  },
+  {
+   "id": "9d8b62cf9ddf403c",
+   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+   "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-03T22:14:03.000Z",
+   "categories": [],
+   "firstSeen": "2026-12-04T04:34:41.218Z"
+  },
+  {
+   "id": "ce29125cd6a5dd3f",
+   "title": "American Bar Association battles AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-03T21:39:06.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-04T04:34:41.218Z"
+  },
+  {
+   "id": "8bee203626ca7d3c",
+   "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
+   "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+   "summary": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-03T21:23:04.000Z",
+   "categories": [
+    "ransomware"
+   ],
+   "firstSeen": "2026-12-04T04:34:41.218Z"
+  },
+  {
+   "id": "4ce9ffdc2ba9d3af",
+   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+   "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-03T21:04:26.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-04T04:34:41.218Z"
+  },
+  {
+   "id": "77ad86a514e43dfa",
+   "title": "What We Missed: 1Password Breached Via GitHub Account",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-03T20:50:06.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-04T04:34:41.218Z"
+  },
+  {
    "id": "a4cff1139766222f",
-   "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+   "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
    "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
    "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
    "source": "BleepingComputer",
@@ -91,6 +205,37 @@
     "attack"
    ],
    "firstSeen": "2026-12-03T19:22:22.560Z"
+  },
+  {
+   "id": "dcfb10888b4cb3bf",
+   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+   "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-03T18:23:43.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-04T04:34:41.218Z"
+  },
+  {
+   "id": "b49b0e0e128c415a",
+   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-03T17:45:35.000Z",
+   "categories": [
+    "vuln",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-04T04:34:41.218Z"
   },
   {
    "id": "5aaea9ffd02216e8",
@@ -313,6 +458,22 @@
     "breach"
    ],
    "firstSeen": "2026-12-03T13:18:13.731Z"
+  },
+  {
+   "id": "20f532ea8ed7bd9b",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber…",
+   "source": "CISA (US government)",
+   "sourceId": "cisa",
+   "kind": "official",
+   "published": "2026-12-03T12:00:00.000Z",
+   "categories": [
+    "advisory",
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-04T04:34:41.218Z"
   },
   {
    "id": "971f3052012fccc7",
@@ -2835,162 +2996,6 @@
    "published": "2026-11-25T15:20:27.000Z",
    "categories": [],
    "firstSeen": "2026-11-25T15:33:44.742Z"
-  },
-  {
-   "id": "04daa00ef39d1a4e",
-   "title": "More Pentests Without More Pentesters: Where AI Safely Helps",
-   "url": "https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/",
-   "summary": "Penetration testers spend a significant portion of their engagements on documentation, reporting, and other tasks outside of testing. PentestPad explains how AI can reduce this workload, help teams handle more engagements, and keep sensitive client data within their own…",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-25T15:00:10.000Z",
-   "categories": [
-    "ai"
-   ],
-   "firstSeen": "2026-11-25T15:33:44.742Z"
-  },
-  {
-   "id": "367bae174f5a346c",
-   "title": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
-   "url": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
-   "summary": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-11-25T15:00:00.000Z",
-   "categories": [
-    "ai"
-   ],
-   "firstSeen": "2026-11-25T04:26:38.064Z"
-  },
-  {
-   "id": "9545122a34a59466",
-   "title": "InfraTrust warns of exploited supply chain flaws in network appliances",
-   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/",
-   "summary": "Eclypsium's November InfraTrust report warns that most infrastructure security advisories addressing exploited vulnerabilities over the past month involve flaws in third-party software bundled into products rather than code developed by the vendors themselves. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-25T15:00:00.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-11-25T15:33:44.742Z"
-  },
-  {
-   "id": "c4f3b222e86a1fba",
-   "title": "ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties",
-   "url": "https://www.securityweek.com/shinyhunters-claims-comeback-new-inception-group-rejects-alleged-ties/",
-   "summary": "An account tied to ShinyHunters announced the group’s return, as Okta spots possible links between Inception and ShinyHunters hackers. The post ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-11-25T14:15:25.000Z",
-   "categories": [
-    "ransomware",
-    "attack"
-   ],
-   "firstSeen": "2026-11-25T14:19:46.601Z"
-  },
-  {
-   "id": "ee8b689519301da6",
-   "title": "AI Is Exposing Problems Security Has Lived With for Years",
-   "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
-   "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-11-25T14:06:06.000Z",
-   "categories": [
-    "ai"
-   ],
-   "firstSeen": "2026-11-28T21:17:40.814Z"
-  },
-  {
-   "id": "6e88c7d778dbafc1",
-   "title": "Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
-   "summary": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-11-25T14:00:00.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-11-25T14:19:46.601Z"
-  },
-  {
-   "id": "df6e699f095b517c",
-   "title": "US Treasury’s FinCEN Disconnects Systems Following Cyber Incident",
-   "url": "https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/",
-   "summary": "FinCEN has extended deadlines for filers affected by the disruptions while it is investigating the incident. The post US Treasury’s FinCEN Disconnects Systems Following Cyber Incident appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-11-25T13:39:21.000Z",
-   "categories": [],
-   "firstSeen": "2026-11-25T14:19:46.601Z"
-  },
-  {
-   "id": "dbebe18ca5cdfe8a",
-   "title": "Ground Truth: CISO Matt Martin on Building a Real Security Program Without an Enterprise Budget",
-   "url": "https://www.securityweek.com/ground-truth-ciso-matt-martin-on-building-a-real-security-program-without-an-enterprise-budget/",
-   "summary": "Matthew Martin is Chief Information Security and Privacy Officer at Western Carolina University. The post Ground Truth: CISO Matt Martin on Building a Real Security Program Without an Enterprise Budget appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-11-25T13:30:00.000Z",
-   "categories": [
-    "breach"
-   ],
-   "firstSeen": "2026-11-25T14:19:46.601Z"
-  },
-  {
-   "id": "27873297949c895b",
-   "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-   "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-   "summary": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-11-25T12:48:54.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-11-25T14:19:46.601Z"
-  },
-  {
-   "id": "b72d4a699599c9ac",
-   "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-   "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-   "summary": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the bureau said on Tuesday. As a precaution, it has taken some systems offline. The…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-11-25T12:30:08.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-11-25T14:19:46.601Z"
-  },
-  {
-   "id": "27cc55b396359ab6",
-   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800A Series Improper Input Validation…",
-   "source": "CISA (US government)",
-   "sourceId": "cisa",
-   "kind": "official",
-   "published": "2026-11-25T12:00:00.000Z",
-   "categories": [
-    "advisory",
-    "vuln"
-   ],
-   "firstSeen": "2026-11-25T21:53:40.263Z"
   }
  ]
 }
