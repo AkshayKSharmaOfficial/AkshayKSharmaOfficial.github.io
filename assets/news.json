@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-05T13:10:26.141Z",
- "lastAttempt": "2026-12-05T13:10:26.141Z",
+ "lastSuccess": "2026-12-05T20:56:11.140Z",
+ "lastAttempt": "2026-12-05T20:56:11.140Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-05T13:10:26.141Z",
-   "lastSuccess": "2026-12-05T13:10:26.141Z",
+   "checkedAt": "2026-12-05T20:56:11.140Z",
+   "lastSuccess": "2026-12-05T20:56:11.140Z",
    "etag": null,
-   "lastModified": "Sat, 5 Dec 2026 13:04:44 GMT"
+   "lastModified": "Sat, 5 Dec 2026 20:19:03 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-05T13:10:26.141Z",
-   "lastSuccess": "2026-12-05T13:10:26.141Z",
-   "etag": "fe21d06ed004fd5fbcdff3007e7f35c9",
-   "lastModified": "Sat, 05 Dec 2026 13:09:51 GMT"
+   "checkedAt": "2026-12-05T20:56:11.140Z",
+   "lastSuccess": "2026-12-05T20:56:11.140Z",
+   "etag": "710c4983aec5ab267edc2c714bf0017b",
+   "lastModified": "Sat, 05 Dec 2026 20:54:36 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-05T13:10:26.141Z",
-   "lastSuccess": "2026-12-05T13:10:26.141Z",
+   "checkedAt": "2026-12-05T20:56:11.140Z",
+   "lastSuccess": "2026-12-05T20:56:11.140Z",
    "etag": null,
    "lastModified": "Sat, 05 Dec 2026 03:36:59 GMT"
   },
@@ -43,13 +43,13 @@
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-05T13:10:26.141Z",
-   "lastSuccess": "2026-12-05T13:10:26.141Z",
-   "etag": "\"39c7c0580004cec78f047a8eadd75eb9\"",
-   "lastModified": "Fri, 04 Dec 2026 15:15:25 GMT"
+   "checkedAt": "2026-12-05T20:56:11.140Z",
+   "lastSuccess": "2026-12-05T20:56:11.140Z",
+   "etag": "\"8089009deed0ae876483186b66b3197f\"",
+   "lastModified": "Sat, 05 Dec 2026 18:48:26 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-05T13:10:26.141Z",
-   "lastSuccess": "2026-12-05T13:10:26.141Z",
+   "checkedAt": "2026-12-05T20:56:11.140Z",
+   "lastSuccess": "2026-12-05T20:56:11.140Z",
    "etag": null,
-   "lastModified": "Sat, 05 Dec 2026 13:10:26 GMT"
+   "lastModified": "Sat, 05 Dec 2026 20:56:11 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,115 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-05T13:10:26.141Z",
-   "lastSuccess": "2026-12-05T13:10:26.141Z",
+   "checkedAt": "2026-12-05T20:56:11.140Z",
+   "lastSuccess": "2026-12-05T20:56:11.140Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "d56c169df22278cd",
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-05T20:33:30.000Z",
+   "categories": [
+    "breach",
+    "vuln"
+   ],
+   "firstSeen": "2026-12-05T20:56:11.140Z"
+  },
+  {
+   "id": "dd755e30131071cb",
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-05T19:29:11.000Z",
+   "categories": [
+    "vuln",
+    "ai"
+   ],
+   "firstSeen": "2026-12-05T20:56:11.140Z"
+  },
+  {
+   "id": "aef9aea9c01b0651",
+   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-05T18:48:22.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-05T20:56:11.140Z"
+  },
+  {
+   "id": "5c77d82f12d5ea51",
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-05T18:12:30.000Z",
+   "categories": [
+    "vuln",
+    "ai"
+   ],
+   "firstSeen": "2026-12-05T20:56:11.140Z"
+  },
+  {
+   "id": "3ccc371bffd4038a",
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-05T17:28:53.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-05T20:56:11.140Z"
+  },
+  {
+   "id": "2bd1d1ed11177e9f",
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-05T15:05:15.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-05T20:56:11.140Z"
+  },
+  {
+   "id": "8713aee2c6e0c49a",
+   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "summary": "[...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-05T14:10:19.000Z",
+   "categories": [
+    "phishing"
+   ],
+   "firstSeen": "2026-12-05T20:56:11.140Z"
+  },
   {
    "id": "400e7dc88988082e",
    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -191,6 +293,34 @@
     "attack"
    ],
    "firstSeen": "2026-12-04T22:00:30.610Z"
+  },
+  {
+   "id": "8ce3320ac3e6695e",
+   "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+   "url": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+   "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-04T18:59:17.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-05T20:56:11.140Z"
+  },
+  {
+   "id": "f2068d64d9222f56",
+   "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+   "url": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+   "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-04T18:15:04.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-05T20:56:11.140Z"
   },
   {
    "id": "ba33ce4b1b12471f",
@@ -2864,135 +2994,6 @@
     "attack"
    ],
    "firstSeen": "2026-11-27T17:38:33.096Z"
-  },
-  {
-   "id": "f8d16e3a9875054e",
-   "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
-   "url": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
-   "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-11-27T15:27:20.000Z",
-   "categories": [
-    "ai",
-    "india"
-   ],
-   "firstSeen": "2026-11-27T16:39:42.312Z"
-  },
-  {
-   "id": "709cdba78f722590",
-   "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-   "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-   "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-27T15:09:40.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-11-27T15:30:05.034Z"
-  },
-  {
-   "id": "8ccc7fdced851fc8",
-   "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-   "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-   "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these…",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-27T15:00:10.000Z",
-   "categories": [],
-   "firstSeen": "2026-11-27T15:30:05.034Z"
-  },
-  {
-   "id": "2cb7eb2edea44be5",
-   "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-   "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-   "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-27T14:22:06.000Z",
-   "categories": [
-    "breach"
-   ],
-   "firstSeen": "2026-11-27T14:27:03.096Z"
-  },
-  {
-   "id": "dcbff854c2236213",
-   "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-   "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-11-27T14:00:00.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-11-24T21:51:53.918Z"
-  },
-  {
-   "id": "c60eeeaa334b435f",
-   "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-   "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-   "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-11-27T11:49:34.000Z",
-   "categories": [
-    "malware",
-    "attack"
-   ],
-   "firstSeen": "2026-11-27T14:27:03.096Z"
-  },
-  {
-   "id": "efadfdb9012f697d",
-   "title": "Microsoft removes WSUS server role in Windows Server 2028",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-   "summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-27T11:18:36.000Z",
-   "categories": [],
-   "firstSeen": "2026-11-27T11:52:33.132Z"
-  },
-  {
-   "id": "aacff82517138081",
-   "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-   "url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-   "summary": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities…",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-11-27T11:00:00.000Z",
-   "categories": [
-    "ransomware",
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-11-27T11:52:33.132Z"
-  },
-  {
-   "id": "982bfc2fadcbc685",
-   "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-   "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-   "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-11-27T10:32:18.000Z",
-   "categories": [
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-11-27T11:52:33.132Z"
   }
  ]
 }
