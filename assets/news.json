@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-05T03:39:12.654Z",
- "lastAttempt": "2026-12-05T03:39:12.654Z",
+ "lastSuccess": "2026-12-05T12:38:53.865Z",
+ "lastAttempt": "2026-12-05T12:38:53.865Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-05T03:39:12.654Z",
-   "lastSuccess": "2026-12-05T03:39:12.654Z",
+   "checkedAt": "2026-12-05T12:38:53.865Z",
+   "lastSuccess": "2026-12-05T12:38:53.865Z",
    "etag": null,
-   "lastModified": "Sat, 5 Dec 2026 03:31:21 GMT"
+   "lastModified": "Sat, 5 Dec 2026 11:40:42 GMT"
   },
   {
    "id": "bleeping",
@@ -22,20 +22,20 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-05T03:39:12.654Z",
-   "lastSuccess": "2026-12-05T03:39:12.654Z",
-   "etag": "e9a73f6287ee48b42c1be549d4e935d5",
-   "lastModified": "Sat, 05 Dec 2026 03:29:51 GMT"
+   "checkedAt": "2026-12-05T12:38:53.865Z",
+   "lastSuccess": "2026-12-05T12:38:53.865Z",
+   "etag": "bbd3ea767475e6291cd595cd3da51278",
+   "lastModified": "Sat, 05 Dec 2026 12:29:51 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-05T03:39:12.654Z",
-   "lastSuccess": "2026-12-05T03:39:12.654Z",
+   "checkedAt": "2026-12-05T12:38:53.865Z",
+   "lastSuccess": "2026-12-05T12:38:53.865Z",
    "etag": null,
    "lastModified": "Sat, 05 Dec 2026 03:36:59 GMT"
   },
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-05T03:39:12.654Z",
-   "lastSuccess": "2026-12-05T03:39:12.654Z",
+   "checkedAt": "2026-12-05T12:38:53.865Z",
+   "lastSuccess": "2026-12-05T12:38:53.865Z",
    "etag": "\"39c7c0580004cec78f047a8eadd75eb9\"",
    "lastModified": "Fri, 04 Dec 2026 15:15:25 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-05T03:39:12.654Z",
-   "lastSuccess": "2026-12-05T03:39:12.654Z",
+   "checkedAt": "2026-12-05T12:38:53.865Z",
+   "lastSuccess": "2026-12-05T12:38:53.865Z",
    "etag": null,
-   "lastModified": "Sat, 05 Dec 2026 03:39:13 GMT"
+   "lastModified": "Sat, 05 Dec 2026 12:38:54 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,83 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-05T03:39:12.654Z",
-   "lastSuccess": "2026-12-05T03:39:12.654Z",
+   "checkedAt": "2026-12-05T12:38:53.865Z",
+   "lastSuccess": "2026-12-05T12:38:53.865Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "400e7dc88988082e",
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-05T11:17:01.000Z",
+   "categories": [],
+   "firstSeen": "2026-12-04T14:01:19.206Z"
+  },
+  {
+   "id": "c35a2012f81e6001",
+   "title": "The State of Cybersecurity in the Age of AI",
+   "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-05T11:16:48.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-05T12:38:53.865Z"
+  },
+  {
+   "id": "c73bbbf48813a4cb",
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-05T11:04:59.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-05T12:38:53.865Z"
+  },
+  {
+   "id": "7f0a00258ceb5ee5",
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-05T05:55:22.000Z",
+   "categories": [
+    "malware"
+   ],
+   "firstSeen": "2026-12-05T12:38:53.865Z"
+  },
+  {
+   "id": "161b9f91c0fec8d8",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-05T05:51:09.000Z",
+   "categories": [
+    "vuln"
+   ],
+   "firstSeen": "2026-12-05T12:38:53.865Z"
+  },
   {
    "id": "e80e67fbcd6926b5",
    "title": "G.SKILL website hacked to distribute malware in software downloads",
@@ -394,18 +464,6 @@
     "ransomware",
     "attack"
    ],
-   "firstSeen": "2026-12-04T14:01:19.206Z"
-  },
-  {
-   "id": "400e7dc88988082e",
-   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-04T09:56:39.000Z",
-   "categories": [],
    "firstSeen": "2026-12-04T14:01:19.206Z"
   },
   {
@@ -2932,64 +2990,6 @@
    "published": "2026-11-27T10:32:18.000Z",
    "categories": [
     "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-11-27T11:52:33.132Z"
-  },
-  {
-   "id": "44ad15a57f706a32",
-   "title": "Drupal warns of new site takeover flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-   "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-27T10:10:15.000Z",
-   "categories": [
-    "breach",
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-11-27T10:51:59.024Z"
-  },
-  {
-   "id": "54a3f8ec0451c43d",
-   "title": "SAP confirms security incident after suspicious GitHub activity",
-   "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-   "summary": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-27T09:56:36.000Z",
-   "categories": [],
-   "firstSeen": "2026-11-27T10:51:59.024Z"
-  },
-  {
-   "id": "043d692b68dde722",
-   "title": "100,000 Potentially Impacted by Colorado Data Breach",
-   "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-   "summary": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data. The post 100,000 Potentially Impacted by Colorado Data Breach appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-11-27T09:30:54.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-11-27T09:50:28.896Z"
-  },
-  {
-   "id": "d8fcf47e119ce6e7",
-   "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-   "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-   "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-11-27T09:29:30.000Z",
-   "categories": [
-    "malware",
     "attack"
    ],
    "firstSeen": "2026-11-27T11:52:33.132Z"
