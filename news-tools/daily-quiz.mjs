@@ -76,6 +76,21 @@ for(let slot=Math.max(first,0);slot<=last;slot++){
 }
 if(last<Math.max(first,0)) console.log('No pilot quiz due for '+date);
 
+
+if(!dryRun){
+  const homepage=read('index.html');
+  const listed=new Set(Array.from(index.matchAll(/href="\.\.\/quiz\/([a-z0-9-]+)\/index\.html"/g), match=>match[1]));
+  const quizzes=Object.entries(data.quizzes).filter(([id])=>
+    listed.has(id)&&(!id.startsWith('daily-')||id.slice(6)<=date));
+  const questions=quizzes.reduce((sum,[,quiz])=>sum+quiz.questions.length,0);
+  const updated=homepage.replace(/data-count="\d+">\d+(?=<\/span><\/span><span class="impact-label"><span data-l="en">(Quizzes with certificates|Quiz questions)<\/span>)/g,
+    (_,label)=>{
+      const count=label==='Quizzes with certificates'?quizzes.length:questions;
+      return 'data-count="'+count+'">'+count;
+    });
+  if(updated!==homepage) fs.writeFileSync('index.html',updated);
+}
+
 function publish(date,next){
   const slug='daily-'+date;
   const file=path.join('quiz',slug,'index.html');
