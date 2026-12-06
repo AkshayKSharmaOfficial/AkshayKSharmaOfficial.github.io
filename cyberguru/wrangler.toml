@@ -1,0 +1,20 @@
+name = "cyberguru-ai-staging"
+main = "worker.mjs"
+compatibility_date = "2026-12-06"
+workers_dev = true
+
+[ai]
+binding = "AI"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[ratelimits]]
+name = "CHAT_LIMIT"
+namespace_id = "9017"
+simple = { limit = 5, period = 60 }
+
+[observability]
+enabled = false
