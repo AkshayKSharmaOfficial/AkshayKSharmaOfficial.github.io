@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-06T10:29:55.037Z",
- "lastAttempt": "2026-12-06T10:29:55.037Z",
+ "lastSuccess": "2026-12-06T18:50:53.233Z",
+ "lastAttempt": "2026-12-06T18:50:53.233Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-06T10:29:55.037Z",
-   "lastSuccess": "2026-12-06T10:29:55.037Z",
+   "checkedAt": "2026-12-06T18:50:53.233Z",
+   "lastSuccess": "2026-12-06T18:50:53.233Z",
    "etag": null,
-   "lastModified": "Sun, 6 Dec 2026 09:17:06 GMT"
+   "lastModified": "Sun, 6 Dec 2026 17:50:17 GMT"
   },
   {
    "id": "bleeping",
@@ -22,20 +22,20 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-06T10:29:55.037Z",
-   "lastSuccess": "2026-12-06T10:29:55.037Z",
-   "etag": "776ae880374a8142d40e6f513d6f78a6",
-   "lastModified": "Sun, 06 Dec 2026 10:26:19 GMT"
+   "checkedAt": "2026-12-06T18:50:53.233Z",
+   "lastSuccess": "2026-12-06T18:50:53.233Z",
+   "etag": "a0ead7b2f8bcffa88a82ba8f657f2b6d",
+   "lastModified": "Sun, 06 Dec 2026 18:44:33 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-06T10:29:55.037Z",
-   "lastSuccess": "2026-12-06T10:29:55.037Z",
+   "checkedAt": "2026-12-06T18:50:53.233Z",
+   "lastSuccess": "2026-12-06T18:50:53.233Z",
    "etag": null,
    "lastModified": "Sun, 06 Dec 2026 10:22:03 GMT"
   },
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-06T10:29:55.037Z",
-   "lastSuccess": "2026-12-06T10:29:55.037Z",
+   "checkedAt": "2026-12-06T18:50:53.233Z",
+   "lastSuccess": "2026-12-06T18:50:53.233Z",
    "etag": "\"8089009deed0ae876483186b66b3197f\"",
    "lastModified": "Sat, 05 Dec 2026 18:48:26 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-06T10:29:55.037Z",
-   "lastSuccess": "2026-12-06T10:29:55.037Z",
+   "checkedAt": "2026-12-06T18:50:53.233Z",
+   "lastSuccess": "2026-12-06T18:50:53.233Z",
    "etag": null,
-   "lastModified": "Sun, 06 Dec 2026 10:29:55 GMT"
+   "lastModified": "Sun, 06 Dec 2026 18:50:53 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,58 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-06T10:29:55.037Z",
-   "lastSuccess": "2026-12-06T10:29:55.037Z",
+   "checkedAt": "2026-12-06T18:50:53.233Z",
+   "lastSuccess": "2026-12-06T18:50:53.233Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "da8ca6ab86c57ac0",
+   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-06T18:36:49.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-06T18:50:53.233Z"
+  },
+  {
+   "id": "1f67c9141c736e31",
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-06T17:23:14.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-06T18:50:53.233Z"
+  },
+  {
+   "id": "6a56e2f7ca6847f2",
+   "title": "Monash IVF data breach exposes fertility, patient data",
+   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-06T15:13:25.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-06T18:50:53.233Z"
+  },
   {
    "id": "d56c169df22278cd",
    "title": "Mixpanel discloses new security breach impacting customers",
@@ -2950,50 +2995,6 @@
     "attack"
    ],
    "firstSeen": "2026-11-27T19:43:36.294Z"
-  },
-  {
-   "id": "b14c8889fde6c0b3",
-   "title": "New Boston Scientific data breach exposes personal, medical info",
-   "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-   "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-27T18:57:42.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-11-27T19:43:36.294Z"
-  },
-  {
-   "id": "1bd0a06e1829b1fa",
-   "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-   "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-   "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-27T17:06:13.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-11-27T17:38:33.096Z"
-  },
-  {
-   "id": "a061202fd8df49d8",
-   "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-   "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-   "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-11-27T16:36:11.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-11-27T17:38:33.096Z"
   }
  ]
 }
