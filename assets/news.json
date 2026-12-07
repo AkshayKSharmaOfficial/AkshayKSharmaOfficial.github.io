@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-06T18:50:53.233Z",
- "lastAttempt": "2026-12-06T18:50:53.233Z",
+ "lastSuccess": "2026-12-07T01:03:00.932Z",
+ "lastAttempt": "2026-12-07T01:03:00.932Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-06T18:50:53.233Z",
-   "lastSuccess": "2026-12-06T18:50:53.233Z",
+   "checkedAt": "2026-12-07T01:03:00.932Z",
+   "lastSuccess": "2026-12-07T01:03:00.932Z",
    "etag": null,
-   "lastModified": "Sun, 6 Dec 2026 17:50:17 GMT"
+   "lastModified": "Mon, 7 Dec 2026 00:50:26 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-06T18:50:53.233Z",
-   "lastSuccess": "2026-12-06T18:50:53.233Z",
-   "etag": "a0ead7b2f8bcffa88a82ba8f657f2b6d",
-   "lastModified": "Sun, 06 Dec 2026 18:44:33 GMT"
+   "checkedAt": "2026-12-07T01:03:00.932Z",
+   "lastSuccess": "2026-12-07T01:03:00.932Z",
+   "etag": "c55ef3f26417580043ee52a45243b8b8",
+   "lastModified": "Mon, 07 Dec 2026 00:58:29 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-06T18:50:53.233Z",
-   "lastSuccess": "2026-12-06T18:50:53.233Z",
+   "checkedAt": "2026-12-07T01:03:00.932Z",
+   "lastSuccess": "2026-12-07T01:03:00.932Z",
    "etag": null,
    "lastModified": "Sun, 06 Dec 2026 10:22:03 GMT"
   },
@@ -43,13 +43,13 @@
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-06T18:50:53.233Z",
-   "lastSuccess": "2026-12-06T18:50:53.233Z",
-   "etag": "\"8089009deed0ae876483186b66b3197f\"",
-   "lastModified": "Sat, 05 Dec 2026 18:48:26 GMT"
+   "checkedAt": "2026-12-07T01:03:00.932Z",
+   "lastSuccess": "2026-12-07T01:03:00.932Z",
+   "etag": "\"7e027c23fa67927ad63c7ec2e6dfb10e\"",
+   "lastModified": "Sun, 06 Dec 2026 19:09:35 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-06T18:50:53.233Z",
-   "lastSuccess": "2026-12-06T18:50:53.233Z",
+   "checkedAt": "2026-12-07T01:03:00.932Z",
+   "lastSuccess": "2026-12-07T01:03:00.932Z",
    "etag": null,
-   "lastModified": "Sun, 06 Dec 2026 18:50:53 GMT"
+   "lastModified": "Mon, 07 Dec 2026 01:03:01 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,44 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-06T18:50:53.233Z",
-   "lastSuccess": "2026-12-06T18:50:53.233Z",
+   "checkedAt": "2026-12-07T01:03:00.932Z",
+   "lastSuccess": "2026-12-07T01:03:00.932Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "1557a1d6fad35421",
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-06T21:27:55.000Z",
+   "categories": [
+    "vuln",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-07T01:03:00.932Z"
+  },
+  {
+   "id": "89d8536d1f515e33",
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-06T21:01:30.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-07T01:03:00.932Z"
+  },
   {
    "id": "da8ca6ab86c57ac0",
    "title": "Principal Financial Group hit by cyberattack, takes systems offline",
@@ -2967,34 +2998,6 @@
     "attack"
    ],
    "firstSeen": "2026-11-28T16:25:06.765Z"
-  },
-  {
-   "id": "98be6a877e816947",
-   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-   "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-   "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-11-28T08:08:11.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-11-28T08:47:02.340Z"
-  },
-  {
-   "id": "33328005737f1649",
-   "title": "pCloud confirms password manager hack after suspicious login alerts",
-   "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-   "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-27T19:26:04.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-11-27T19:43:36.294Z"
   }
  ]
 }
