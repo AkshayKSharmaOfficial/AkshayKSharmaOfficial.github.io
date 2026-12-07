@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-07T01:03:00.932Z",
- "lastAttempt": "2026-12-07T01:03:00.932Z",
+ "lastSuccess": "2026-12-07T09:52:10.485Z",
+ "lastAttempt": "2026-12-07T09:52:10.485Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-07T01:03:00.932Z",
-   "lastSuccess": "2026-12-07T01:03:00.932Z",
+   "checkedAt": "2026-12-07T09:52:10.485Z",
+   "lastSuccess": "2026-12-07T09:52:10.485Z",
    "etag": null,
-   "lastModified": "Mon, 7 Dec 2026 00:50:26 GMT"
+   "lastModified": "Mon, 7 Dec 2026 08:37:23 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-07T01:03:00.932Z",
-   "lastSuccess": "2026-12-07T01:03:00.932Z",
-   "etag": "c55ef3f26417580043ee52a45243b8b8",
-   "lastModified": "Mon, 07 Dec 2026 00:58:29 GMT"
+   "checkedAt": "2026-12-07T09:52:10.485Z",
+   "lastSuccess": "2026-12-07T09:52:10.485Z",
+   "etag": "9f4a10d6ad84558630cd40ac66e37aae",
+   "lastModified": "Mon, 07 Dec 2026 09:42:49 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-07T01:03:00.932Z",
-   "lastSuccess": "2026-12-07T01:03:00.932Z",
+   "checkedAt": "2026-12-07T09:52:10.485Z",
+   "lastSuccess": "2026-12-07T09:52:10.485Z",
    "etag": null,
    "lastModified": "Sun, 06 Dec 2026 10:22:03 GMT"
   },
@@ -46,10 +46,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-07T01:03:00.932Z",
-   "lastSuccess": "2026-12-07T01:03:00.932Z",
-   "etag": "\"7e027c23fa67927ad63c7ec2e6dfb10e\"",
-   "lastModified": "Sun, 06 Dec 2026 19:09:35 GMT"
+   "checkedAt": "2026-12-07T09:52:10.485Z",
+   "lastSuccess": "2026-12-07T09:52:10.485Z",
+   "etag": "\"a4b92fbaa58ec8a52b30d1a44dd348da\"",
+   "lastModified": "Mon, 07 Dec 2026 09:35:04 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-07T01:03:00.932Z",
-   "lastSuccess": "2026-12-07T01:03:00.932Z",
+   "checkedAt": "2026-12-07T09:52:10.485Z",
+   "lastSuccess": "2026-12-07T09:52:10.485Z",
    "etag": null,
-   "lastModified": "Mon, 07 Dec 2026 01:03:01 GMT"
+   "lastModified": "Mon, 07 Dec 2026 09:52:10 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,117 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-07T01:03:00.932Z",
-   "lastSuccess": "2026-12-07T01:03:00.932Z",
+   "checkedAt": "2026-12-07T09:52:10.485Z",
+   "lastSuccess": "2026-12-07T09:52:10.485Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "b1e8a79bd0c6e152",
+   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+   "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+   "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-07T09:35:00.000Z",
+   "categories": [
+    "vuln",
+    "ai"
+   ],
+   "firstSeen": "2026-12-07T09:52:10.485Z"
+  },
+  {
+   "id": "d62ae686d6bdd342",
+   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-07T09:34:17.000Z",
+   "categories": [
+    "vuln"
+   ],
+   "firstSeen": "2026-12-07T09:52:10.485Z"
+  },
+  {
+   "id": "6fa9d1ee4e60ed8c",
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-07T08:30:41.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-07T09:52:10.485Z"
+  },
+  {
+   "id": "3b2f098769486fa4",
+   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-07T08:28:10.000Z",
+   "categories": [
+    "malware",
+    "attack",
+    "india"
+   ],
+   "firstSeen": "2026-12-07T09:52:10.485Z"
+  },
+  {
+   "id": "71b6e4788192ff40",
+   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+   "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-07T07:48:45.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-07T09:52:10.485Z"
+  },
+  {
+   "id": "7ba5cdccf5e30270",
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-07T06:16:21.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-07T09:52:10.485Z"
+  },
+  {
+   "id": "a41179952f244b51",
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-07T05:42:14.000Z",
+   "categories": [
+    "vuln"
+   ],
+   "firstSeen": "2026-12-07T09:52:10.485Z"
+  },
   {
    "id": "1557a1d6fad35421",
    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
@@ -2897,107 +3001,6 @@
     "ai"
    ],
    "firstSeen": "2026-11-30T16:01:32.130Z"
-  },
-  {
-   "id": "c51f10cdf400f536",
-   "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-   "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-   "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-11-30T08:22:53.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-11-30T16:01:32.130Z"
-  },
-  {
-   "id": "bb42441983ef0001",
-   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-   "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-   "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-11-30T05:46:07.000Z",
-   "categories": [
-    "vuln",
-    "phishing",
-    "attack"
-   ],
-   "firstSeen": "2026-11-30T16:01:32.130Z"
-  },
-  {
-   "id": "211a59071d6bcc3c",
-   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-   "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-29T15:16:42.000Z",
-   "categories": [
-    "breach"
-   ],
-   "firstSeen": "2026-11-29T16:18:44.467Z"
-  },
-  {
-   "id": "94187381c0038e53",
-   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-   "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-   "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-29T14:20:29.000Z",
-   "categories": [
-    "breach"
-   ],
-   "firstSeen": "2026-11-29T14:28:12.252Z"
-  },
-  {
-   "id": "2d754a5d5ebc6ee3",
-   "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-   "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-   "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-11-29T08:30:58.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-11-29T09:22:41.198Z"
-  },
-  {
-   "id": "f210681c9f8232fe",
-   "title": "College Board confirms data breach after unauthorized password changes",
-   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-   "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-28T17:45:59.000Z",
-   "categories": [
-    "breach"
-   ],
-   "firstSeen": "2026-11-28T18:15:11.388Z"
-  },
-  {
-   "id": "a9dd83cbfacc0b9c",
-   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-   "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-   "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-28T15:32:49.000Z",
-   "categories": [
-    "malware",
-    "attack"
-   ],
-   "firstSeen": "2026-11-28T16:25:06.765Z"
   }
  ]
 }
