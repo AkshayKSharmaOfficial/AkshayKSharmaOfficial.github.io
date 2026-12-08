@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-07T23:40:47.171Z",
- "lastAttempt": "2026-12-07T23:40:47.171Z",
+ "lastSuccess": "2026-12-08T08:37:43.110Z",
+ "lastAttempt": "2026-12-08T08:37:43.110Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-07T23:40:47.171Z",
-   "lastSuccess": "2026-12-07T23:40:47.171Z",
+   "checkedAt": "2026-12-08T08:37:43.110Z",
+   "lastSuccess": "2026-12-08T08:37:43.110Z",
    "etag": null,
-   "lastModified": "Mon, 7 Dec 2026 22:34:02 GMT"
+   "lastModified": "Tue, 8 Dec 2026 08:33:13 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-07T23:40:47.171Z",
-   "lastSuccess": "2026-12-07T23:40:47.171Z",
-   "etag": "d71e5880bdfa20e019c7a646df240599",
-   "lastModified": "Mon, 07 Dec 2026 23:32:02 GMT"
+   "checkedAt": "2026-12-08T08:37:43.110Z",
+   "lastSuccess": "2026-12-08T08:37:43.110Z",
+   "etag": "c89ff8f209dcc81f8195ede4914d8730",
+   "lastModified": "Tue, 08 Dec 2026 08:36:10 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-07T23:40:47.171Z",
-   "lastSuccess": "2026-12-07T23:40:47.171Z",
+   "checkedAt": "2026-12-08T08:37:43.110Z",
+   "lastSuccess": "2026-12-08T08:37:43.110Z",
    "etag": null,
    "lastModified": "Sun, 06 Dec 2026 10:22:03 GMT"
   },
@@ -46,10 +46,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-07T23:40:47.171Z",
-   "lastSuccess": "2026-12-07T23:40:47.171Z",
-   "etag": "\"e55d9edbfc50906c1afdc29ef9c60c65\"",
-   "lastModified": "Mon, 07 Dec 2026 14:26:46 GMT"
+   "checkedAt": "2026-12-08T08:37:43.110Z",
+   "lastSuccess": "2026-12-08T08:37:43.110Z",
+   "etag": "\"1273468290047a8ea4bc85d438239ff4\"",
+   "lastModified": "Tue, 08 Dec 2026 05:43:00 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-07T23:40:47.171Z",
-   "lastSuccess": "2026-12-07T23:40:47.171Z",
+   "checkedAt": "2026-12-08T08:37:43.110Z",
+   "lastSuccess": "2026-12-08T08:37:43.110Z",
    "etag": null,
-   "lastModified": "Mon, 07 Dec 2026 23:40:47 GMT"
+   "lastModified": "Tue, 08 Dec 2026 08:37:43 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,71 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-07T23:40:47.171Z",
-   "lastSuccess": "2026-12-07T23:40:47.171Z",
+   "checkedAt": "2026-12-08T08:37:43.110Z",
+   "lastSuccess": "2026-12-08T08:37:43.110Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "63908ac8f9c0d2af",
+   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+   "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+   "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-08T07:44:42.000Z",
+   "categories": [
+    "phishing"
+   ],
+   "firstSeen": "2026-12-08T08:37:43.110Z"
+  },
+  {
+   "id": "bfd8f0a5bfe5adef",
+   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+   "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-08T07:36:09.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-08T08:37:43.110Z"
+  },
+  {
+   "id": "cfb9986f3870a096",
+   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-08T06:10:57.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-08T08:37:43.110Z"
+  },
+  {
+   "id": "7df9dd59b2cd24e1",
+   "title": "AARP takes systems offline over AI-related security concerns",
+   "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-08T01:25:53.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-08T08:37:43.110Z"
+  },
   {
    "id": "7f10d23828816917",
    "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
@@ -2939,63 +2997,6 @@
     "malware",
     "phishing",
     "ai"
-   ],
-   "firstSeen": "2026-12-01T06:54:13.207Z"
-  },
-  {
-   "id": "7533b2b50b5a734f",
-   "title": "Turnitin confirms student data exposed in education platform breach",
-   "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-   "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-30T21:26:26.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-01T06:54:13.207Z"
-  },
-  {
-   "id": "0a38cba735827e35",
-   "title": "The CISO's Evolving Role: From Risk to Resilience",
-   "url": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
-   "summary": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-11-30T20:48:18.000Z",
-   "categories": [],
-   "firstSeen": "2026-12-01T06:54:13.207Z"
-  },
-  {
-   "id": "240dd97523dac504",
-   "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-   "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-   "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-11-30T20:18:59.000Z",
-   "categories": [
-    "breach"
-   ],
-   "firstSeen": "2026-12-01T06:54:13.207Z"
-  },
-  {
-   "id": "c0be669f7bd39272",
-   "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
-   "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
-   "summary": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-11-30T19:36:32.000Z",
-   "categories": [
-    "vuln",
-    "ai",
-    "attack"
    ],
    "firstSeen": "2026-12-01T06:54:13.207Z"
   }
