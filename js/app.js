@@ -48,3 +48,11 @@ if(P=="contact"){const f=$("#f"),st=$("#st");f.onsubmit=async e=>{e.preventDefau
 if(S.formEndpoint){try{const r=await fetch(S.formEndpoint,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(d)});if(r.ok){st.textContent="Message delivered. Thank you.";f.reset()}else throw 0}catch{st.textContent="Message could not be sent. Please try again later."}}
 else if(S.email){st.textContent="Your email app will open. The message is sent only when you send it there.";location.href=`mailto:${S.email}?subject=${encodeURIComponent(d.type)}&body=${encodeURIComponent(d.message+"\n\n"+d.name+" "+d.org)}`}
 else st.textContent="This form is not connected yet, so nothing was sent. The site owner must add an email or form endpoint."}}
+
+// Load the shared CyberGuru widget after the page controls are available.
+(() => {
+  const script = document.createElement('script');
+  script.src = '/assets/cyberguru.js';
+  script.dataset.endpoint = 'https://cyberguru-ai-staging.ketansapawat.workers.dev/api/chat';
+  document.body.append(script);
+})();
