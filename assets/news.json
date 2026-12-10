@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-09T19:17:09.217Z",
- "lastAttempt": "2026-12-09T19:17:09.217Z",
+ "lastSuccess": "2026-12-10T08:30:29.930Z",
+ "lastAttempt": "2026-12-10T08:30:29.930Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-09T19:17:09.217Z",
-   "lastSuccess": "2026-12-09T19:17:09.217Z",
+   "checkedAt": "2026-12-10T08:30:29.930Z",
+   "lastSuccess": "2026-12-10T08:30:29.930Z",
    "etag": null,
-   "lastModified": "Wed, 9 Dec 2026 18:31:52 GMT"
+   "lastModified": "Thu, 10 Dec 2026 08:03:52 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-09T19:17:09.217Z",
-   "lastSuccess": "2026-12-09T19:17:09.217Z",
-   "etag": "51a262471207b35e9a58d7a96850e251",
-   "lastModified": "Wed, 09 Dec 2026 19:14:45 GMT"
+   "checkedAt": "2026-12-10T08:30:29.930Z",
+   "lastSuccess": "2026-12-10T08:30:29.930Z",
+   "etag": "dfd089cf864d80308034852f09df6b61",
+   "lastModified": "Thu, 10 Dec 2026 08:28:14 GMT"
   },
   {
    "id": "krebs",
@@ -34,10 +34,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-09T19:17:09.217Z",
-   "lastSuccess": "2026-12-09T19:17:09.217Z",
+   "checkedAt": "2026-12-10T08:30:29.930Z",
+   "lastSuccess": "2026-12-10T08:30:29.930Z",
    "etag": null,
-   "lastModified": "Wed, 09 Dec 2026 19:00:40 GMT"
+   "lastModified": "Thu, 10 Dec 2026 03:07:40 GMT"
   },
   {
    "id": "securityweek",
@@ -46,10 +46,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-09T19:17:09.217Z",
-   "lastSuccess": "2026-12-09T19:17:09.217Z",
-   "etag": "\"f05e1c332118cc8b18bec6aa4ae6d941\"",
-   "lastModified": "Wed, 09 Dec 2026 16:08:13 GMT"
+   "checkedAt": "2026-12-10T08:30:29.930Z",
+   "lastSuccess": "2026-12-10T08:30:29.930Z",
+   "etag": "\"2da6328b8765620f975d9b391cbb0b62\"",
+   "lastModified": "Thu, 10 Dec 2026 07:41:53 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-09T19:17:09.217Z",
-   "lastSuccess": "2026-12-09T19:17:09.217Z",
+   "checkedAt": "2026-12-10T08:30:29.930Z",
+   "lastSuccess": "2026-12-10T08:30:29.930Z",
    "etag": null,
-   "lastModified": "Wed, 09 Dec 2026 19:17:09 GMT"
+   "lastModified": "Thu, 10 Dec 2026 08:30:30 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,204 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-09T19:17:09.217Z",
-   "lastSuccess": "2026-12-09T19:17:09.217Z",
+   "checkedAt": "2026-12-10T08:30:29.930Z",
+   "lastSuccess": "2026-12-10T08:30:29.930Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "c51faab4e008571b",
+   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+   "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+   "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states…",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-10T08:01:11.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-10T08:30:29.930Z"
+  },
+  {
+   "id": "0262ab0c6c10403a",
+   "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+   "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+   "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-10T07:40:54.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-10T08:30:29.930Z"
+  },
+  {
+   "id": "92bcf4eb28dbfa65",
+   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+   "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-10T07:35:31.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-10T08:30:29.930Z"
+  },
+  {
+   "id": "162952dfcef95f7a",
+   "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+   "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+   "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-10T07:27:01.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-10T08:30:29.930Z"
+  },
+  {
+   "id": "37d2927d0d823757",
+   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+   "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+   "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-10T06:41:22.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-10T08:30:29.930Z"
+  },
+  {
+   "id": "dfc768aefd1c4745",
+   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-10T06:25:53.000Z",
+   "categories": [
+    "vuln",
+    "ai"
+   ],
+   "firstSeen": "2026-12-10T08:30:29.930Z"
+  },
+  {
+   "id": "35c3cef3576b1f69",
+   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+   "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-10T06:20:08.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-10T08:30:29.930Z"
+  },
+  {
+   "id": "62b2a1e2560e0b27",
+   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-09T23:05:10.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-10T08:30:29.930Z"
+  },
+  {
+   "id": "0f4ef65d2b421dfd",
+   "title": "The Hidden Cost of Bias in Cybersecurity",
+   "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+   "summary": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in Cybersecurity appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-09T23:00:00.000Z",
+   "categories": [],
+   "firstSeen": "2026-12-10T08:30:29.930Z"
+  },
+  {
+   "id": "4df3fae15a90ca32",
+   "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+   "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-09T22:52:05.000Z",
+   "categories": [
+    "vuln"
+   ],
+   "firstSeen": "2026-12-10T08:30:29.930Z"
+  },
+  {
+   "id": "8de77d1371fd6aa2",
+   "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+   "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-09T21:14:07.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-10T08:30:29.930Z"
+  },
+  {
+   "id": "6cf9456f71063e7c",
+   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+   "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-09T20:57:15.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-10T08:30:29.930Z"
+  },
+  {
+   "id": "8e718ccbe62243f6",
+   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+   "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+   "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-09T20:11:08.000Z",
+   "categories": [
+    "phishing",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-10T08:30:29.930Z"
+  },
   {
    "id": "be42a82a217addd4",
    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
@@ -251,6 +442,21 @@
     "vuln"
    ],
    "firstSeen": "2026-12-09T19:17:09.217Z"
+  },
+  {
+   "id": "c617f589ba23634e",
+   "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition…",
+   "source": "CISA (US government)",
+   "sourceId": "cisa",
+   "kind": "official",
+   "published": "2026-12-09T12:00:00.000Z",
+   "categories": [
+    "advisory",
+    "vuln"
+   ],
+   "firstSeen": "2026-12-10T08:30:29.930Z"
   },
   {
    "id": "8941c6343ccc9ab9",
@@ -557,7 +763,7 @@
    "id": "afdb446606e7058d",
    "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
    "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-   "summary": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
+   "summary": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed \"NemesIIS.\"",
    "source": "Dark Reading",
    "sourceId": "darkreading",
    "kind": "media",
@@ -879,6 +1085,21 @@
    "firstSeen": "2026-12-08T20:54:35.103Z"
   },
   {
+   "id": "e456317dbc5529ce",
+   "title": "Siemens Industrial Edge Management Pro/Virtual",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+   "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following…",
+   "source": "CISA (US government)",
+   "sourceId": "cisa",
+   "kind": "official",
+   "published": "2026-12-08T12:00:00.000Z",
+   "categories": [
+    "advisory",
+    "vuln"
+   ],
+   "firstSeen": "2026-12-08T20:54:35.103Z"
+  },
+  {
    "id": "e9ac9331bc4bf414",
    "title": "Siemens Mendix OIDC Provider",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
@@ -895,52 +1116,6 @@
    "firstSeen": "2026-12-08T20:54:35.103Z"
   },
   {
-   "id": "cdf090b4e4cc854b",
-   "title": "CISA Malcolm",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm…",
-   "source": "CISA (US government)",
-   "sourceId": "cisa",
-   "kind": "official",
-   "published": "2026-12-08T12:00:00.000Z",
-   "categories": [
-    "advisory",
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-08T20:54:35.103Z"
-  },
-  {
-   "id": "c7c6cadbd408c9be",
-   "title": "Hitachi Energy RTU500 series CMU",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-   "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate…",
-   "source": "CISA (US government)",
-   "sourceId": "cisa",
-   "kind": "official",
-   "published": "2026-12-08T12:00:00.000Z",
-   "categories": [
-    "advisory",
-    "vuln"
-   ],
-   "firstSeen": "2026-12-08T20:54:35.103Z"
-  },
-  {
-   "id": "3e94d874f5e660ac",
-   "title": "Siemens Desigo CC, Siveillance Control",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-   "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability…",
-   "source": "CISA (US government)",
-   "sourceId": "cisa",
-   "kind": "official",
-   "published": "2026-12-08T12:00:00.000Z",
-   "categories": [
-    "advisory",
-    "vuln"
-   ],
-   "firstSeen": "2026-12-08T20:54:35.103Z"
-  },
-  {
    "id": "be6163aaeaa8b833",
    "title": "CEFALY Connected",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
@@ -953,36 +1128,6 @@
     "advisory",
     "vuln",
     "attack"
-   ],
-   "firstSeen": "2026-12-08T20:54:35.103Z"
-  },
-  {
-   "id": "e456317dbc5529ce",
-   "title": "Siemens Industrial Edge Management Pro/Virtual",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-   "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following…",
-   "source": "CISA (US government)",
-   "sourceId": "cisa",
-   "kind": "official",
-   "published": "2026-12-08T12:00:00.000Z",
-   "categories": [
-    "advisory",
-    "vuln"
-   ],
-   "firstSeen": "2026-12-08T20:54:35.103Z"
-  },
-  {
-   "id": "542dc837a10b824c",
-   "title": "Schneider Electric Oracle Java SE and OpenJDK",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-   "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across…",
-   "source": "CISA (US government)",
-   "sourceId": "cisa",
-   "kind": "official",
-   "published": "2026-12-08T12:00:00.000Z",
-   "categories": [
-    "advisory",
-    "vuln"
    ],
    "firstSeen": "2026-12-08T20:54:35.103Z"
   },
@@ -1013,6 +1158,67 @@
    "categories": [
     "advisory",
     "vuln"
+   ],
+   "firstSeen": "2026-12-08T20:54:35.103Z"
+  },
+  {
+   "id": "542dc837a10b824c",
+   "title": "Schneider Electric Oracle Java SE and OpenJDK",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+   "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across…",
+   "source": "CISA (US government)",
+   "sourceId": "cisa",
+   "kind": "official",
+   "published": "2026-12-08T12:00:00.000Z",
+   "categories": [
+    "advisory",
+    "vuln"
+   ],
+   "firstSeen": "2026-12-08T20:54:35.103Z"
+  },
+  {
+   "id": "3e94d874f5e660ac",
+   "title": "Siemens Desigo CC, Siveillance Control",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+   "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability…",
+   "source": "CISA (US government)",
+   "sourceId": "cisa",
+   "kind": "official",
+   "published": "2026-12-08T12:00:00.000Z",
+   "categories": [
+    "advisory",
+    "vuln"
+   ],
+   "firstSeen": "2026-12-08T20:54:35.103Z"
+  },
+  {
+   "id": "c7c6cadbd408c9be",
+   "title": "Hitachi Energy RTU500 series CMU",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+   "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate…",
+   "source": "CISA (US government)",
+   "sourceId": "cisa",
+   "kind": "official",
+   "published": "2026-12-08T12:00:00.000Z",
+   "categories": [
+    "advisory",
+    "vuln"
+   ],
+   "firstSeen": "2026-12-08T20:54:35.103Z"
+  },
+  {
+   "id": "cdf090b4e4cc854b",
+   "title": "CISA Malcolm",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm…",
+   "source": "CISA (US government)",
+   "sourceId": "cisa",
+   "kind": "official",
+   "published": "2026-12-08T12:00:00.000Z",
+   "categories": [
+    "advisory",
+    "vuln",
+    "attack"
    ],
    "firstSeen": "2026-12-08T20:54:35.103Z"
   },
@@ -2780,206 +2986,6 @@
    "kind": "media",
    "published": "2026-12-03T12:23:15.000Z",
    "categories": [],
-   "firstSeen": "2026-12-03T13:18:13.731Z"
-  },
-  {
-   "id": "c75b8ab9c7df89bd",
-   "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
-   "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
-   "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-03T12:13:50.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-12-03T13:18:13.731Z"
-  },
-  {
-   "id": "51d23bbd57d3e9bb",
-   "title": "Patches Take Weeks, Here's What to Do Until Then",
-   "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-   "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-03T12:03:32.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-03T13:18:13.731Z"
-  },
-  {
-   "id": "c9ab0a666ed9a1c1",
-   "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-   "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
-   "summary": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-03T12:01:49.000Z",
-   "categories": [
-    "ransomware",
-    "breach"
-   ],
-   "firstSeen": "2026-12-03T13:18:13.731Z"
-  },
-  {
-   "id": "971f3052012fccc7",
-   "title": "UK announces ransomware payment ban for public sector orgs",
-   "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-   "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-03T11:33:14.000Z",
-   "categories": [
-    "ransomware",
-    "attack"
-   ],
-   "firstSeen": "2026-12-03T13:18:13.731Z"
-  },
-  {
-   "id": "3e33e7e7159897a6",
-   "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
-   "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
-   "summary": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-03T10:54:19.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-03T13:18:13.731Z"
-  },
-  {
-   "id": "1caa50fae2d46000",
-   "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
-   "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
-   "summary": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-03T10:32:11.000Z",
-   "categories": [
-    "breach",
-    "vuln",
-    "phishing"
-   ],
-   "firstSeen": "2026-12-03T13:18:13.731Z"
-  },
-  {
-   "id": "5acb40f6552afbf7",
-   "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-   "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-03T10:20:08.000Z",
-   "categories": [],
-   "firstSeen": "2026-12-03T13:18:13.731Z"
-  },
-  {
-   "id": "56f63d45e10ca98b",
-   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-   "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-   "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-03T09:33:45.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-12-03T13:18:13.731Z"
-  },
-  {
-   "id": "f34196584b682641",
-   "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
-   "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
-   "summary": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B With $370M Funding Round appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-03T09:29:48.000Z",
-   "categories": [],
-   "firstSeen": "2026-12-03T13:18:13.731Z"
-  },
-  {
-   "id": "3e4356db3bb7314c",
-   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-   "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-03T09:08:34.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-03T13:18:13.731Z"
-  },
-  {
-   "id": "e2e13c5a0a2a2eb0",
-   "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-   "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-03T09:00:00.000Z",
-   "categories": [
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-03T13:18:13.731Z"
-  },
-  {
-   "id": "cb9a511461b24048",
-   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-   "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-03T08:56:46.000Z",
-   "categories": [
-    "breach",
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-03T13:18:13.731Z"
-  },
-  {
-   "id": "31f97b1f526aeddb",
-   "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-   "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-03T07:25:58.000Z",
-   "categories": [],
-   "firstSeen": "2026-12-03T13:18:13.731Z"
-  },
-  {
-   "id": "6b4cd4452552dfc6",
-   "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-   "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-   "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed discoveries that affect the security of…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-03T07:03:36.000Z",
-   "categories": [
-    "ai"
-   ],
    "firstSeen": "2026-12-03T13:18:13.731Z"
   }
  ]
