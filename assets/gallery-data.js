@@ -18,7 +18,7 @@
    Tip: photo ko 1600 pixel chaudai se badi na rakhein (website tez khulegi). .jpg ya .webp best hai.
    ============================================================ */
 window.GALLERY_ITEMS = [
-  { src: "images/gallery/national-achievers-award-2027-nomination.webp", alt: "National Achiever’s Award 2027 nomination poster for Akshay K. Sharma", caption: "National Achiever’s Award 2027 – Nomination\nCategory: Excellence in Cybersecurity Education, Awareness & Digital Safety · Event date: 17 January 2027 · Venue: Radisson Blu, Dwarka, New Delhi · Special guest: Arbaaz Khan\nनेशनल अचीवर्स अवॉर्ड 2027 – नामांकन\nश्रेणी: साइबर सुरक्षा शिक्षा, जागरूकता और डिजिटल सुरक्षा में उत्कृष्टता · कार्यक्रम की तिथि: 17 जनवरी 2027 · स्थान: रैडिसन ब्लू, द्वारका, नई दिल्ली · विशेष अतिथि: अरबाज़ खान", category: "Events", date: "" },
+  { src: "images/gallery/national-achievers-award-2027-nomination.webp", alt: "National Achiever’s Award 2027 nomination poster for Akshay K. Sharma", caption: "National Achiever’s Award 2027 – Nomination", category: "Events", date: "" },
   { src: "images/gallery/ed-talk-certificate-trophy.jpg", alt: "Akshay Kumar Sharma receiving the Ed Talk Certificate of Achievement and trophy", caption: "Ed Talk India Season 2 - certificate and trophy", category: "Ed Talk", date: "" },
   { src: "images/gallery/ed-talk-interview.jpg", alt: "Akshay Kumar Sharma in an Ed Talk India Season 2 interview, New Delhi", caption: "Ed Talk India Season 2 interview, New Delhi", category: "Ed Talk", date: "" },
   { src: "images/gallery/ed-talk-awards-shelf.jpg", alt: "Ed Talk certificate, member badge and trophy displayed on a shelf", caption: "Ed Talk certificate, badge and trophy", category: "Ed Talk", date: "" },
