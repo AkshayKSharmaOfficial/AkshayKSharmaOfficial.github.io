@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-12T09:44:03.662Z",
- "lastAttempt": "2026-12-12T09:44:03.662Z",
+ "lastSuccess": "2026-12-13T01:36:53.835Z",
+ "lastAttempt": "2026-12-13T01:36:53.835Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-12T09:44:03.662Z",
-   "lastSuccess": "2026-12-12T09:44:03.662Z",
+   "checkedAt": "2026-12-13T01:36:53.835Z",
+   "lastSuccess": "2026-12-13T01:36:53.835Z",
    "etag": null,
-   "lastModified": "Sat, 12 Dec 2026 09:21:17 GMT"
+   "lastModified": "Sun, 13 Dec 2026 01:02:58 GMT"
   },
   {
    "id": "bleeping",
@@ -22,20 +22,20 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-12T09:44:03.662Z",
-   "lastSuccess": "2026-12-12T09:44:03.662Z",
-   "etag": "0366a4a0c59e1096c73682afab9c0680",
-   "lastModified": "Sat, 12 Dec 2026 09:41:10 GMT"
+   "checkedAt": "2026-12-13T01:36:53.835Z",
+   "lastSuccess": "2026-12-13T01:36:53.835Z",
+   "etag": "fef38e4c25587f9ea63f9206b89d1110",
+   "lastModified": "Sun, 13 Dec 2026 01:29:23 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-12T09:44:03.662Z",
-   "lastSuccess": "2026-12-12T09:44:03.662Z",
+   "checkedAt": "2026-12-13T01:36:53.835Z",
+   "lastSuccess": "2026-12-13T01:36:53.835Z",
    "etag": null,
    "lastModified": "Sat, 12 Dec 2026 09:43:08 GMT"
   },
@@ -43,13 +43,13 @@
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-12T09:44:03.662Z",
-   "lastSuccess": "2026-12-12T09:44:03.662Z",
-   "etag": "\"12f60eaa0bc3f09f84859cc8c646b140\"",
-   "lastModified": "Fri, 11 Dec 2026 15:53:01 GMT"
+   "checkedAt": "2026-12-13T01:36:53.835Z",
+   "lastSuccess": "2026-12-13T01:36:53.835Z",
+   "etag": "\"16b5cce560a745d9a09f8319ef826750\"",
+   "lastModified": "Sat, 12 Dec 2026 10:08:59 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-12T09:44:03.662Z",
-   "lastSuccess": "2026-12-12T09:44:03.662Z",
+   "checkedAt": "2026-12-13T01:36:53.835Z",
+   "lastSuccess": "2026-12-13T01:36:53.835Z",
    "etag": null,
-   "lastModified": "Sat, 12 Dec 2026 09:44:05 GMT"
+   "lastModified": "Sun, 13 Dec 2026 01:36:54 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,131 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-12T09:44:03.662Z",
-   "lastSuccess": "2026-12-12T09:44:03.662Z",
+   "checkedAt": "2026-12-13T01:36:53.835Z",
+   "lastSuccess": "2026-12-13T01:36:53.835Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "f3772258d8061ef6",
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-12T17:50:56.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-13T01:36:53.835Z"
+  },
+  {
+   "id": "f00fa2b80229c398",
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-12T15:16:54.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-13T01:36:53.835Z"
+  },
+  {
+   "id": "f751eb35aa3d6763",
+   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into…",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-12T14:10:19.000Z",
+   "categories": [
+    "phishing",
+    "ai"
+   ],
+   "firstSeen": "2026-12-13T01:36:53.835Z"
+  },
+  {
+   "id": "33205b2c90ccf9f7",
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-12T11:48:35.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-13T01:36:53.835Z"
+  },
+  {
+   "id": "4e897eff3b0ce097",
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-12T10:53:27.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-13T01:36:53.835Z"
+  },
+  {
+   "id": "483f937385b5f7fd",
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-12T10:10:06.000Z",
+   "categories": [
+    "vuln",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-13T01:36:53.835Z"
+  },
+  {
+   "id": "226b6bfad5db4183",
+   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+   "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+   "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-12T10:06:50.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-13T01:36:53.835Z"
+  },
+  {
+   "id": "1522aea5f2ad1804",
+   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-12T09:44:28.000Z",
+   "categories": [
+    "malware",
+    "attack"
+   ],
+   "firstSeen": "2026-12-13T01:36:53.835Z"
+  },
   {
    "id": "b1711e2862f22932",
    "title": "International Police Take Down Chaos Ransomware, Arrest 4",
@@ -2868,125 +2986,6 @@
    "categories": [
     "ransomware",
     "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-07T23:40:47.171Z"
-  },
-  {
-   "id": "90de98ca93d10aa9",
-   "title": "TeamViewer urges customers to patch max severity RCE chain",
-   "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-   "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-07T12:21:42.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-07T23:40:47.171Z"
-  },
-  {
-   "id": "55d520527920a780",
-   "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-   "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-   "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-07T12:00:38.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-07T23:40:47.171Z"
-  },
-  {
-   "id": "422d5eee7de2ad27",
-   "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-   "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-   "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-07T11:39:40.000Z",
-   "categories": [
-    "malware"
-   ],
-   "firstSeen": "2026-12-07T23:40:47.171Z"
-  },
-  {
-   "id": "6d6af38e0d1dd120",
-   "title": "NRG Energy discloses data breach exposing customer information",
-   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-   "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-07T11:18:27.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-07T23:40:47.171Z"
-  },
-  {
-   "id": "5749dbf6fc3c3b6f",
-   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-   "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-   "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-07T11:03:36.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-07T23:40:47.171Z"
-  },
-  {
-   "id": "3c9ea2d4496a3332",
-   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-   "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-   "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-07T10:49:47.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-07T23:40:47.171Z"
-  },
-  {
-   "id": "b1e8a79bd0c6e152",
-   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-   "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-   "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-07T09:35:00.000Z",
-   "categories": [
-    "vuln",
-    "ai"
-   ],
-   "firstSeen": "2026-12-07T09:52:10.485Z"
-  },
-  {
-   "id": "3cc32cb39c7b5385",
-   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-07T09:34:17.000Z",
-   "categories": [
-    "vuln",
     "attack"
    ],
    "firstSeen": "2026-12-07T23:40:47.171Z"
