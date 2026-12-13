@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-13T01:36:53.835Z",
- "lastAttempt": "2026-12-13T01:36:53.835Z",
+ "lastSuccess": "2026-12-13T15:03:18.081Z",
+ "lastAttempt": "2026-12-13T15:03:18.081Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-13T01:36:53.835Z",
-   "lastSuccess": "2026-12-13T01:36:53.835Z",
+   "checkedAt": "2026-12-13T15:03:18.081Z",
+   "lastSuccess": "2026-12-13T15:03:18.081Z",
    "etag": null,
-   "lastModified": "Sun, 13 Dec 2026 01:02:58 GMT"
+   "lastModified": "Sun, 13 Dec 2026 14:24:46 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-13T01:36:53.835Z",
-   "lastSuccess": "2026-12-13T01:36:53.835Z",
-   "etag": "fef38e4c25587f9ea63f9206b89d1110",
-   "lastModified": "Sun, 13 Dec 2026 01:29:23 GMT"
+   "checkedAt": "2026-12-13T15:03:18.081Z",
+   "lastSuccess": "2026-12-13T15:03:18.081Z",
+   "etag": "aaef36fd98739f1efdba17243c4001be",
+   "lastModified": "Sun, 13 Dec 2026 14:54:58 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-13T01:36:53.835Z",
-   "lastSuccess": "2026-12-13T01:36:53.835Z",
+   "checkedAt": "2026-12-13T15:03:18.081Z",
+   "lastSuccess": "2026-12-13T15:03:18.081Z",
    "etag": null,
    "lastModified": "Sat, 12 Dec 2026 09:43:08 GMT"
   },
@@ -43,11 +43,11 @@
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-13T01:36:53.835Z",
-   "lastSuccess": "2026-12-13T01:36:53.835Z",
+   "checkedAt": "2026-12-13T15:03:18.081Z",
+   "lastSuccess": "2026-12-13T15:03:18.081Z",
    "etag": "\"16b5cce560a745d9a09f8319ef826750\"",
    "lastModified": "Sat, 12 Dec 2026 10:08:59 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-13T01:36:53.835Z",
-   "lastSuccess": "2026-12-13T01:36:53.835Z",
+   "checkedAt": "2026-12-13T15:03:18.081Z",
+   "lastSuccess": "2026-12-13T15:03:18.081Z",
    "etag": null,
-   "lastModified": "Sun, 13 Dec 2026 01:36:54 GMT"
+   "lastModified": "Sun, 13 Dec 2026 15:03:18 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,28 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-13T01:36:53.835Z",
-   "lastSuccess": "2026-12-13T01:36:53.835Z",
+   "checkedAt": "2026-12-13T15:03:18.081Z",
+   "lastSuccess": "2026-12-13T15:03:18.081Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "69e168621df9b11b",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-13T06:14:43.000Z",
+   "categories": [
+    "phishing",
+    "attack"
+   ],
+   "firstSeen": "2026-12-13T15:03:18.081Z"
+  },
   {
    "id": "f3772258d8061ef6",
    "title": "EVE Online data breach exposes players' real-world identities",
@@ -2970,22 +2985,6 @@
    "published": "2026-12-07T12:56:26.000Z",
    "categories": [
     "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-07T23:40:47.171Z"
-  },
-  {
-   "id": "583ad240b3b2c0a2",
-   "title": "US Power Giant NRG Reveals Customer Data Theft",
-   "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-   "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-07T12:49:10.000Z",
-   "categories": [
-    "ransomware",
-    "breach",
     "attack"
    ],
    "firstSeen": "2026-12-07T23:40:47.171Z"
