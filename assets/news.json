@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-13T15:03:18.081Z",
- "lastAttempt": "2026-12-13T15:03:18.081Z",
+ "lastSuccess": "2026-12-14T05:41:26.181Z",
+ "lastAttempt": "2026-12-14T05:41:26.181Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-13T15:03:18.081Z",
-   "lastSuccess": "2026-12-13T15:03:18.081Z",
+   "checkedAt": "2026-12-14T05:41:26.181Z",
+   "lastSuccess": "2026-12-14T05:41:26.181Z",
    "etag": null,
-   "lastModified": "Sun, 13 Dec 2026 14:24:46 GMT"
+   "lastModified": "Mon, 14 Dec 2026 05:20:12 GMT"
   },
   {
    "id": "bleeping",
@@ -22,22 +22,22 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-13T15:03:18.081Z",
-   "lastSuccess": "2026-12-13T15:03:18.081Z",
-   "etag": "aaef36fd98739f1efdba17243c4001be",
-   "lastModified": "Sun, 13 Dec 2026 14:54:58 GMT"
+   "checkedAt": "2026-12-14T05:41:26.181Z",
+   "lastSuccess": "2026-12-14T05:41:26.181Z",
+   "etag": "815015a6113294459614a63197e262bd",
+   "lastModified": "Mon, 14 Dec 2026 05:37:12 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-13T15:03:18.081Z",
-   "lastSuccess": "2026-12-13T15:03:18.081Z",
+   "checkedAt": "2026-12-14T05:41:26.181Z",
+   "lastSuccess": "2026-12-14T05:41:26.181Z",
    "etag": null,
-   "lastModified": "Sat, 12 Dec 2026 09:43:08 GMT"
+   "lastModified": "Mon, 14 Dec 2026 05:36:58 GMT"
   },
   {
    "id": "securityweek",
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-13T15:03:18.081Z",
-   "lastSuccess": "2026-12-13T15:03:18.081Z",
+   "checkedAt": "2026-12-14T05:41:26.181Z",
+   "lastSuccess": "2026-12-14T05:41:26.181Z",
    "etag": "\"16b5cce560a745d9a09f8319ef826750\"",
    "lastModified": "Sat, 12 Dec 2026 10:08:59 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-13T15:03:18.081Z",
-   "lastSuccess": "2026-12-13T15:03:18.081Z",
+   "checkedAt": "2026-12-14T05:41:26.181Z",
+   "lastSuccess": "2026-12-14T05:41:26.181Z",
    "etag": null,
-   "lastModified": "Sun, 13 Dec 2026 15:03:18 GMT"
+   "lastModified": "Mon, 14 Dec 2026 05:41:26 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,25 @@
    "count": 30,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-13T15:03:18.081Z",
-   "lastSuccess": "2026-12-13T15:03:18.081Z",
+   "checkedAt": "2026-12-14T05:41:26.181Z",
+   "lastSuccess": "2026-12-14T05:41:26.181Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "02dfe7c4bf8ea8f5",
+   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-13T15:26:13.000Z",
+   "categories": [],
+   "firstSeen": "2026-12-14T05:41:26.181Z"
+  },
   {
    "id": "69e168621df9b11b",
    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
@@ -270,7 +282,7 @@
    "id": "50803f2df7ae6fd5",
    "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
    "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-   "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+   "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
    "source": "Dark Reading",
    "sourceId": "darkreading",
    "kind": "media",
@@ -2971,21 +2983,6 @@
    "published": "2026-12-07T13:25:47.000Z",
    "categories": [
     "ai"
-   ],
-   "firstSeen": "2026-12-07T23:40:47.171Z"
-  },
-  {
-   "id": "38986ea40c4c163b",
-   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-   "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-   "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-07T12:56:26.000Z",
-   "categories": [
-    "vuln",
-    "attack"
    ],
    "firstSeen": "2026-12-07T23:40:47.171Z"
   }
