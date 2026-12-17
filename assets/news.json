@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-17T00:51:25.877Z",
- "lastAttempt": "2026-12-17T00:51:25.877Z",
+ "lastSuccess": "2026-12-17T06:57:17.812Z",
+ "lastAttempt": "2026-12-17T06:57:17.812Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-17T00:51:25.877Z",
-   "lastSuccess": "2026-12-17T00:51:25.877Z",
+   "checkedAt": "2026-12-17T06:57:17.812Z",
+   "lastSuccess": "2026-12-17T06:57:17.812Z",
    "etag": null,
-   "lastModified": "Thu, 17 Dec 2026 00:05:47 GMT"
+   "lastModified": "Thu, 17 Dec 2026 06:07:38 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-17T00:51:25.877Z",
-   "lastSuccess": "2026-12-17T00:51:25.877Z",
-   "etag": "d8390c54cfa0b52ad87d9ec8ac9059dd",
-   "lastModified": "Thu, 17 Dec 2026 00:42:22 GMT"
+   "checkedAt": "2026-12-17T06:57:17.812Z",
+   "lastSuccess": "2026-12-17T06:57:17.812Z",
+   "etag": "c114386af7c4d9da03a5d493183f13d3",
+   "lastModified": "Thu, 17 Dec 2026 06:53:26 GMT"
   },
   {
    "id": "krebs",
@@ -34,10 +34,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-17T00:51:25.877Z",
-   "lastSuccess": "2026-12-17T00:51:25.877Z",
+   "checkedAt": "2026-12-17T06:57:17.812Z",
+   "lastSuccess": "2026-12-17T06:57:17.812Z",
    "etag": null,
-   "lastModified": "Thu, 17 Dec 2026 00:44:04 GMT"
+   "lastModified": "Thu, 17 Dec 2026 06:48:25 GMT"
   },
   {
    "id": "securityweek",
@@ -46,10 +46,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-17T00:51:25.877Z",
-   "lastSuccess": "2026-12-17T00:51:25.877Z",
-   "etag": "\"ec9d1c813246da24a60a2ef0cfd086e4\"",
-   "lastModified": "Wed, 16 Dec 2026 19:58:12 GMT"
+   "checkedAt": "2026-12-17T06:57:17.812Z",
+   "lastSuccess": "2026-12-17T06:57:17.812Z",
+   "etag": "\"fe7f4f6e99808b9a7f6ad913fda00938\"",
+   "lastModified": "Thu, 17 Dec 2026 05:59:59 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-17T00:51:25.877Z",
-   "lastSuccess": "2026-12-17T00:51:25.877Z",
+   "checkedAt": "2026-12-17T06:57:17.812Z",
+   "lastSuccess": "2026-12-17T06:57:17.812Z",
    "etag": null,
-   "lastModified": "Thu, 17 Dec 2026 00:51:26 GMT"
+   "lastModified": "Thu, 17 Dec 2026 06:57:18 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,71 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-17T00:51:25.877Z",
+   "checkedAt": "2026-12-17T06:57:17.812Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "af6e7de02d1a1ffd",
+   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+   "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-17T06:00:00.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-17T06:57:17.812Z"
+  },
+  {
+   "id": "dc0bf76ed2a75530",
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-17T05:31:30.000Z",
+   "categories": [],
+   "firstSeen": "2026-12-17T06:57:17.812Z"
+  },
+  {
+   "id": "3f6148b68b3bf0a6",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-17T05:16:22.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-17T06:57:17.812Z"
+  },
+  {
+   "id": "7533f39b8a881474",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-17T01:34:34.000Z",
+   "categories": [
+    "breach",
+    "vuln",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-17T06:57:17.812Z"
+  },
   {
    "id": "8a7436b4b0332f40",
    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
@@ -2942,61 +3000,6 @@
     "attack"
    ],
    "firstSeen": "2026-12-11T02:01:48.667Z"
-  },
-  {
-   "id": "ac75f84d3f46aa23",
-   "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
-   "url": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
-   "summary": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-10T10:00:00.000Z",
-   "categories": [
-    "ai"
-   ],
-   "firstSeen": "2026-12-11T02:01:48.667Z"
-  },
-  {
-   "id": "2ebeaff8bcc53057",
-   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-   "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-10T09:44:22.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-11T02:01:48.667Z"
-  },
-  {
-   "id": "2cf793f2d9cec179",
-   "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-   "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-10T08:40:20.000Z",
-   "categories": [],
-   "firstSeen": "2026-12-11T02:01:48.667Z"
-  },
-  {
-   "id": "c51faab4e008571b",
-   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-   "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-   "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states…",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-10T08:01:11.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-12-10T08:30:29.930Z"
   }
  ]
 }
