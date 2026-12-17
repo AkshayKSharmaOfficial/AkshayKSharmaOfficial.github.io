@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-16T18:57:29.515Z",
- "lastAttempt": "2026-12-16T18:57:29.515Z",
+ "lastSuccess": "2026-12-17T00:51:25.877Z",
+ "lastAttempt": "2026-12-17T00:51:25.877Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-16T18:57:29.515Z",
-   "lastSuccess": "2026-12-16T18:57:29.515Z",
+   "checkedAt": "2026-12-17T00:51:25.877Z",
+   "lastSuccess": "2026-12-17T00:51:25.877Z",
    "etag": null,
-   "lastModified": "Wed, 16 Dec 2026 17:58:48 GMT"
+   "lastModified": "Thu, 17 Dec 2026 00:05:47 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-16T18:57:29.515Z",
-   "lastSuccess": "2026-12-16T18:57:29.515Z",
-   "etag": "b6be363c7e7c13882383d3ac43664b36",
-   "lastModified": "Wed, 16 Dec 2026 18:56:28 GMT"
+   "checkedAt": "2026-12-17T00:51:25.877Z",
+   "lastSuccess": "2026-12-17T00:51:25.877Z",
+   "etag": "d8390c54cfa0b52ad87d9ec8ac9059dd",
+   "lastModified": "Thu, 17 Dec 2026 00:42:22 GMT"
   },
   {
    "id": "krebs",
@@ -34,10 +34,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-16T18:57:29.515Z",
-   "lastSuccess": "2026-12-16T18:57:29.515Z",
+   "checkedAt": "2026-12-17T00:51:25.877Z",
+   "lastSuccess": "2026-12-17T00:51:25.877Z",
    "etag": null,
-   "lastModified": "Wed, 16 Dec 2026 13:27:49 GMT"
+   "lastModified": "Thu, 17 Dec 2026 00:44:04 GMT"
   },
   {
    "id": "securityweek",
@@ -46,10 +46,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-16T18:57:29.515Z",
-   "lastSuccess": "2026-12-16T18:57:29.515Z",
-   "etag": "\"70fe5718b0fca8576d297b3cc10d7efa\"",
-   "lastModified": "Wed, 16 Dec 2026 15:51:11 GMT"
+   "checkedAt": "2026-12-17T00:51:25.877Z",
+   "lastSuccess": "2026-12-17T00:51:25.877Z",
+   "etag": "\"ec9d1c813246da24a60a2ef0cfd086e4\"",
+   "lastModified": "Wed, 16 Dec 2026 19:58:12 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-16T18:57:29.515Z",
-   "lastSuccess": "2026-12-16T18:57:29.515Z",
+   "checkedAt": "2026-12-17T00:51:25.877Z",
+   "lastSuccess": "2026-12-17T00:51:25.877Z",
    "etag": null,
-   "lastModified": "Wed, 16 Dec 2026 18:57:29 GMT"
+   "lastModified": "Thu, 17 Dec 2026 00:51:26 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,147 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-16T18:57:29.515Z",
+   "checkedAt": "2026-12-17T00:51:25.877Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "8a7436b4b0332f40",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-16T22:32:21.000Z",
+   "categories": [
+    "breach",
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-17T00:51:25.877Z"
+  },
+  {
+   "id": "f427f561bafe3bfc",
+   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-16T22:23:17.000Z",
+   "categories": [
+    "vuln",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-17T00:51:25.877Z"
+  },
+  {
+   "id": "9d38f7fa9db33fc1",
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-16T21:37:40.000Z",
+   "categories": [
+    "breach",
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-17T00:51:25.877Z"
+  },
+  {
+   "id": "bdc662fea27fcc7c",
+   "title": "Resy dining reservation service taken offline after security incident",
+   "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-16T20:46:03.000Z",
+   "categories": [],
+   "firstSeen": "2026-12-17T00:51:25.877Z"
+  },
+  {
+   "id": "75310b3f0b46fb49",
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-16T20:42:34.000Z",
+   "categories": [
+    "vuln",
+    "malware",
+    "attack"
+   ],
+   "firstSeen": "2026-12-17T00:51:25.877Z"
+  },
+  {
+   "id": "4c925016b7281994",
+   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+   "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-16T20:38:20.000Z",
+   "categories": [
+    "malware"
+   ],
+   "firstSeen": "2026-12-17T00:51:25.877Z"
+  },
+  {
+   "id": "9899deee36c60c27",
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-16T19:26:51.000Z",
+   "categories": [
+    "vuln"
+   ],
+   "firstSeen": "2026-12-17T00:51:25.877Z"
+  },
+  {
+   "id": "7fa06cc116369ea4",
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-16T19:04:36.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-17T00:51:25.877Z"
+  },
+  {
+   "id": "18a8f2f67d7b8ddc",
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-16T18:49:03.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-17T00:51:25.877Z"
+  },
   {
    "id": "3b76751c7775fdb5",
    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
@@ -270,7 +404,7 @@
    "id": "25fccf9df3fabbff",
    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
    "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux…",
+   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system…",
    "source": "The Hacker News",
    "sourceId": "thn",
    "kind": "media",
@@ -560,7 +694,7 @@
    "id": "5f5d3288f0bc6b25",
    "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
    "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.",
+   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
    "source": "Dark Reading",
    "sourceId": "darkreading",
    "kind": "media",
@@ -2861,137 +2995,6 @@
    "published": "2026-12-10T08:01:11.000Z",
    "categories": [
     "attack"
-   ],
-   "firstSeen": "2026-12-10T08:30:29.930Z"
-  },
-  {
-   "id": "0262ab0c6c10403a",
-   "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-   "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-   "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-10T07:40:54.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-10T08:30:29.930Z"
-  },
-  {
-   "id": "92bcf4eb28dbfa65",
-   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-   "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-10T07:35:31.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-10T08:30:29.930Z"
-  },
-  {
-   "id": "162952dfcef95f7a",
-   "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-   "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-   "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-10T07:27:01.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-10T08:30:29.930Z"
-  },
-  {
-   "id": "37d2927d0d823757",
-   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-   "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-   "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-10T06:41:22.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-10T08:30:29.930Z"
-  },
-  {
-   "id": "dfc768aefd1c4745",
-   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-   "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-10T06:25:53.000Z",
-   "categories": [
-    "vuln",
-    "ai"
-   ],
-   "firstSeen": "2026-12-10T08:30:29.930Z"
-  },
-  {
-   "id": "35c3cef3576b1f69",
-   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-   "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-10T06:20:08.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-10T08:30:29.930Z"
-  },
-  {
-   "id": "62b2a1e2560e0b27",
-   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-   "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-09T23:05:10.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-10T08:30:29.930Z"
-  },
-  {
-   "id": "0f4ef65d2b421dfd",
-   "title": "The Hidden Cost of Bias in Cybersecurity",
-   "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
-   "summary": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in Cybersecurity appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-09T23:00:00.000Z",
-   "categories": [],
-   "firstSeen": "2026-12-10T08:30:29.930Z"
-  },
-  {
-   "id": "4df3fae15a90ca32",
-   "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-   "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-09T22:52:05.000Z",
-   "categories": [
-    "vuln"
    ],
    "firstSeen": "2026-12-10T08:30:29.930Z"
   }
