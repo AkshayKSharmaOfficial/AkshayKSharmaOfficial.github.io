@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-17T19:01:34.505Z",
- "lastAttempt": "2026-12-17T19:01:34.505Z",
+ "lastSuccess": "2026-12-17T22:49:25.898Z",
+ "lastAttempt": "2026-12-17T22:49:25.898Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-17T19:01:34.505Z",
-   "lastSuccess": "2026-12-17T19:01:34.505Z",
+   "checkedAt": "2026-12-17T22:49:25.898Z",
+   "lastSuccess": "2026-12-17T22:49:25.898Z",
    "etag": null,
-   "lastModified": "Thu, 17 Dec 2026 16:23:47 GMT"
+   "lastModified": "Thu, 17 Dec 2026 20:45:41 GMT"
   },
   {
    "id": "bleeping",
@@ -22,32 +22,32 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-17T19:01:34.505Z",
-   "lastSuccess": "2026-12-17T19:01:34.505Z",
-   "etag": "fe0d32df80a6e6b5224b861cb84d0b22",
-   "lastModified": "Thu, 17 Dec 2026 18:52:41 GMT"
+   "checkedAt": "2026-12-17T22:49:25.898Z",
+   "lastSuccess": "2026-12-17T22:49:25.898Z",
+   "etag": "f5b25c1d97ed15f4ae7a29d84f3bcd9d",
+   "lastModified": "Thu, 17 Dec 2026 22:48:54 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-17T19:01:34.505Z",
-   "lastSuccess": "2026-12-17T19:01:34.505Z",
+   "checkedAt": "2026-12-17T22:49:25.898Z",
+   "lastSuccess": "2026-12-17T22:49:25.898Z",
    "etag": null,
-   "lastModified": "Thu, 17 Dec 2026 13:51:27 GMT"
+   "lastModified": "Thu, 17 Dec 2026 22:44:39 GMT"
   },
   {
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-17T19:01:34.505Z",
-   "lastSuccess": "2026-12-17T19:01:34.505Z",
+   "checkedAt": "2026-12-17T22:49:25.898Z",
+   "lastSuccess": "2026-12-17T22:49:25.898Z",
    "etag": "\"f145c548719816aa94ed60c8de6da1d1\"",
    "lastModified": "Thu, 17 Dec 2026 18:38:12 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-17T19:01:34.505Z",
-   "lastSuccess": "2026-12-17T19:01:34.505Z",
+   "checkedAt": "2026-12-17T22:49:25.898Z",
+   "lastSuccess": "2026-12-17T22:49:25.898Z",
    "etag": null,
-   "lastModified": "Thu, 17 Dec 2026 19:01:34 GMT"
+   "lastModified": "Thu, 17 Dec 2026 22:49:26 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,88 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-17T19:01:34.505Z",
+   "checkedAt": "2026-12-17T22:49:25.898Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "8ffbebdffa48b43b",
+   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-17T21:30:07.000Z",
+   "categories": [
+    "breach",
+    "ai"
+   ],
+   "firstSeen": "2026-12-17T22:49:25.898Z"
+  },
+  {
+   "id": "19c040f443cfef5c",
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-17T20:19:23.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-17T22:49:25.898Z"
+  },
+  {
+   "id": "af1fcb95c075e132",
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-17T19:48:21.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-17T22:49:25.898Z"
+  },
+  {
+   "id": "0ab47a3abd5d18d1",
+   "title": "Redis suffers security breach exposing customer database backups",
+   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-17T19:24:00.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-17T22:49:25.898Z"
+  },
+  {
+   "id": "1a4b4bb3f56f203a",
+   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-17T18:55:47.000Z",
+   "categories": [
+    "vuln",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-17T22:49:25.898Z"
+  },
   {
    "id": "86aca5093114eb81",
    "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
@@ -2918,81 +2993,6 @@
    "published": "2026-12-10T18:44:25.000Z",
    "categories": [
     "vuln"
-   ],
-   "firstSeen": "2026-12-11T02:01:48.667Z"
-  },
-  {
-   "id": "7439ef6d511e00b4",
-   "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-   "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-   "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-10T18:18:28.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-12-11T02:01:48.667Z"
-  },
-  {
-   "id": "308be684dd6a1e69",
-   "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-   "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-   "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-10T18:07:02.000Z",
-   "categories": [
-    "vuln",
-    "malware",
-    "attack"
-   ],
-   "firstSeen": "2026-12-11T02:01:48.667Z"
-  },
-  {
-   "id": "7947fd21641ad574",
-   "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-   "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-   "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-10T17:43:18.000Z",
-   "categories": [
-    "vuln",
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-11T02:01:48.667Z"
-  },
-  {
-   "id": "a62f8c2e669786ca",
-   "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-   "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-   "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques…",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-10T17:28:06.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-12-11T02:01:48.667Z"
-  },
-  {
-   "id": "f59ea6866ad494cf",
-   "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-   "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-10T17:14:11.000Z",
-   "categories": [
-    "vuln",
-    "attack"
    ],
    "firstSeen": "2026-12-11T02:01:48.667Z"
   }
