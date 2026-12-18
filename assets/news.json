@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-17T22:49:25.898Z",
- "lastAttempt": "2026-12-17T22:49:25.898Z",
+ "lastSuccess": "2026-12-18T01:59:11.260Z",
+ "lastAttempt": "2026-12-18T01:59:11.260Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-17T22:49:25.898Z",
-   "lastSuccess": "2026-12-17T22:49:25.898Z",
+   "checkedAt": "2026-12-18T01:59:11.260Z",
+   "lastSuccess": "2026-12-18T01:59:11.260Z",
    "etag": null,
-   "lastModified": "Thu, 17 Dec 2026 20:45:41 GMT"
+   "lastModified": "Fri, 18 Dec 2026 00:34:27 GMT"
   },
   {
    "id": "bleeping",
@@ -22,20 +22,20 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-17T22:49:25.898Z",
-   "lastSuccess": "2026-12-17T22:49:25.898Z",
-   "etag": "f5b25c1d97ed15f4ae7a29d84f3bcd9d",
-   "lastModified": "Thu, 17 Dec 2026 22:48:54 GMT"
+   "checkedAt": "2026-12-18T01:59:11.260Z",
+   "lastSuccess": "2026-12-18T01:59:11.260Z",
+   "etag": "fb7012945709fbfa10b76857c2bb5d64",
+   "lastModified": "Fri, 18 Dec 2026 01:58:59 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-17T22:49:25.898Z",
-   "lastSuccess": "2026-12-17T22:49:25.898Z",
+   "checkedAt": "2026-12-18T01:59:11.260Z",
+   "lastSuccess": "2026-12-18T01:59:11.260Z",
    "etag": null,
    "lastModified": "Thu, 17 Dec 2026 22:44:39 GMT"
   },
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-17T22:49:25.898Z",
-   "lastSuccess": "2026-12-17T22:49:25.898Z",
+   "checkedAt": "2026-12-18T01:59:11.260Z",
+   "lastSuccess": "2026-12-18T01:59:11.260Z",
    "etag": "\"f145c548719816aa94ed60c8de6da1d1\"",
    "lastModified": "Thu, 17 Dec 2026 18:38:12 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-17T22:49:25.898Z",
-   "lastSuccess": "2026-12-17T22:49:25.898Z",
+   "checkedAt": "2026-12-18T01:59:11.260Z",
+   "lastSuccess": "2026-12-18T01:59:11.260Z",
    "etag": null,
-   "lastModified": "Thu, 17 Dec 2026 22:49:26 GMT"
+   "lastModified": "Fri, 18 Dec 2026 01:59:12 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,27 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-17T22:49:25.898Z",
+   "checkedAt": "2026-12-18T01:59:11.260Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "94aaa3f975e7285a",
+   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+   "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-17T22:35:32.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-18T01:59:11.260Z"
+  },
   {
    "id": "8ffbebdffa48b43b",
    "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
@@ -2979,20 +2993,6 @@
    "published": "2026-12-10T19:38:50.000Z",
    "categories": [
     "attack"
-   ],
-   "firstSeen": "2026-12-11T02:01:48.667Z"
-  },
-  {
-   "id": "9c4e2559dc9615d9",
-   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-   "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-   "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-10T18:44:25.000Z",
-   "categories": [
-    "vuln"
    ],
    "firstSeen": "2026-12-11T02:01:48.667Z"
   }
