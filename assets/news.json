@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-18T19:46:11.007Z",
- "lastAttempt": "2026-12-18T19:46:11.007Z",
+ "lastSuccess": "2026-12-18T23:26:21.165Z",
+ "lastAttempt": "2026-12-18T23:26:21.165Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-18T19:46:11.007Z",
-   "lastSuccess": "2026-12-18T19:46:11.007Z",
+   "checkedAt": "2026-12-18T23:26:21.165Z",
+   "lastSuccess": "2026-12-18T23:26:21.165Z",
    "etag": null,
-   "lastModified": "Fri, 18 Dec 2026 19:01:16 GMT"
+   "lastModified": "Fri, 18 Dec 2026 23:03:17 GMT"
   },
   {
    "id": "bleeping",
@@ -22,20 +22,20 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-18T19:46:11.007Z",
-   "lastSuccess": "2026-12-18T19:46:11.007Z",
-   "etag": "468366b8ae2edeb5414b8a4c9bd1cd70",
-   "lastModified": "Fri, 18 Dec 2026 19:43:23 GMT"
+   "checkedAt": "2026-12-18T23:26:21.165Z",
+   "lastSuccess": "2026-12-18T23:26:21.165Z",
+   "etag": "4536c66692733954c4c932b60679ed2d",
+   "lastModified": "Fri, 18 Dec 2026 23:16:57 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-18T19:46:11.007Z",
-   "lastSuccess": "2026-12-18T19:46:11.007Z",
+   "checkedAt": "2026-12-18T23:26:21.165Z",
+   "lastSuccess": "2026-12-18T23:26:21.165Z",
    "etag": null,
    "lastModified": "Fri, 18 Dec 2026 19:36:55 GMT"
   },
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-18T19:46:11.007Z",
-   "lastSuccess": "2026-12-18T19:46:11.007Z",
+   "checkedAt": "2026-12-18T23:26:21.165Z",
+   "lastSuccess": "2026-12-18T23:26:21.165Z",
    "etag": "W/\"a45e9924bcda6b633a9a30275c20338c\"",
    "lastModified": "Fri, 18 Dec 2026 14:50:50 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-18T19:46:11.007Z",
-   "lastSuccess": "2026-12-18T19:46:11.007Z",
+   "checkedAt": "2026-12-18T23:26:21.165Z",
+   "lastSuccess": "2026-12-18T23:26:21.165Z",
    "etag": null,
-   "lastModified": "Fri, 18 Dec 2026 19:46:11 GMT"
+   "lastModified": "Fri, 18 Dec 2026 23:26:22 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,83 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-18T19:46:11.007Z",
+   "checkedAt": "2026-12-18T23:26:21.165Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "53ee4e6171382d8e",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-18T22:41:27.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-18T23:26:21.165Z"
+  },
+  {
+   "id": "a151226c7f710756",
+   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+   "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-18T21:36:22.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-18T23:26:21.165Z"
+  },
+  {
+   "id": "59c5d4ce39417b13",
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-18T21:11:31.000Z",
+   "categories": [],
+   "firstSeen": "2026-12-18T23:26:21.165Z"
+  },
+  {
+   "id": "55c9483a4b454ce3",
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-18T20:12:09.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-18T23:26:21.165Z"
+  },
+  {
+   "id": "edc3e0e971497697",
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-18T19:54:51.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-18T23:26:21.165Z"
+  },
   {
    "id": "13407802628c3a4c",
    "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
@@ -2923,76 +2993,6 @@
    "categories": [
     "vuln",
     "malware",
-    "attack"
-   ],
-   "firstSeen": "2026-12-11T18:13:33.753Z"
-  },
-  {
-   "id": "85e9dd2e0e7f3769",
-   "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
-   "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
-   "summary": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban…",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-11T15:25:18.000Z",
-   "categories": [
-    "malware",
-    "attack"
-   ],
-   "firstSeen": "2026-12-11T18:13:33.753Z"
-  },
-  {
-   "id": "9b9019d6eca6708c",
-   "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-   "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-   "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the…",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-11T15:01:11.000Z",
-   "categories": [],
-   "firstSeen": "2026-12-11T18:13:33.753Z"
-  },
-  {
-   "id": "1c520f926a79306d",
-   "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
-   "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
-   "summary": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on…",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-11T14:15:00.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-12-11T18:13:33.753Z"
-  },
-  {
-   "id": "53bb57edc9fa1e76",
-   "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
-   "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
-   "summary": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption…",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-11T14:00:00.000Z",
-   "categories": [
-    "ai"
-   ],
-   "firstSeen": "2026-12-11T18:13:33.753Z"
-  },
-  {
-   "id": "c88ce3ac6b979191",
-   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-   "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-11T13:37:18.000Z",
-   "categories": [
-    "vuln",
     "attack"
    ],
    "firstSeen": "2026-12-11T18:13:33.753Z"
