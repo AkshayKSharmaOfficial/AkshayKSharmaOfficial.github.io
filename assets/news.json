@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-18T01:59:11.260Z",
- "lastAttempt": "2026-12-18T01:59:11.260Z",
+ "lastSuccess": "2026-12-18T08:01:08.610Z",
+ "lastAttempt": "2026-12-18T08:01:08.610Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-18T01:59:11.260Z",
-   "lastSuccess": "2026-12-18T01:59:11.260Z",
+   "checkedAt": "2026-12-18T08:01:08.610Z",
+   "lastSuccess": "2026-12-18T08:01:08.610Z",
    "etag": null,
-   "lastModified": "Fri, 18 Dec 2026 00:34:27 GMT"
+   "lastModified": "Fri, 18 Dec 2026 07:46:22 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-18T01:59:11.260Z",
-   "lastSuccess": "2026-12-18T01:59:11.260Z",
-   "etag": "fb7012945709fbfa10b76857c2bb5d64",
-   "lastModified": "Fri, 18 Dec 2026 01:58:59 GMT"
+   "checkedAt": "2026-12-18T08:01:08.610Z",
+   "lastSuccess": "2026-12-18T08:01:08.610Z",
+   "etag": "1f58317e3d0a59150c60abaddeca1104",
+   "lastModified": "Fri, 18 Dec 2026 07:59:08 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-18T01:59:11.260Z",
-   "lastSuccess": "2026-12-18T01:59:11.260Z",
+   "checkedAt": "2026-12-18T08:01:08.610Z",
+   "lastSuccess": "2026-12-18T08:01:08.610Z",
    "etag": null,
    "lastModified": "Thu, 17 Dec 2026 22:44:39 GMT"
   },
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-18T01:59:11.260Z",
-   "lastSuccess": "2026-12-18T01:59:11.260Z",
+   "checkedAt": "2026-12-18T08:01:08.610Z",
+   "lastSuccess": "2026-12-18T08:01:08.610Z",
    "etag": "\"f145c548719816aa94ed60c8de6da1d1\"",
    "lastModified": "Thu, 17 Dec 2026 18:38:12 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-18T01:59:11.260Z",
-   "lastSuccess": "2026-12-18T01:59:11.260Z",
+   "checkedAt": "2026-12-18T08:01:08.610Z",
+   "lastSuccess": "2026-12-18T08:01:08.610Z",
    "etag": null,
-   "lastModified": "Fri, 18 Dec 2026 01:59:12 GMT"
+   "lastModified": "Fri, 18 Dec 2026 08:01:08 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,87 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-18T01:59:11.260Z",
+   "checkedAt": "2026-12-18T08:01:08.610Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "2bd2e75cb227c591",
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-18T06:04:58.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-18T08:01:08.610Z"
+  },
+  {
+   "id": "5a1980c1988ffc52",
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-18T06:00:54.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-18T08:01:08.610Z"
+  },
+  {
+   "id": "c2b894121577beff",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-18T05:21:43.000Z",
+   "categories": [
+    "vuln",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-18T08:01:08.610Z"
+  },
+  {
+   "id": "725df4eb37f79e50",
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-18T05:21:26.000Z",
+   "categories": [
+    "vuln"
+   ],
+   "firstSeen": "2026-12-18T08:01:08.610Z"
+  },
+  {
+   "id": "892bd56fb5533e90",
+   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-18T05:18:19.000Z",
+   "categories": [
+    "vuln"
+   ],
+   "firstSeen": "2026-12-18T08:01:08.610Z"
+  },
   {
    "id": "94aaa3f975e7285a",
    "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
@@ -2919,80 +2993,6 @@
    "categories": [
     "vuln",
     "ai"
-   ],
-   "firstSeen": "2026-12-11T02:01:48.667Z"
-  },
-  {
-   "id": "827bfc7cf9e997dd",
-   "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-   "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-   "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-10T21:38:10.000Z",
-   "categories": [
-    "malware",
-    "attack"
-   ],
-   "firstSeen": "2026-12-11T02:01:48.667Z"
-  },
-  {
-   "id": "d184f132a38f1662",
-   "title": "Who Knew DNA Could Secure Data Storage?",
-   "url": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-   "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-10T20:38:29.000Z",
-   "categories": [
-    "ai"
-   ],
-   "firstSeen": "2026-12-11T02:01:48.667Z"
-  },
-  {
-   "id": "edee0044433e97e0",
-   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-   "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-10T20:18:19.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-11T02:01:48.667Z"
-  },
-  {
-   "id": "0f964166cbcb9c88",
-   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-   "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-   "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-10T19:39:59.000Z",
-   "categories": [
-    "ransomware",
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-11T02:01:48.667Z"
-  },
-  {
-   "id": "9016dea98ea59541",
-   "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
-   "url": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
-   "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-10T19:38:50.000Z",
-   "categories": [
-    "attack"
    ],
    "firstSeen": "2026-12-11T02:01:48.667Z"
   }
