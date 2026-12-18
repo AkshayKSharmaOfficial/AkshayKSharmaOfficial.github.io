@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-18T15:01:44.967Z",
- "lastAttempt": "2026-12-18T15:01:44.967Z",
+ "lastSuccess": "2026-12-18T19:46:11.007Z",
+ "lastAttempt": "2026-12-18T19:46:11.007Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-18T15:01:44.967Z",
-   "lastSuccess": "2026-12-18T15:01:44.967Z",
+   "checkedAt": "2026-12-18T19:46:11.007Z",
+   "lastSuccess": "2026-12-18T19:46:11.007Z",
    "etag": null,
-   "lastModified": "Fri, 18 Dec 2026 14:15:04 GMT"
+   "lastModified": "Fri, 18 Dec 2026 19:01:16 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-18T15:01:44.967Z",
-   "lastSuccess": "2026-12-18T15:01:44.967Z",
-   "etag": "87bc96bd55c9a08bb42203adc4f86628",
-   "lastModified": "Fri, 18 Dec 2026 14:53:16 GMT"
+   "checkedAt": "2026-12-18T19:46:11.007Z",
+   "lastSuccess": "2026-12-18T19:46:11.007Z",
+   "etag": "468366b8ae2edeb5414b8a4c9bd1cd70",
+   "lastModified": "Fri, 18 Dec 2026 19:43:23 GMT"
   },
   {
    "id": "krebs",
@@ -34,20 +34,20 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-18T15:01:44.967Z",
-   "lastSuccess": "2026-12-18T15:01:44.967Z",
+   "checkedAt": "2026-12-18T19:46:11.007Z",
+   "lastSuccess": "2026-12-18T19:46:11.007Z",
    "etag": null,
-   "lastModified": "Fri, 18 Dec 2026 15:00:28 GMT"
+   "lastModified": "Fri, 18 Dec 2026 19:36:55 GMT"
   },
   {
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-18T15:01:44.967Z",
-   "lastSuccess": "2026-12-18T15:01:44.967Z",
+   "checkedAt": "2026-12-18T19:46:11.007Z",
+   "lastSuccess": "2026-12-18T19:46:11.007Z",
    "etag": "W/\"a45e9924bcda6b633a9a30275c20338c\"",
    "lastModified": "Fri, 18 Dec 2026 14:50:50 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-18T15:01:44.967Z",
-   "lastSuccess": "2026-12-18T15:01:44.967Z",
+   "checkedAt": "2026-12-18T19:46:11.007Z",
+   "lastSuccess": "2026-12-18T19:46:11.007Z",
    "etag": null,
-   "lastModified": "Fri, 18 Dec 2026 15:01:47 GMT"
+   "lastModified": "Fri, 18 Dec 2026 19:46:11 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,73 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-18T15:01:44.967Z",
+   "checkedAt": "2026-12-18T19:46:11.007Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "13407802628c3a4c",
+   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+   "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+   "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-18T18:38:26.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-18T19:46:11.007Z"
+  },
+  {
+   "id": "0841f86686a722e7",
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-18T17:45:31.000Z",
+   "categories": [
+    "malware",
+    "phishing",
+    "attack"
+   ],
+   "firstSeen": "2026-12-18T19:46:11.007Z"
+  },
+  {
+   "id": "6842dc17ec396b10",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-18T17:44:35.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-18T19:46:11.007Z"
+  },
+  {
+   "id": "655d63cb5a29e647",
+   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot…",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-18T15:00:10.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-18T19:46:11.007Z"
+  },
   {
    "id": "0e50fb75886e4830",
    "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
@@ -430,6 +490,18 @@
     "vuln"
    ],
    "firstSeen": "2026-12-18T08:01:08.610Z"
+  },
+  {
+   "id": "1f76ddf7d3f8a0bc",
+   "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+   "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-17T22:55:02.000Z",
+   "categories": [],
+   "firstSeen": "2026-12-18T19:46:11.007Z"
   },
   {
    "id": "94aaa3f975e7285a",
@@ -2921,79 +2993,6 @@
    "published": "2026-12-11T13:37:18.000Z",
    "categories": [
     "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-11T18:13:33.753Z"
-  },
-  {
-   "id": "2b3b86f93e9eefa8",
-   "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-   "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-   "summary": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-11T13:32:50.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-12-11T18:13:33.753Z"
-  },
-  {
-   "id": "d9cbbd69202bd1fe",
-   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-   "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-   "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus…",
-   "source": "KrebsOnSecurity",
-   "sourceId": "krebs",
-   "kind": "media",
-   "published": "2026-12-11T13:07:34.000Z",
-   "categories": [
-    "malware"
-   ],
-   "firstSeen": "2026-12-11T18:13:33.753Z"
-  },
-  {
-   "id": "1e5efaf186f371a5",
-   "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-   "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-   "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-11T12:40:00.000Z",
-   "categories": [
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-11T18:13:33.753Z"
-  },
-  {
-   "id": "81384bcf696284dc",
-   "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-   "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
-   "summary": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-11T12:15:28.000Z",
-   "categories": [
-    "ransomware",
-    "attack"
-   ],
-   "firstSeen": "2026-12-11T18:13:33.753Z"
-  },
-  {
-   "id": "b9586032f91b190c",
-   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-   "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-   "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-11T12:00:03.000Z",
-   "categories": [
-    "breach",
     "attack"
    ],
    "firstSeen": "2026-12-11T18:13:33.753Z"
