@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-19T08:29:19.203Z",
- "lastAttempt": "2026-12-19T08:29:19.203Z",
+ "lastSuccess": "2026-12-19T14:33:37.633Z",
+ "lastAttempt": "2026-12-19T14:33:37.633Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-19T08:29:19.203Z",
-   "lastSuccess": "2026-12-19T08:29:19.203Z",
+   "checkedAt": "2026-12-19T14:33:37.633Z",
+   "lastSuccess": "2026-12-19T14:33:37.633Z",
    "etag": null,
-   "lastModified": "Sat, 19 Dec 2026 08:01:08 GMT"
+   "lastModified": "Sat, 19 Dec 2026 14:13:56 GMT"
   },
   {
    "id": "bleeping",
@@ -22,20 +22,20 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-19T08:29:19.203Z",
-   "lastSuccess": "2026-12-19T08:29:19.203Z",
-   "etag": "b47a7d37826c3dbd39d13da018953ef4",
-   "lastModified": "Sat, 19 Dec 2026 08:27:12 GMT"
+   "checkedAt": "2026-12-19T14:33:37.633Z",
+   "lastSuccess": "2026-12-19T14:33:37.633Z",
+   "etag": "a217695b45066311b2d337bacd309381",
+   "lastModified": "Sat, 19 Dec 2026 14:27:22 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-19T08:29:19.203Z",
-   "lastSuccess": "2026-12-19T08:29:19.203Z",
+   "checkedAt": "2026-12-19T14:33:37.633Z",
+   "lastSuccess": "2026-12-19T14:33:37.633Z",
    "etag": null,
    "lastModified": "Sat, 19 Dec 2026 08:19:42 GMT"
   },
@@ -43,13 +43,13 @@
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-19T08:29:19.203Z",
-   "lastSuccess": "2026-12-19T08:29:19.203Z",
-   "etag": "W/\"a45e9924bcda6b633a9a30275c20338c\"",
-   "lastModified": "Fri, 18 Dec 2026 14:50:50 GMT"
+   "checkedAt": "2026-12-19T14:33:37.633Z",
+   "lastSuccess": "2026-12-19T14:33:37.633Z",
+   "etag": "\"cb0bcf46e5d8f59e8da1f7af058eb7f9\"",
+   "lastModified": "Sat, 19 Dec 2026 12:58:18 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-19T08:29:19.203Z",
-   "lastSuccess": "2026-12-19T08:29:19.203Z",
+   "checkedAt": "2026-12-19T14:33:37.633Z",
+   "lastSuccess": "2026-12-19T14:33:37.633Z",
    "etag": null,
-   "lastModified": "Sat, 19 Dec 2026 08:29:19 GMT"
+   "lastModified": "Sat, 19 Dec 2026 14:33:37 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,42 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-19T08:29:19.203Z",
+   "checkedAt": "2026-12-19T14:33:37.633Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "fdf0e0c619a3e86d",
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+   "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-19T12:58:06.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-19T14:33:37.633Z"
+  },
+  {
+   "id": "09efb6dc9c7a0bdf",
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-19T12:24:27.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-19T14:33:37.633Z"
+  },
   {
    "id": "237f9ceaedca1265",
    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -2967,35 +2996,6 @@
     "vuln"
    ],
    "firstSeen": "2026-12-12T09:44:03.662Z"
-  },
-  {
-   "id": "6a5b43d9f75cea48",
-   "title": "Czech government shuts down IT systems to contain cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-   "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-11T18:20:25.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-12-12T09:44:03.662Z"
-  },
-  {
-   "id": "93ef83cab3616b62",
-   "title": "Unpatched critical orjson Python library flaws allow code execution",
-   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-   "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-11T17:48:35.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-11T18:13:33.753Z"
   }
  ]
 }
