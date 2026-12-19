@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-19T14:33:37.633Z",
- "lastAttempt": "2026-12-19T14:33:37.633Z",
+ "lastSuccess": "2026-12-19T18:52:39.253Z",
+ "lastAttempt": "2026-12-19T18:52:39.253Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-19T14:33:37.633Z",
-   "lastSuccess": "2026-12-19T14:33:37.633Z",
+   "checkedAt": "2026-12-19T18:52:39.253Z",
+   "lastSuccess": "2026-12-19T18:52:39.253Z",
    "etag": null,
-   "lastModified": "Sat, 19 Dec 2026 14:13:56 GMT"
+   "lastModified": "Sat, 19 Dec 2026 17:40:18 GMT"
   },
   {
    "id": "bleeping",
@@ -22,32 +22,32 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-19T14:33:37.633Z",
-   "lastSuccess": "2026-12-19T14:33:37.633Z",
-   "etag": "a217695b45066311b2d337bacd309381",
-   "lastModified": "Sat, 19 Dec 2026 14:27:22 GMT"
+   "checkedAt": "2026-12-19T18:52:39.253Z",
+   "lastSuccess": "2026-12-19T18:52:39.253Z",
+   "etag": "6ec022a00bff7259ddbafe12f6e7c6eb",
+   "lastModified": "Sat, 19 Dec 2026 18:44:11 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-19T14:33:37.633Z",
-   "lastSuccess": "2026-12-19T14:33:37.633Z",
+   "checkedAt": "2026-12-19T18:52:39.253Z",
+   "lastSuccess": "2026-12-19T18:52:39.253Z",
    "etag": null,
-   "lastModified": "Sat, 19 Dec 2026 08:19:42 GMT"
+   "lastModified": "Sat, 19 Dec 2026 18:38:29 GMT"
   },
   {
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-19T14:33:37.633Z",
-   "lastSuccess": "2026-12-19T14:33:37.633Z",
+   "checkedAt": "2026-12-19T18:52:39.253Z",
+   "lastSuccess": "2026-12-19T18:52:39.253Z",
    "etag": "\"cb0bcf46e5d8f59e8da1f7af058eb7f9\"",
    "lastModified": "Sat, 19 Dec 2026 12:58:18 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-19T14:33:37.633Z",
-   "lastSuccess": "2026-12-19T14:33:37.633Z",
+   "checkedAt": "2026-12-19T18:52:39.253Z",
+   "lastSuccess": "2026-12-19T18:52:39.253Z",
    "etag": null,
-   "lastModified": "Sat, 19 Dec 2026 14:33:37 GMT"
+   "lastModified": "Sat, 19 Dec 2026 18:52:39 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,43 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-19T14:33:37.633Z",
+   "checkedAt": "2026-12-19T18:52:39.253Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "11ff5b9e7da9e18e",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects…",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-19T15:26:32.000Z",
+   "categories": [
+    "malware",
+    "ai"
+   ],
+   "firstSeen": "2026-12-19T18:52:39.253Z"
+  },
+  {
+   "id": "28c4c4cb4f51c2e5",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-19T15:17:34.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-19T18:52:39.253Z"
+  },
   {
    "id": "fdf0e0c619a3e86d",
    "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
@@ -2966,35 +2996,6 @@
    "kind": "media",
    "published": "2026-12-11T19:28:28.000Z",
    "categories": [],
-   "firstSeen": "2026-12-12T09:44:03.662Z"
-  },
-  {
-   "id": "de68d333891d73e9",
-   "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-   "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-11T18:26:41.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-12T09:44:03.662Z"
-  },
-  {
-   "id": "50803f2df7ae6fd5",
-   "title": "GitHub Tightens Security for Development Workflows, but Threats Persist",
-   "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-   "summary": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-11T18:24:17.000Z",
-   "categories": [
-    "vuln"
-   ],
    "firstSeen": "2026-12-12T09:44:03.662Z"
   }
  ]
