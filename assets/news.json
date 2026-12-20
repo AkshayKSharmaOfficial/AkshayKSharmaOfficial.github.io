@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-20T16:12:54.924Z",
- "lastAttempt": "2026-12-20T16:12:54.924Z",
+ "lastSuccess": "2026-12-20T20:08:26.602Z",
+ "lastAttempt": "2026-12-20T20:08:26.602Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-20T16:12:54.924Z",
-   "lastSuccess": "2026-12-20T16:12:54.924Z",
+   "checkedAt": "2026-12-20T20:08:26.602Z",
+   "lastSuccess": "2026-12-20T20:08:26.602Z",
    "etag": null,
-   "lastModified": "Sun, 20 Dec 2026 15:27:02 GMT"
+   "lastModified": "Sun, 20 Dec 2026 19:15:42 GMT"
   },
   {
    "id": "bleeping",
@@ -22,22 +22,22 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-20T16:12:54.924Z",
-   "lastSuccess": "2026-12-20T16:12:54.924Z",
-   "etag": "34084b88598128ff9e55bec4cbb610e9",
-   "lastModified": "Sun, 20 Dec 2026 16:03:29 GMT"
+   "checkedAt": "2026-12-20T20:08:26.602Z",
+   "lastSuccess": "2026-12-20T20:08:26.602Z",
+   "etag": "cad296941639f8e5591544d71725fa7a",
+   "lastModified": "Sun, 20 Dec 2026 20:03:35 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-20T16:12:54.924Z",
-   "lastSuccess": "2026-12-20T16:12:54.924Z",
+   "checkedAt": "2026-12-20T20:08:26.602Z",
+   "lastSuccess": "2026-12-20T20:08:26.602Z",
    "etag": null,
-   "lastModified": "Sun, 20 Dec 2026 11:08:39 GMT"
+   "lastModified": "Sun, 20 Dec 2026 19:53:44 GMT"
   },
   {
    "id": "securityweek",
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-20T16:12:54.924Z",
-   "lastSuccess": "2026-12-20T16:12:54.924Z",
+   "checkedAt": "2026-12-20T20:08:26.602Z",
+   "lastSuccess": "2026-12-20T20:08:26.602Z",
    "etag": "\"222d3cf9bdb51d611b0461525cbf517d\"",
    "lastModified": "Sun, 20 Dec 2026 11:00:00 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-20T16:12:54.924Z",
-   "lastSuccess": "2026-12-20T16:12:54.924Z",
+   "checkedAt": "2026-12-20T20:08:26.602Z",
+   "lastSuccess": "2026-12-20T20:08:26.602Z",
    "etag": null,
-   "lastModified": "Sun, 20 Dec 2026 16:12:55 GMT"
+   "lastModified": "Sun, 20 Dec 2026 20:08:27 GMT"
   },
   {
    "id": "cisa",
@@ -70,7 +70,7 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-20T16:12:54.924Z",
+   "checkedAt": "2026-12-20T20:08:26.602Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
@@ -263,6 +263,18 @@
     "attack"
    ],
    "firstSeen": "2026-12-18T23:26:21.165Z"
+  },
+  {
+   "id": "be4e5d7dd6d9256c",
+   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+   "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+   "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-18T20:11:56.000Z",
+   "categories": [],
+   "firstSeen": "2026-12-20T20:08:26.602Z"
   },
   {
    "id": "edc3e0e971497697",
@@ -2985,21 +2997,6 @@
     "attack"
    ],
    "firstSeen": "2026-12-13T01:36:53.835Z"
-  },
-  {
-   "id": "b1711e2862f22932",
-   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-   "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-   "summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-11T21:13:30.000Z",
-   "categories": [
-    "ransomware",
-    "attack"
-   ],
-   "firstSeen": "2026-12-12T09:44:03.662Z"
   }
  ]
 }
