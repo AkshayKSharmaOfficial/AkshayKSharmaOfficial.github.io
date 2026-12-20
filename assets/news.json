@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-20T11:13:26.614Z",
- "lastAttempt": "2026-12-20T11:13:26.614Z",
+ "lastSuccess": "2026-12-20T16:12:54.924Z",
+ "lastAttempt": "2026-12-20T16:12:54.924Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-20T11:13:26.614Z",
-   "lastSuccess": "2026-12-20T11:13:26.614Z",
+   "checkedAt": "2026-12-20T16:12:54.924Z",
+   "lastSuccess": "2026-12-20T16:12:54.924Z",
    "etag": null,
-   "lastModified": "Sun, 20 Dec 2026 10:55:32 GMT"
+   "lastModified": "Sun, 20 Dec 2026 15:27:02 GMT"
   },
   {
    "id": "bleeping",
@@ -22,20 +22,20 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-20T11:13:26.614Z",
-   "lastSuccess": "2026-12-20T11:13:26.614Z",
-   "etag": "559e70cc57c29d475c8d99fa55b24e6e",
-   "lastModified": "Sun, 20 Dec 2026 11:13:22 GMT"
+   "checkedAt": "2026-12-20T16:12:54.924Z",
+   "lastSuccess": "2026-12-20T16:12:54.924Z",
+   "etag": "34084b88598128ff9e55bec4cbb610e9",
+   "lastModified": "Sun, 20 Dec 2026 16:03:29 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-20T11:13:26.614Z",
-   "lastSuccess": "2026-12-20T11:13:26.614Z",
+   "checkedAt": "2026-12-20T16:12:54.924Z",
+   "lastSuccess": "2026-12-20T16:12:54.924Z",
    "etag": null,
    "lastModified": "Sun, 20 Dec 2026 11:08:39 GMT"
   },
@@ -43,11 +43,11 @@
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-20T11:13:26.614Z",
-   "lastSuccess": "2026-12-20T11:13:26.614Z",
+   "checkedAt": "2026-12-20T16:12:54.924Z",
+   "lastSuccess": "2026-12-20T16:12:54.924Z",
    "etag": "\"222d3cf9bdb51d611b0461525cbf517d\"",
    "lastModified": "Sun, 20 Dec 2026 11:00:00 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-20T11:13:26.614Z",
-   "lastSuccess": "2026-12-20T11:13:26.614Z",
+   "checkedAt": "2026-12-20T16:12:54.924Z",
+   "lastSuccess": "2026-12-20T16:12:54.924Z",
    "etag": null,
-   "lastModified": "Sun, 20 Dec 2026 11:13:27 GMT"
+   "lastModified": "Sun, 20 Dec 2026 16:12:55 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,28 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-20T11:13:26.614Z",
+   "checkedAt": "2026-12-20T16:12:54.924Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "c530caa83531d733",
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-20T15:26:44.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-20T16:12:54.924Z"
+  },
   {
    "id": "699c2f8656b24d8c",
    "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
@@ -2983,20 +2998,6 @@
    "categories": [
     "ransomware",
     "attack"
-   ],
-   "firstSeen": "2026-12-12T09:44:03.662Z"
-  },
-  {
-   "id": "3e7afb57ac3e678b",
-   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-11T20:16:48.000Z",
-   "categories": [
-    "breach"
    ],
    "firstSeen": "2026-12-12T09:44:03.662Z"
   }
