@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-20T05:41:51.972Z",
- "lastAttempt": "2026-12-20T05:41:51.972Z",
+ "lastSuccess": "2026-12-20T11:13:26.614Z",
+ "lastAttempt": "2026-12-20T11:13:26.614Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-20T05:41:51.972Z",
-   "lastSuccess": "2026-12-20T05:41:51.972Z",
+   "checkedAt": "2026-12-20T11:13:26.614Z",
+   "lastSuccess": "2026-12-20T11:13:26.614Z",
    "etag": null,
-   "lastModified": "Sun, 20 Dec 2026 05:23:44 GMT"
+   "lastModified": "Sun, 20 Dec 2026 10:55:32 GMT"
   },
   {
    "id": "bleeping",
@@ -22,34 +22,34 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-20T05:41:51.972Z",
-   "lastSuccess": "2026-12-20T05:41:51.972Z",
-   "etag": "8ccd0524ac762202f9a18456766fe21a",
-   "lastModified": "Sun, 20 Dec 2026 05:33:13 GMT"
+   "checkedAt": "2026-12-20T11:13:26.614Z",
+   "lastSuccess": "2026-12-20T11:13:26.614Z",
+   "etag": "559e70cc57c29d475c8d99fa55b24e6e",
+   "lastModified": "Sun, 20 Dec 2026 11:13:22 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-20T05:41:51.972Z",
-   "lastSuccess": "2026-12-20T05:41:51.972Z",
+   "checkedAt": "2026-12-20T11:13:26.614Z",
+   "lastSuccess": "2026-12-20T11:13:26.614Z",
    "etag": null,
-   "lastModified": "Sat, 19 Dec 2026 18:38:29 GMT"
+   "lastModified": "Sun, 20 Dec 2026 11:08:39 GMT"
   },
   {
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-20T05:41:51.972Z",
-   "lastSuccess": "2026-12-20T05:41:51.972Z",
-   "etag": "\"cb0bcf46e5d8f59e8da1f7af058eb7f9\"",
-   "lastModified": "Sat, 19 Dec 2026 12:58:18 GMT"
+   "checkedAt": "2026-12-20T11:13:26.614Z",
+   "lastSuccess": "2026-12-20T11:13:26.614Z",
+   "etag": "\"222d3cf9bdb51d611b0461525cbf517d\"",
+   "lastModified": "Sun, 20 Dec 2026 11:00:00 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-20T05:41:51.972Z",
-   "lastSuccess": "2026-12-20T05:41:51.972Z",
+   "checkedAt": "2026-12-20T11:13:26.614Z",
+   "lastSuccess": "2026-12-20T11:13:26.614Z",
    "etag": null,
-   "lastModified": "Sun, 20 Dec 2026 05:41:52 GMT"
+   "lastModified": "Sun, 20 Dec 2026 11:13:27 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,27 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-20T05:41:51.972Z",
+   "checkedAt": "2026-12-20T11:13:26.614Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "699c2f8656b24d8c",
+   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-20T11:00:00.000Z",
+   "categories": [
+    "vuln"
+   ],
+   "firstSeen": "2026-12-20T11:13:26.614Z"
+  },
   {
    "id": "11ff5b9e7da9e18e",
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
@@ -2984,18 +2998,6 @@
    "categories": [
     "breach"
    ],
-   "firstSeen": "2026-12-12T09:44:03.662Z"
-  },
-  {
-   "id": "1d575c74838a1e56",
-   "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-   "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-   "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-11T19:28:28.000Z",
-   "categories": [],
    "firstSeen": "2026-12-12T09:44:03.662Z"
   }
  ]
