@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-22T16:12:40.436Z",
- "lastAttempt": "2026-12-22T16:12:40.436Z",
+ "lastSuccess": "2026-12-22T21:31:08.899Z",
+ "lastAttempt": "2026-12-22T21:31:08.899Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-22T16:12:40.436Z",
-   "lastSuccess": "2026-12-22T16:12:40.436Z",
+   "checkedAt": "2026-12-22T21:31:08.899Z",
+   "lastSuccess": "2026-12-22T21:31:08.899Z",
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 15:53:02 GMT"
+   "lastModified": "Tue, 22 Dec 2026 19:55:10 GMT"
   },
   {
    "id": "bleeping",
@@ -22,22 +22,22 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-22T16:12:40.436Z",
-   "lastSuccess": "2026-12-22T16:12:40.436Z",
-   "etag": "17f3c1378d15b7c5e839e167e6dd1181",
-   "lastModified": "Tue, 22 Dec 2026 16:04:53 GMT"
+   "checkedAt": "2026-12-22T21:31:08.899Z",
+   "lastSuccess": "2026-12-22T21:31:08.899Z",
+   "etag": "ea7e0c176c62fa3a7cec4d5fbfd617f3",
+   "lastModified": "Tue, 22 Dec 2026 21:25:13 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-22T16:12:40.436Z",
-   "lastSuccess": "2026-12-22T16:12:40.436Z",
+   "checkedAt": "2026-12-22T21:31:08.899Z",
+   "lastSuccess": "2026-12-22T21:31:08.899Z",
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 08:22:29 GMT"
+   "lastModified": "Tue, 22 Dec 2026 21:27:04 GMT"
   },
   {
    "id": "securityweek",
@@ -46,10 +46,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-22T16:12:40.436Z",
-   "lastSuccess": "2026-12-22T16:12:40.436Z",
-   "etag": "\"9a384552e3db5e0cbd897d45a45dad0e\"",
-   "lastModified": "Tue, 22 Dec 2026 14:30:00 GMT"
+   "checkedAt": "2026-12-22T21:31:08.899Z",
+   "lastSuccess": "2026-12-22T21:31:08.899Z",
+   "etag": "\"c594a1db323c28479628cadddbd82b76\"",
+   "lastModified": "Tue, 22 Dec 2026 16:33:55 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-22T16:12:40.436Z",
-   "lastSuccess": "2026-12-22T16:12:40.436Z",
+   "checkedAt": "2026-12-22T21:31:08.899Z",
+   "lastSuccess": "2026-12-22T21:31:08.899Z",
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 16:12:40 GMT"
+   "lastModified": "Tue, 22 Dec 2026 21:31:09 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,118 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-22T16:12:40.436Z",
+   "checkedAt": "2026-12-22T21:31:08.899Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "761892bf09f56fc2",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-22T21:25:12.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-22T21:31:08.899Z"
+  },
+  {
+   "id": "a9e5db58b568a741",
+   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+   "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+   "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-22T19:22:06.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-22T21:31:08.899Z"
+  },
+  {
+   "id": "5cf26eb16f20a252",
+   "title": "German police investigate teen behind AI-built Prime Market drug platform",
+   "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-22T18:50:58.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-22T21:31:08.899Z"
+  },
+  {
+   "id": "103d800d193f97bd",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-22T17:42:41.000Z",
+   "categories": [
+    "breach",
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-22T21:31:08.899Z"
+  },
+  {
+   "id": "4ec7d1bac5d1045a",
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-22T17:31:20.000Z",
+   "categories": [
+    "phishing",
+    "attack"
+   ],
+   "firstSeen": "2026-12-22T21:31:08.899Z"
+  },
+  {
+   "id": "1373334cd8fc8408",
+   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+   "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+   "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-22T16:33:51.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-22T21:31:08.899Z"
+  },
+  {
+   "id": "b669b7d48f7947a1",
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-22T16:32:08.000Z",
+   "categories": [
+    "malware",
+    "ai"
+   ],
+   "firstSeen": "2026-12-22T21:31:08.899Z"
+  },
   {
    "id": "a4e850cc760057e0",
    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
@@ -399,9 +504,9 @@
   },
   {
    "id": "1ce7e237e3a02210",
-   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
    "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
    "source": "Dark Reading",
    "sourceId": "darkreading",
    "kind": "media",
@@ -2898,106 +3003,6 @@
    "published": "2026-12-15T16:10:25.000Z",
    "categories": [],
    "firstSeen": "2026-12-16T08:04:16.532Z"
-  },
-  {
-   "id": "74a414bc98338fd0",
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-15T16:00:30.000Z",
-   "categories": [
-    "breach",
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-15T17:03:58.809Z"
-  },
-  {
-   "id": "579de7d9dc29afbb",
-   "title": "Cloud security: Credentials can be rotated, but trust can't",
-   "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-   "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated…",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-15T15:01:11.000Z",
-   "categories": [],
-   "firstSeen": "2026-12-15T17:03:58.809Z"
-  },
-  {
-   "id": "d4fc128c885de35c",
-   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-   "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-15T14:27:17.000Z",
-   "categories": [
-    "ai"
-   ],
-   "firstSeen": "2026-12-15T17:03:58.809Z"
-  },
-  {
-   "id": "ae57e29a827fa407",
-   "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
-   "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-   "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on…",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-15T13:24:51.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-15T17:03:58.809Z"
-  },
-  {
-   "id": "677bae4021e494b4",
-   "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
-   "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
-   "summary": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-15T13:19:29.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-12-15T17:03:58.809Z"
-  },
-  {
-   "id": "0f8ad8d7636e3a73",
-   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-   "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
-   "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-15T12:54:33.000Z",
-   "categories": [
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-15T17:03:58.809Z"
-  },
-  {
-   "id": "b1149635f405707a",
-   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-   "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-   "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-15T12:40:00.000Z",
-   "categories": [
-    "phishing"
-   ],
-   "firstSeen": "2026-12-15T17:03:58.809Z"
   }
  ]
 }
