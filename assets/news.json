@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-21T19:42:37.623Z",
- "lastAttempt": "2026-12-21T19:42:37.623Z",
+ "lastSuccess": "2026-12-22T01:53:55.422Z",
+ "lastAttempt": "2026-12-22T01:53:55.422Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-21T19:42:37.623Z",
-   "lastSuccess": "2026-12-21T19:42:37.623Z",
+   "checkedAt": "2026-12-22T01:53:55.422Z",
+   "lastSuccess": "2026-12-22T01:53:55.422Z",
    "etag": null,
-   "lastModified": "Mon, 21 Dec 2026 18:58:00 GMT"
+   "lastModified": "Tue, 22 Dec 2026 01:34:36 GMT"
   },
   {
    "id": "bleeping",
@@ -22,32 +22,32 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-21T19:42:37.623Z",
-   "lastSuccess": "2026-12-21T19:42:37.623Z",
-   "etag": "0e9230d3e930dbc3ed17a9de8c0d159d",
-   "lastModified": "Mon, 21 Dec 2026 19:34:15 GMT"
+   "checkedAt": "2026-12-22T01:53:55.422Z",
+   "lastSuccess": "2026-12-22T01:53:55.422Z",
+   "etag": "979e867c9e5e154208e14a3998c464c9",
+   "lastModified": "Tue, 22 Dec 2026 01:51:45 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-21T19:42:37.623Z",
-   "lastSuccess": "2026-12-21T19:42:37.623Z",
+   "checkedAt": "2026-12-22T01:53:55.422Z",
+   "lastSuccess": "2026-12-22T01:53:55.422Z",
    "etag": null,
-   "lastModified": "Mon, 21 Dec 2026 02:37:05 GMT"
+   "lastModified": "Mon, 21 Dec 2026 23:32:30 GMT"
   },
   {
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-21T19:42:37.623Z",
-   "lastSuccess": "2026-12-21T19:42:37.623Z",
+   "checkedAt": "2026-12-22T01:53:55.422Z",
+   "lastSuccess": "2026-12-22T01:53:55.422Z",
    "etag": "\"0e6b598d5fc05b84c553bf8376ea8e1a\"",
    "lastModified": "Mon, 21 Dec 2026 16:59:53 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-21T19:42:37.623Z",
-   "lastSuccess": "2026-12-21T19:42:37.623Z",
+   "checkedAt": "2026-12-22T01:53:55.422Z",
+   "lastSuccess": "2026-12-22T01:53:55.422Z",
    "etag": null,
-   "lastModified": "Mon, 21 Dec 2026 19:42:38 GMT"
+   "lastModified": "Tue, 22 Dec 2026 01:53:55 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,87 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-21T19:42:37.623Z",
+   "checkedAt": "2026-12-22T01:53:55.422Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "b410dd6e67cbabc4",
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a…",
+   "source": "KrebsOnSecurity",
+   "sourceId": "krebs",
+   "kind": "media",
+   "published": "2026-12-21T23:05:56.000Z",
+   "categories": [
+    "ransomware",
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-22T01:53:55.422Z"
+  },
+  {
+   "id": "e9f46153b0c94842",
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-21T23:00:16.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-22T01:53:55.422Z"
+  },
+  {
+   "id": "c7e45c3b816a8444",
+   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+   "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-21T21:48:37.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-22T01:53:55.422Z"
+  },
+  {
+   "id": "bb61f95f16de7d83",
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-21T21:02:55.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-22T01:53:55.422Z"
+  },
+  {
+   "id": "9f30dae36bf4c2c6",
+   "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+   "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+   "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-21T19:31:58.000Z",
+   "categories": [
+    "malware",
+    "phishing"
+   ],
+   "firstSeen": "2026-12-22T01:53:55.422Z"
+  },
   {
    "id": "9895366d66aa76ff",
    "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
@@ -2924,82 +2998,6 @@
     "vuln",
     "malware",
     "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-14T23:31:41.647Z"
-  },
-  {
-   "id": "359f91378303b433",
-   "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
-   "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-14T15:33:19.000Z",
-   "categories": [
-    "malware",
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-14T23:31:41.647Z"
-  },
-  {
-   "id": "f334b4d26364d952",
-   "title": "Backup is now a security control: Building the 2027 MSP stack",
-   "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-   "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027…",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-14T15:01:11.000Z",
-   "categories": [
-    "ransomware",
-    "attack"
-   ],
-   "firstSeen": "2026-12-14T23:31:41.647Z"
-  },
-  {
-   "id": "1ea47235474b07ad",
-   "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
-   "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-   "summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-14T14:27:10.000Z",
-   "categories": [
-    "ransomware"
-   ],
-   "firstSeen": "2026-12-14T23:31:41.647Z"
-  },
-  {
-   "id": "0534e9d1d68ea161",
-   "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
-   "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
-   "summary": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-14T14:20:20.000Z",
-   "categories": [
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-14T23:31:41.647Z"
-  },
-  {
-   "id": "645f75b7b4b23a19",
-   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-14T14:04:56.000Z",
-   "categories": [
-    "vuln",
-    "phishing",
     "attack"
    ],
    "firstSeen": "2026-12-14T23:31:41.647Z"
