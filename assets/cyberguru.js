@@ -15,9 +15,9 @@
 :host([data-theme=light]){--bg:#edf5fa;--bar:#fff;--muted:#415c70;--accent:#087069;--border:#a5bfcc}
 *{box-sizing:border-box}button,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.55}button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 svg{width:22px;height:22px}.launch,.panel{position:fixed;left:max(1rem,env(safe-area-inset-left));z-index:50}
-.dock{position:fixed;left:max(12px,env(safe-area-inset-left));bottom:max(12px,env(safe-area-inset-bottom));z-index:95;width:126px;pointer-events:none}
+.dock{position:fixed;left:max(12px,env(safe-area-inset-left));bottom:max(12px,env(safe-area-inset-bottom));z-index:95;width:110px;pointer-events:none}
 .dock button{pointer-events:auto}
-.launch{position:relative;left:auto;bottom:auto;width:126px;height:125px;border:0;border-radius:18px;background:transparent;color:var(--accent);display:grid;place-items:center;padding:0;isolation:isolate}
+.launch{position:relative;left:auto;bottom:auto;width:110px;height:109px;border:0;border-radius:18px;background:transparent;color:var(--accent);display:grid;place-items:center;padding:0;isolation:isolate}
 .portrait{position:absolute;inset:0 0 19px;width:100%;height:calc(100% - 19px);filter:drop-shadow(0 2px 5px #00172380);animation:portrait-drift 5s ease-in-out infinite}
 .portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:bottom;pointer-events:none}
 .portrait .body{clip-path:polygon(0 0,100% 0,100% 100%,0 100%,0 65%,18% 65%,23% 52%,31% 44%,30% 28%,0 28%)}
@@ -27,7 +27,7 @@ svg{width:22px;height:22px}.launch,.panel{position:fixed;left:max(1rem,env(safe-
 @keyframes blink{0%,45%,49%,79%,83%,100%{opacity:0;transform:scaleY(.1)}47%,81%{opacity:.88;transform:scaleY(1)}}
 @keyframes portrait-drift{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-4px) rotate(1deg)}}
 .launch-label{position:absolute;bottom:0;white-space:nowrap;background:var(--bar);color:var(--accent);border:1px solid var(--border);border-radius:99px;padding:2px 7px;font:600 11px/1.3 system-ui,sans-serif}
-.greeting{position:absolute;left:0;bottom:100%;width:max-content;max-width:126px;padding:4px 6px;border-radius:8px;background:var(--bar);color:var(--accent);border:1px solid var(--border);font-size:11px}
+.greeting{position:absolute;left:0;bottom:100%;width:max-content;max-width:158px;display:flex;align-items:center;gap:4px;padding:4px 5px 4px 6px;border-radius:8px;background:var(--bar);color:var(--accent);border:1px solid var(--border);font-size:11px}.greeting[hidden]{display:none}.dismiss{display:grid;place-items:center;flex:none;width:28px;height:28px;padding:0;border:0;background:transparent;color:var(--accent);border-radius:6px;font-size:20px;line-height:1}
 .dock[aria-hidden=true]{visibility:hidden}.dock[data-compact]{width:76px}.dock[data-compact] .launch{width:76px;height:46px}.dock[data-compact] .portrait,.dock[data-compact] .greeting{display:none}.dock[data-compact] .launch-label{white-space:normal;bottom:auto}.dock[data-still] :is(.portrait,.hand,.blink){animation-play-state:paused}
 .panel{position:fixed;inset:auto;bottom:calc(4.5rem + env(safe-area-inset-bottom));left:max(1rem,env(safe-area-inset-left));margin:0;z-index:2147483646;width:min(440px,calc(100% - 2rem));height:min(680px,calc(100dvh - 5.5rem - env(safe-area-inset-bottom)));background:var(--bg);border:1px solid var(--border);border-radius:22px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 14px 52px #0005}.panel[hidden]{display:none}
 @media(prefers-reduced-motion:reduce){:is(.portrait,.hand,.blink){animation:none}}
@@ -43,7 +43,7 @@ details{margin:8px 12px 11px;color:var(--muted);font-size:11px;text-align:center
 @media(max-width:480px){.panel{left:max(.5rem,env(safe-area-inset-left));width:calc(100% - 1rem);bottom:calc(4.75rem + env(safe-area-inset-bottom));height:min(680px,calc(100dvh - 5.25rem - env(safe-area-inset-bottom)))}}
 </style>
 <div class="dock" aria-label="CyberGuru AI virtual assistant">
-<div class="greeting" hidden>Hello! Ask CyberGuru AI.</div>
+<div class="greeting" hidden><span>Hello! Ask CyberGuru AI.</span><button class="dismiss" type="button" aria-label="Hide CyberGuru AI" title="Hide CyberGuru AI">×</button></div>
 <button class="launch" aria-label="Open CyberGuru AI" aria-expanded="false" aria-controls="cyberguru-panel"><span class="portrait" aria-hidden="true"><img class="body" src="${avatarAsset}" alt="" decoding="async"><img class="hand" src="${avatarAsset}" alt="" decoding="async"><span class="blink"></span></span><span class="launch-label">CyberGuru AI</span></button>
 </div>
 <section class="panel" id="cyberguru-panel" popover="manual" hidden aria-label="CyberGuru AI chat">
@@ -58,29 +58,31 @@ details{margin:8px 12px 11px;color:var(--muted);font-size:11px;text-align:center
   const updateTheme=()=>{host.dataset.theme=root.hasAttribute('data-mix')?'mix':root.dataset.theme||'dark';};
   new MutationObserver(updateTheme).observe(root,{attributes:true,attributeFilter:['data-theme','data-mix']});
   updateTheme();
+  let dismissed=false;
   const syncMenu=()=>{
     const menu=document.querySelector('#menu-toggle, #mb');
     const open=menu?.getAttribute('aria-expanded')==='true';
-    host.hidden=Boolean(open);
+    host.hidden=dismissed||Boolean(open);
   };
   const menu=document.querySelector('#menu-toggle, #mb');
   if(menu)new MutationObserver(syncMenu).observe(menu,{attributes:true,attributeFilter:['aria-expanded']});
   syncMenu();
   let history=[], busy=false;
-  const dock=el('.dock'), greeting=el('.greeting');
+  const dock=el('.dock'), greeting=el('.greeting'), dismiss=el('.dismiss');
   const preference=matchMedia('(prefers-reduced-motion: reduce)');
   const quizRoot=document.querySelector('#quiz-app, #quiz-root, [data-quiz-id]');
   let inQuiz=false;
   let hovering=false, focused=false;
   function checkClearance() {
-    const box=dock.getBoundingClientRect();
+    if(host.hidden)return;
+    const boxes=[dock.getBoundingClientRect(),...(greeting.hidden?[]:[dismiss.getBoundingClientRect()])];
     const blocked=[...document.querySelectorAll('.theme-switch, .site-header, .hd, #aks-toast, dialog[open], main a[href], main button, main input, main select, main textarea, #quiz-root label')]
-      .some(item=>{const r=item.getBoundingClientRect();return r.width>0 && r.height>0 && box.left<r.right && box.right>r.left && box.top<r.bottom && box.bottom>r.top;});
+      .some(item=>{const r=item.getBoundingClientRect();return r.width>0 && r.height>0 && boxes.some(box=>box.left<r.right && box.right>r.left && box.top<r.bottom && box.bottom>r.top);});
     if (!hovering && !focused && panel.hidden) dock.setAttribute('aria-hidden',String(blocked));
   }
   function refreshDock() {
-    if(!host.hidden)checkClearance();
     greeting.hidden=inQuiz||!panel.hidden;
+    if(!host.hidden)checkClearance();
   }
   function sync() {
     const still=inQuiz||preference.matches||!panel.hidden;
@@ -103,6 +105,7 @@ details{margin:8px 12px 11px;color:var(--muted);font-size:11px;text-align:center
   dock.onpointerleave=()=>{hovering=false;if(!inQuiz&&panel.hidden&&!preference.matches)dock.removeAttribute('data-still');};
   dock.onfocusin=()=>{focused=true;};
   dock.onfocusout=event=>{focused=dock.contains(event.relatedTarget);};
+  dismiss.onclick=()=>{dismissed=true;dismiss.blur();syncMenu();};
   preference.addEventListener('change',sync);
   window.addEventListener('resize',sync,{passive:true});
   const toggle=open=>{
