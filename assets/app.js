@@ -374,7 +374,7 @@
 // Load the shared CyberGuru widget after the page controls are available.
 (() => {
   const script = document.createElement('script');
-  script.src = '/assets/cyberguru.js';
+  script.src = '/assets/cyberguru.js?v=stationary-20261222';
   script.dataset.endpoint = 'https://cyberguru-ai-staging.ketansapawat.workers.dev/api/chat';
   document.body.append(script);
 })();
