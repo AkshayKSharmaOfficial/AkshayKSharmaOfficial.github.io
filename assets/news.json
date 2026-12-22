@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-22T01:53:55.422Z",
- "lastAttempt": "2026-12-22T01:53:55.422Z",
+ "lastSuccess": "2026-12-22T08:36:45.434Z",
+ "lastAttempt": "2026-12-22T08:36:45.434Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-22T01:53:55.422Z",
-   "lastSuccess": "2026-12-22T01:53:55.422Z",
+   "checkedAt": "2026-12-22T08:36:45.434Z",
+   "lastSuccess": "2026-12-22T08:36:45.434Z",
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 01:34:36 GMT"
+   "lastModified": "Tue, 22 Dec 2026 07:44:03 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-22T01:53:55.422Z",
-   "lastSuccess": "2026-12-22T01:53:55.422Z",
-   "etag": "979e867c9e5e154208e14a3998c464c9",
-   "lastModified": "Tue, 22 Dec 2026 01:51:45 GMT"
+   "checkedAt": "2026-12-22T08:36:45.434Z",
+   "lastSuccess": "2026-12-22T08:36:45.434Z",
+   "etag": "9eddd83f951c00d4d4c4e25d322748a8",
+   "lastModified": "Tue, 22 Dec 2026 08:36:25 GMT"
   },
   {
    "id": "krebs",
@@ -34,22 +34,22 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-22T01:53:55.422Z",
-   "lastSuccess": "2026-12-22T01:53:55.422Z",
+   "checkedAt": "2026-12-22T08:36:45.434Z",
+   "lastSuccess": "2026-12-22T08:36:45.434Z",
    "etag": null,
-   "lastModified": "Mon, 21 Dec 2026 23:32:30 GMT"
+   "lastModified": "Tue, 22 Dec 2026 08:22:29 GMT"
   },
   {
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-22T01:53:55.422Z",
-   "lastSuccess": "2026-12-22T01:53:55.422Z",
-   "etag": "\"0e6b598d5fc05b84c553bf8376ea8e1a\"",
-   "lastModified": "Mon, 21 Dec 2026 16:59:53 GMT"
+   "checkedAt": "2026-12-22T08:36:45.434Z",
+   "lastSuccess": "2026-12-22T08:36:45.434Z",
+   "etag": "\"e2c6525d3f9271f48b1b190a1c6008cf\"",
+   "lastModified": "Tue, 22 Dec 2026 07:07:31 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-22T01:53:55.422Z",
-   "lastSuccess": "2026-12-22T01:53:55.422Z",
+   "checkedAt": "2026-12-22T08:36:45.434Z",
+   "lastSuccess": "2026-12-22T08:36:45.434Z",
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 01:53:55 GMT"
+   "lastModified": "Tue, 22 Dec 2026 08:36:45 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,87 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-22T01:53:55.422Z",
+   "checkedAt": "2026-12-22T08:36:45.434Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "01f3694520c7c083",
+   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH)…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-22T07:33:08.000Z",
+   "categories": [
+    "ransomware",
+    "attack"
+   ],
+   "firstSeen": "2026-12-22T08:36:45.434Z"
+  },
+  {
+   "id": "50ac63649d61dd8b",
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-22T07:06:58.000Z",
+   "categories": [
+    "vuln",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-22T08:36:45.434Z"
+  },
+  {
+   "id": "1275d9a358d9f7db",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-22T02:39:40.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-22T08:36:45.434Z"
+  },
+  {
+   "id": "03e08597edede43f",
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-22T02:28:11.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-22T08:36:45.434Z"
+  },
+  {
+   "id": "54b25a0b61cc7207",
+   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-22T02:26:28.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-22T08:36:45.434Z"
+  },
   {
    "id": "b410dd6e67cbabc4",
    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -386,7 +460,7 @@
   },
   {
    "id": "2d8286c6ac5c37eb",
-   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
    "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up…",
    "source": "The Hacker News",
@@ -2923,82 +2997,6 @@
     "vuln",
     "malware",
     "phishing"
-   ],
-   "firstSeen": "2026-12-14T23:31:41.647Z"
-  },
-  {
-   "id": "6da797cce3c88129",
-   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-14T19:32:22.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-12-14T23:31:41.647Z"
-  },
-  {
-   "id": "89f4fff0c56d76b6",
-   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-   "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-   "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-14T17:01:55.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-14T23:31:41.647Z"
-  },
-  {
-   "id": "8c8f2f3fb2bf405b",
-   "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-   "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-   "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-14T16:52:05.000Z",
-   "categories": [
-    "ransomware",
-    "attack"
-   ],
-   "firstSeen": "2026-12-14T23:31:41.647Z"
-  },
-  {
-   "id": "aa7d7603f91cdbf4",
-   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-   "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency…",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-14T16:36:17.000Z",
-   "categories": [
-    "ransomware",
-    "attack"
-   ],
-   "firstSeen": "2026-12-14T23:31:41.647Z"
-  },
-  {
-   "id": "23ee196d7203101f",
-   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-   "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-   "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-14T15:37:39.000Z",
-   "categories": [
-    "vuln",
-    "malware",
-    "ai",
-    "attack"
    ],
    "firstSeen": "2026-12-14T23:31:41.647Z"
   }
