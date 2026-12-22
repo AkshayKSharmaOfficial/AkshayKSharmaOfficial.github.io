@@ -27,10 +27,8 @@ svg{width:22px;height:22px}.launch,.panel{position:fixed;left:max(1rem,env(safe-
 @keyframes blink{0%,45%,49%,79%,83%,100%{opacity:0;transform:scaleY(.1)}47%,81%{opacity:.88;transform:scaleY(1)}}
 @keyframes portrait-drift{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-4px) rotate(1deg)}}
 .launch-label{position:absolute;bottom:0;white-space:nowrap;background:var(--bar);color:var(--accent);border:1px solid var(--border);border-radius:99px;padding:2px 7px;font:600 11px/1.3 system-ui,sans-serif}
-.dock-controls{display:flex;justify-content:center;gap:4px;margin-top:4px}
-.dock-controls button{min-width:44px;min-height:28px;padding:3px 5px;background:var(--bar);color:var(--accent);border:1px solid var(--border);border-radius:8px;font-size:10px}
 .greeting{position:absolute;left:0;bottom:100%;width:max-content;max-width:126px;padding:4px 6px;border-radius:8px;background:var(--bar);color:var(--accent);border:1px solid var(--border);font-size:11px}
-.dock[aria-hidden=true]{visibility:hidden}.dock[data-compact]{width:76px}.dock[data-compact] .launch{width:76px;height:46px}.dock[data-compact] .portrait,.dock[data-compact] .greeting{display:none}.dock[data-compact] .launch-label{white-space:normal;bottom:auto}.dock[data-quiz] .dock-controls{display:none}.dock[data-still] :is(.portrait,.hand,.blink){animation-play-state:paused}
+.dock[aria-hidden=true]{visibility:hidden}.dock[data-compact]{width:76px}.dock[data-compact] .launch{width:76px;height:46px}.dock[data-compact] .portrait,.dock[data-compact] .greeting{display:none}.dock[data-compact] .launch-label{white-space:normal;bottom:auto}.dock[data-still] :is(.portrait,.hand,.blink){animation-play-state:paused}
 .panel{position:fixed;inset:auto;bottom:calc(4.5rem + env(safe-area-inset-bottom));left:max(1rem,env(safe-area-inset-left));margin:0;z-index:2147483646;width:min(440px,calc(100% - 2rem));height:min(680px,calc(100dvh - 5.5rem - env(safe-area-inset-bottom)));background:var(--bg);border:1px solid var(--border);border-radius:22px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 14px 52px #0005}.panel[hidden]{display:none}
 @media(prefers-reduced-motion:reduce){:is(.portrait,.hand,.blink){animation:none}}
 header{display:flex;align-items:center;gap:10px;padding:11px 12px;background:var(--bar);border-bottom:1px solid var(--border)}
@@ -47,7 +45,6 @@ details{margin:8px 12px 11px;color:var(--muted);font-size:11px;text-align:center
 <div class="dock" aria-label="CyberGuru AI virtual assistant">
 <div class="greeting" hidden>Hello! Ask CyberGuru AI.</div>
 <button class="launch" aria-label="Open CyberGuru AI" aria-expanded="false" aria-controls="cyberguru-panel"><span class="portrait" aria-hidden="true"><img class="body" src="${avatarAsset}" alt="" decoding="async"><img class="hand" src="${avatarAsset}" alt="" decoding="async"><span class="blink"></span></span><span class="launch-label">CyberGuru AI</span></button>
-<div class="dock-controls"><button class="pause" type="button" aria-pressed="false">Pause</button><button class="minimize" type="button" aria-pressed="false">Minimize</button></div>
 </div>
 <section class="panel" id="cyberguru-panel" popover="manual" hidden aria-label="CyberGuru AI chat">
 <header><span class="avatar">${robot}</span><span class="brand"><strong>CyberGuru AI</strong><small>Cyber Security Assistant</small></span><button type="button" class="clear" aria-label="New Chat" title="New Chat">${icon('<path d="M12 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M11 13l8-8m-1-3v4m-2-2h4"/>')}</button><button type="button" class="close" aria-label="Close chat">${icon('<path d="m6 6 12 12M18 6 6 18"/>')}</button></header>
@@ -70,10 +67,10 @@ details{margin:8px 12px 11px;color:var(--muted);font-size:11px;text-align:center
   if(menu)new MutationObserver(syncMenu).observe(menu,{attributes:true,attributeFilter:['aria-expanded']});
   syncMenu();
   let history=[], busy=false;
-  const dock=el('.dock'), pause=el('.pause'), minimize=el('.minimize'), greeting=el('.greeting');
+  const dock=el('.dock'), greeting=el('.greeting');
   const preference=matchMedia('(prefers-reduced-motion: reduce)');
   const quizRoot=document.querySelector('#quiz-app, #quiz-root, [data-quiz-id]');
-  let paused=false, minimized=false, inQuiz=false;
+  let inQuiz=false;
   let hovering=false, focused=false;
   function checkClearance() {
     const box=dock.getBoundingClientRect();
@@ -83,13 +80,12 @@ details{margin:8px 12px 11px;color:var(--muted);font-size:11px;text-align:center
   }
   function refreshDock() {
     if(!host.hidden)checkClearance();
-    const now=performance.now();
-    greeting.hidden=paused||minimized||inQuiz||preference.matches||!panel.hidden||!(now%22000>=4000&&now%22000<6700&&dock.getBoundingClientRect().top>120);
+    greeting.hidden=inQuiz||!panel.hidden;
   }
   function sync() {
-    const still=paused||minimized||inQuiz||preference.matches||!panel.hidden;
+    const still=inQuiz||preference.matches||!panel.hidden;
     dock.toggleAttribute('data-quiz',inQuiz);
-    dock.toggleAttribute('data-compact',minimized||inQuiz);
+    dock.toggleAttribute('data-compact',inQuiz);
     dock.toggleAttribute('data-still',still);
     dock.setAttribute('aria-hidden','false');
     refreshDock();
@@ -104,17 +100,9 @@ details{margin:8px 12px 11px;color:var(--muted);font-size:11px;text-align:center
   if(quizRoot)new MutationObserver(quizState).observe(quizRoot,{childList:true,subtree:true});
   quizState();
   dock.onpointerenter=()=>{hovering=true;dock.setAttribute('data-still','');};
-  dock.onpointerleave=()=>{hovering=false;if(!paused&&!minimized&&!inQuiz&&panel.hidden&&!preference.matches)dock.removeAttribute('data-still');};
+  dock.onpointerleave=()=>{hovering=false;if(!inQuiz&&panel.hidden&&!preference.matches)dock.removeAttribute('data-still');};
   dock.onfocusin=()=>{focused=true;};
   dock.onfocusout=event=>{focused=dock.contains(event.relatedTarget);};
-  pause.onclick=event=>{
-    paused=!paused;
-    pause.textContent=paused?'Resume':'Pause';
-    pause.setAttribute('aria-pressed',String(paused));
-    if(!paused&&event.detail>0) pause.blur();
-    sync();
-  };
-  minimize.onclick=()=>{minimized=!minimized;minimize.textContent=minimized?'Restore':'Minimize';minimize.setAttribute('aria-pressed',String(minimized));sync();};
   preference.addEventListener('change',sync);
   window.addEventListener('resize',sync,{passive:true});
   const toggle=open=>{
