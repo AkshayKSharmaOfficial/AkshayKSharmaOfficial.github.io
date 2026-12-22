@@ -15,7 +15,7 @@
 :host([data-theme=light]){--bg:#edf5fa;--bar:#fff;--muted:#415c70;--accent:#087069;--border:#a5bfcc}
 *{box-sizing:border-box}button,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.55}button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 svg{width:22px;height:22px}.launch,.panel{position:fixed;left:max(1rem,env(safe-area-inset-left));z-index:50}
-.dock{position:fixed;left:0;top:0;z-index:95;width:126px;transform:translate3d(12px,60vh,0);pointer-events:none}
+.dock{position:fixed;left:max(12px,env(safe-area-inset-left));bottom:max(12px,env(safe-area-inset-bottom));z-index:95;width:126px;pointer-events:none}
 .dock button{pointer-events:auto}
 .launch{position:relative;left:auto;bottom:auto;width:126px;height:125px;border:0;border-radius:18px;background:transparent;color:var(--accent);display:grid;place-items:center;padding:0;isolation:isolate}
 .portrait{position:absolute;inset:0 0 19px;width:100%;height:calc(100% - 19px);filter:drop-shadow(0 2px 5px #00172380);animation:portrait-drift 5s ease-in-out infinite}
@@ -73,43 +73,18 @@ details{margin:8px 12px 11px;color:var(--muted);font-size:11px;text-align:center
   const dock=el('.dock'), pause=el('.pause'), minimize=el('.minimize'), greeting=el('.greeting');
   const preference=matchMedia('(prefers-reduced-motion: reduce)');
   const quizRoot=document.querySelector('#quiz-app, #quiz-root, [data-quiz-id]');
-  let paused=false, minimized=false, inQuiz=false, route=[], travelled=0, lastFrame=0;
-  let hovering=false, focused=false, animation=0, position;
-  function layout() {
-    const header=document.querySelector('.site-header, .hd');
-    const top=Math.max(12,Math.min(innerHeight-170,header?.getBoundingClientRect().bottom??0)+10);
-    const left=12, right=Math.max(left,innerWidth-dock.offsetWidth-12);
-    const bottom=Math.max(top,innerHeight-dock.offsetHeight-12);
-    const rightBottom=Math.max(top,bottom-66);
-    route=[[left,bottom],[right,bottom],[right,rightBottom],[right,top],[left,top],[left,bottom]];
-  }
-  function place(x,y) {
-    position=[x,y];
-    dock.style.transform='translate3d('+Math.round(x)+'px,'+Math.round(y)+'px,0)';
+  let paused=false, minimized=false, inQuiz=false;
+  let hovering=false, focused=false;
+  function checkClearance() {
     const box=dock.getBoundingClientRect();
     const blocked=[...document.querySelectorAll('.theme-switch, .site-header, .hd, #aks-toast, dialog[open], main a[href], main button, main input, main select, main textarea, #quiz-root label')]
       .some(item=>{const r=item.getBoundingClientRect();return r.width>0 && r.height>0 && box.left<r.right && box.right>r.left && box.top<r.bottom && box.bottom>r.top;});
     if (!hovering && !focused && panel.hidden) dock.setAttribute('aria-hidden',String(blocked));
   }
-  function frame(now) {
-    if (lastFrame && now-lastFrame<30) {animation=requestAnimationFrame(frame);return;}
-    const elapsed=lastFrame?Math.min(now-lastFrame,100):0;
-    lastFrame=now;
-    if (!hovering && !focused && panel.hidden) {
-      travelled+=elapsed*0.075;
-      let distance=travelled;
-      const lengths=route.slice(1).map(([x,y],i)=>Math.hypot(x-route[i][0],y-route[i][1]));
-      const total=lengths.reduce((sum,value)=>sum+value,0);
-      distance%=total||1;
-      for(let i=0;i<lengths.length;i++) {
-        if(distance>=lengths[i]){distance-=lengths[i];continue;}
-        const ratio=distance/lengths[i];
-        place(route[i][0]+(route[i+1][0]-route[i][0])*ratio,route[i][1]+(route[i+1][1]-route[i][1])*ratio);
-        break;
-      }
-      greeting.hidden=!(now%22000>=4000&&now%22000<6700&&dock.getBoundingClientRect().top>120);
-    }
-    animation=requestAnimationFrame(frame);
+  function refreshDock() {
+    if(!host.hidden)checkClearance();
+    const now=performance.now();
+    greeting.hidden=paused||minimized||inQuiz||preference.matches||!panel.hidden||!(now%22000>=4000&&now%22000<6700&&dock.getBoundingClientRect().top>120);
   }
   function sync() {
     const still=paused||minimized||inQuiz||preference.matches||!panel.hidden;
@@ -117,16 +92,11 @@ details{margin:8px 12px 11px;color:var(--muted);font-size:11px;text-align:center
     dock.toggleAttribute('data-compact',minimized||inQuiz);
     dock.toggleAttribute('data-still',still);
     dock.setAttribute('aria-hidden','false');
-    layout();
-    cancelAnimationFrame(animation);
-    lastFrame=0;
-    const [left,bottom]=route[0];
-    const [right,top]=route[3];
-    if(minimized||inQuiz||!position) place(left,bottom);
-    else place(Math.max(left,Math.min(right,position[0])),Math.max(top,Math.min(bottom,position[1])));
-    if(still) greeting.hidden=true;
-    else animation=requestAnimationFrame(frame);
+    refreshDock();
   }
+  // Keep the launcher anchored in the lower-left corner, even while scrolling.
+  window.addEventListener('scroll',checkClearance,{passive:true});
+  setInterval(refreshDock,250);
   function quizState(){
     const next=Boolean(document.querySelector('.quiz-progress'));
     if(next!==inQuiz){inQuiz=next;sync();}
