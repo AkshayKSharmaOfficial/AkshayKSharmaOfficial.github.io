@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-23T15:58:29.281Z",
- "lastAttempt": "2026-12-23T15:58:29.281Z",
+ "lastSuccess": "2026-12-23T21:14:01.208Z",
+ "lastAttempt": "2026-12-23T21:14:01.208Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-23T15:58:29.281Z",
-   "lastSuccess": "2026-12-23T15:58:29.281Z",
+   "checkedAt": "2026-12-23T21:14:01.208Z",
+   "lastSuccess": "2026-12-23T21:14:01.208Z",
    "etag": null,
-   "lastModified": "Wed, 23 Dec 2026 15:43:33 GMT"
+   "lastModified": "Wed, 23 Dec 2026 20:39:15 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-23T15:58:29.281Z",
-   "lastSuccess": "2026-12-23T15:58:29.281Z",
-   "etag": "9af645757e3d6dd431b673d4cfa34321",
-   "lastModified": "Wed, 23 Dec 2026 15:54:44 GMT"
+   "checkedAt": "2026-12-23T21:14:01.208Z",
+   "lastSuccess": "2026-12-23T21:14:01.208Z",
+   "etag": "431de4343819acd0afac148a314150d9",
+   "lastModified": "Wed, 23 Dec 2026 21:06:30 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-23T15:58:29.281Z",
-   "lastSuccess": "2026-12-23T15:58:29.281Z",
+   "checkedAt": "2026-12-23T21:14:01.208Z",
+   "lastSuccess": "2026-12-23T21:14:01.208Z",
    "etag": null,
    "lastModified": "Wed, 23 Dec 2026 08:20:21 GMT"
   },
@@ -43,11 +43,11 @@
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-23T15:58:29.281Z",
-   "lastSuccess": "2026-12-23T15:58:29.281Z",
+   "checkedAt": "2026-12-23T21:14:01.208Z",
+   "lastSuccess": "2026-12-23T21:14:01.208Z",
    "etag": "\"5dfc0466ecbabe60fce891a7267302c2\"",
    "lastModified": "Wed, 23 Dec 2026 13:49:57 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-23T15:58:29.281Z",
-   "lastSuccess": "2026-12-23T15:58:29.281Z",
+   "checkedAt": "2026-12-23T21:14:01.208Z",
+   "lastSuccess": "2026-12-23T21:14:01.208Z",
    "etag": null,
-   "lastModified": "Wed, 23 Dec 2026 15:58:29 GMT"
+   "lastModified": "Wed, 23 Dec 2026 21:14:01 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,159 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-23T15:58:29.281Z",
+   "checkedAt": "2026-12-23T21:14:01.208Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "315574c7dfa427bf",
+   "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+   "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+   "summary": "",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": null,
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-23T21:14:01.208Z"
+  },
+  {
+   "id": "d0179b6e5a6e996b",
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-23T20:56:29.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-23T21:14:01.208Z"
+  },
+  {
+   "id": "12e61f0f30cebb0b",
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-23T20:19:22.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-23T21:14:01.208Z"
+  },
+  {
+   "id": "e801e68a4b8e19ba",
+   "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+   "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-23T20:00:16.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-23T21:14:01.208Z"
+  },
+  {
+   "id": "97dd3880847afd9a",
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-23T19:36:16.000Z",
+   "categories": [
+    "vuln",
+    "ai"
+   ],
+   "firstSeen": "2026-12-23T21:14:01.208Z"
+  },
+  {
+   "id": "8981b27ed3c6419f",
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-23T18:33:14.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-23T21:14:01.208Z"
+  },
+  {
+   "id": "6eb5faf6dfc2a925",
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-23T17:40:49.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-23T21:14:01.208Z"
+  },
+  {
+   "id": "59782531be7bd376",
+   "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+   "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+   "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-23T17:05:31.000Z",
+   "categories": [
+    "malware",
+    "phishing",
+    "attack"
+   ],
+   "firstSeen": "2026-12-23T21:14:01.208Z"
+  },
+  {
+   "id": "b3c8df720cee7c15",
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-23T16:50:51.000Z",
+   "categories": [
+    "malware"
+   ],
+   "firstSeen": "2026-12-23T21:14:01.208Z"
+  },
+  {
+   "id": "a4d4fba3af4d839c",
+   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-23T16:09:00.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-23T21:14:01.208Z"
+  },
   {
    "id": "4664bbacdfcd35bb",
    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
@@ -2856,145 +3002,6 @@
    "categories": [
     "vuln"
    ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "1e91124ce021f8e3",
-   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-   "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-   "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-16T13:01:09.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "71def0c4b744e791",
-   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-   "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-   "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-16T13:00:23.000Z",
-   "categories": [
-    "ai"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "25fccf9df3fabbff",
-   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-   "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-16T12:54:08.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "521b4c6954212375",
-   "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-   "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-   "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-16T12:30:20.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "1d7447936065563e",
-   "title": "Rebuild the planet",
-   "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
-   "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-16T11:46:04.000Z",
-   "categories": [],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "b86bcf9eb9a53dd7",
-   "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-   "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-   "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-16T11:31:30.000Z",
-   "categories": [
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "060ccb7239dabcea",
-   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-   "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-16T11:24:34.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "94f29bd1d92c7a9b",
-   "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-   "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-   "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-16T11:18:31.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "856a29f03da8e136",
-   "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
-   "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
-   "summary": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-16T11:08:31.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "61ca942b085302aa",
-   "title": "Microsoft fixes Windows Hello issues caused by December updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-   "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-16T10:54:04.000Z",
-   "categories": [],
    "firstSeen": "2026-12-16T18:57:29.515Z"
   }
  ]
