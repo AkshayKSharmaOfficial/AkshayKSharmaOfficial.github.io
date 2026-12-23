@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-23T01:47:05.029Z",
- "lastAttempt": "2026-12-23T01:47:05.029Z",
+ "lastSuccess": "2026-12-23T08:30:21.202Z",
+ "lastAttempt": "2026-12-23T08:30:21.202Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-23T01:47:05.029Z",
-   "lastSuccess": "2026-12-23T01:47:05.029Z",
+   "checkedAt": "2026-12-23T08:30:21.202Z",
+   "lastSuccess": "2026-12-23T08:30:21.202Z",
    "etag": null,
-   "lastModified": "Wed, 23 Dec 2026 01:17:25 GMT"
+   "lastModified": "Wed, 23 Dec 2026 08:23:50 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-23T01:47:05.029Z",
-   "lastSuccess": "2026-12-23T01:47:05.029Z",
-   "etag": "56396d2930953f8a49f06ff2ac142200",
-   "lastModified": "Wed, 23 Dec 2026 01:42:00 GMT"
+   "checkedAt": "2026-12-23T08:30:21.202Z",
+   "lastSuccess": "2026-12-23T08:30:21.202Z",
+   "etag": "244c8abf8ff8fb6f862023fbd044bb47",
+   "lastModified": "Wed, 23 Dec 2026 08:22:10 GMT"
   },
   {
    "id": "krebs",
@@ -34,22 +34,22 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-23T01:47:05.029Z",
-   "lastSuccess": "2026-12-23T01:47:05.029Z",
+   "checkedAt": "2026-12-23T08:30:21.202Z",
+   "lastSuccess": "2026-12-23T08:30:21.202Z",
    "etag": null,
-   "lastModified": "Wed, 23 Dec 2026 01:42:45 GMT"
+   "lastModified": "Wed, 23 Dec 2026 08:20:21 GMT"
   },
   {
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-23T01:47:05.029Z",
-   "lastSuccess": "2026-12-23T01:47:05.029Z",
-   "etag": "\"c594a1db323c28479628cadddbd82b76\"",
-   "lastModified": "Tue, 22 Dec 2026 16:33:55 GMT"
+   "checkedAt": "2026-12-23T08:30:21.202Z",
+   "lastSuccess": "2026-12-23T08:30:21.202Z",
+   "etag": "\"071204d670bf4683ad9587c8bb8821b3\"",
+   "lastModified": "Wed, 23 Dec 2026 06:47:26 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-23T01:47:05.029Z",
-   "lastSuccess": "2026-12-23T01:47:05.029Z",
+   "checkedAt": "2026-12-23T08:30:21.202Z",
+   "lastSuccess": "2026-12-23T08:30:21.202Z",
    "etag": null,
-   "lastModified": "Wed, 23 Dec 2026 01:47:05 GMT"
+   "lastModified": "Wed, 23 Dec 2026 08:30:21 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,55 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-23T01:47:05.029Z",
+   "checkedAt": "2026-12-23T08:30:21.202Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "c64642f5acc640f9",
+   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+   "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-23T08:21:46.000Z",
+   "categories": [],
+   "firstSeen": "2026-12-23T08:30:21.202Z"
+  },
+  {
+   "id": "6ecc14606646cf05",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-23T08:06:55.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-23T08:30:21.202Z"
+  },
+  {
+   "id": "02e0e631ba72ada8",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+   "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-23T06:47:22.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-23T08:30:21.202Z"
+  },
   {
    "id": "80ad93cdf0722ac0",
    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
@@ -230,7 +272,7 @@
    "id": "cff8b466aade372b",
    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
    "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI…",
+   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version…",
    "source": "The Hacker News",
    "sourceId": "thn",
    "kind": "media",
@@ -2960,48 +3002,6 @@
    "categories": [
     "vuln",
     "malware",
-    "attack"
-   ],
-   "firstSeen": "2026-12-16T08:04:16.532Z"
-  },
-  {
-   "id": "c18872d21a96649f",
-   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-   "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-   "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-15T17:26:33.000Z",
-   "categories": [
-    "phishing",
-    "ai"
-   ],
-   "firstSeen": "2026-12-16T08:04:16.532Z"
-  },
-  {
-   "id": "e92f9c16d04e585c",
-   "title": "Aurascape Raises $55 Million in Series B Funding",
-   "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
-   "summary": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-15T16:32:56.000Z",
-   "categories": [],
-   "firstSeen": "2026-12-15T17:03:58.809Z"
-  },
-  {
-   "id": "4697d64897f313be",
-   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-   "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-15T16:22:43.000Z",
-   "categories": [
-    "breach",
     "attack"
    ],
    "firstSeen": "2026-12-16T08:04:16.532Z"
