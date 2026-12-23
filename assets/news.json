@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-22T21:31:08.899Z",
- "lastAttempt": "2026-12-22T21:31:08.899Z",
+ "lastSuccess": "2026-12-23T01:47:05.029Z",
+ "lastAttempt": "2026-12-23T01:47:05.029Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-22T21:31:08.899Z",
-   "lastSuccess": "2026-12-22T21:31:08.899Z",
+   "checkedAt": "2026-12-23T01:47:05.029Z",
+   "lastSuccess": "2026-12-23T01:47:05.029Z",
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 19:55:10 GMT"
+   "lastModified": "Wed, 23 Dec 2026 01:17:25 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-22T21:31:08.899Z",
-   "lastSuccess": "2026-12-22T21:31:08.899Z",
-   "etag": "ea7e0c176c62fa3a7cec4d5fbfd617f3",
-   "lastModified": "Tue, 22 Dec 2026 21:25:13 GMT"
+   "checkedAt": "2026-12-23T01:47:05.029Z",
+   "lastSuccess": "2026-12-23T01:47:05.029Z",
+   "etag": "56396d2930953f8a49f06ff2ac142200",
+   "lastModified": "Wed, 23 Dec 2026 01:42:00 GMT"
   },
   {
    "id": "krebs",
@@ -34,20 +34,20 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-22T21:31:08.899Z",
-   "lastSuccess": "2026-12-22T21:31:08.899Z",
+   "checkedAt": "2026-12-23T01:47:05.029Z",
+   "lastSuccess": "2026-12-23T01:47:05.029Z",
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 21:27:04 GMT"
+   "lastModified": "Wed, 23 Dec 2026 01:42:45 GMT"
   },
   {
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-22T21:31:08.899Z",
-   "lastSuccess": "2026-12-22T21:31:08.899Z",
+   "checkedAt": "2026-12-23T01:47:05.029Z",
+   "lastSuccess": "2026-12-23T01:47:05.029Z",
    "etag": "\"c594a1db323c28479628cadddbd82b76\"",
    "lastModified": "Tue, 22 Dec 2026 16:33:55 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-22T21:31:08.899Z",
-   "lastSuccess": "2026-12-22T21:31:08.899Z",
+   "checkedAt": "2026-12-23T01:47:05.029Z",
+   "lastSuccess": "2026-12-23T01:47:05.029Z",
    "etag": null,
-   "lastModified": "Tue, 22 Dec 2026 21:31:09 GMT"
+   "lastModified": "Wed, 23 Dec 2026 01:47:05 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,42 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-22T21:31:08.899Z",
+   "checkedAt": "2026-12-23T01:47:05.029Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "80ad93cdf0722ac0",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-22T22:32:06.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-23T01:47:05.029Z"
+  },
+  {
+   "id": "8b5d03bc644a6828",
+   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+   "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-22T22:27:55.000Z",
+   "categories": [
+    "ransomware",
+    "attack"
+   ],
+   "firstSeen": "2026-12-23T01:47:05.029Z"
+  },
   {
    "id": "761892bf09f56fc2",
    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -2975,33 +3004,6 @@
     "breach",
     "attack"
    ],
-   "firstSeen": "2026-12-16T08:04:16.532Z"
-  },
-  {
-   "id": "e4e18af39e09aae6",
-   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-   "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-15T16:18:25.000Z",
-   "categories": [
-    "phishing",
-    "attack"
-   ],
-   "firstSeen": "2026-12-16T08:04:16.532Z"
-  },
-  {
-   "id": "53894a3d6465ef29",
-   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-   "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-   "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-15T16:10:25.000Z",
-   "categories": [],
    "firstSeen": "2026-12-16T08:04:16.532Z"
   }
  ]
