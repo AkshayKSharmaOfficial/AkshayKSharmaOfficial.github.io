@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-24T15:30:49.070Z",
- "lastAttempt": "2026-12-24T15:30:49.070Z",
+ "lastSuccess": "2026-12-24T20:52:49.506Z",
+ "lastAttempt": "2026-12-24T20:52:49.506Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-24T15:30:49.070Z",
-   "lastSuccess": "2026-12-24T15:30:49.070Z",
+   "checkedAt": "2026-12-24T20:52:49.506Z",
+   "lastSuccess": "2026-12-24T20:52:49.506Z",
    "etag": null,
-   "lastModified": "Thu, 24 Dec 2026 15:06:03 GMT"
+   "lastModified": "Thu, 24 Dec 2026 20:33:53 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-24T15:30:49.070Z",
-   "lastSuccess": "2026-12-24T15:30:49.070Z",
-   "etag": "9ac7b810090d319884c416ee59d722b0",
-   "lastModified": "Thu, 24 Dec 2026 15:30:48 GMT"
+   "checkedAt": "2026-12-24T20:52:49.506Z",
+   "lastSuccess": "2026-12-24T20:52:49.506Z",
+   "etag": "be08e8f115d8dc398b933967a2e4114c",
+   "lastModified": "Thu, 24 Dec 2026 20:45:47 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-24T15:30:49.070Z",
-   "lastSuccess": "2026-12-24T15:30:49.070Z",
+   "checkedAt": "2026-12-24T20:52:49.506Z",
+   "lastSuccess": "2026-12-24T20:52:49.506Z",
    "etag": null,
    "lastModified": "Thu, 24 Dec 2026 01:25:40 GMT"
   },
@@ -43,11 +43,11 @@
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-24T15:30:49.070Z",
-   "lastSuccess": "2026-12-24T15:30:49.070Z",
+   "checkedAt": "2026-12-24T20:52:49.506Z",
+   "lastSuccess": "2026-12-24T20:52:49.506Z",
    "etag": "\"bb5a18efc7b1525147ec1c8c072f305a\"",
    "lastModified": "Thu, 24 Dec 2026 12:34:25 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-24T15:30:49.070Z",
-   "lastSuccess": "2026-12-24T15:30:49.070Z",
+   "checkedAt": "2026-12-24T20:52:49.506Z",
+   "lastSuccess": "2026-12-24T20:52:49.506Z",
    "etag": null,
-   "lastModified": "Thu, 24 Dec 2026 15:30:49 GMT"
+   "lastModified": "Thu, 24 Dec 2026 20:52:49 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,45 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-24T15:30:49.070Z",
+   "checkedAt": "2026-12-24T20:52:49.506Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "4a4196c09968c552",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-24T20:35:45.000Z",
+   "categories": [
+    "breach",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-24T20:52:49.506Z"
+  },
+  {
+   "id": "d99f24c7d7d13030",
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-24T16:02:30.000Z",
+   "categories": [
+    "vuln",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-24T20:52:49.506Z"
+  },
   {
    "id": "8747ceb0ec58a6b9",
    "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -333,7 +365,7 @@
   },
   {
    "id": "9a834a4be6e34e05",
-   "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+   "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
    "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
    "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
    "source": "Dark Reading",
@@ -416,6 +448,21 @@
     "ai"
    ],
    "firstSeen": "2026-12-23T21:14:01.208Z"
+  },
+  {
+   "id": "e0a038a24d8d3b18",
+   "title": "Healthcare Gets New AI-Focused Playbooks",
+   "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+   "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-23T18:49:38.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-24T20:52:49.506Z"
   },
   {
    "id": "8981b27ed3c6419f",
@@ -2959,55 +3006,6 @@
     "attack"
    ],
    "firstSeen": "2026-12-17T06:57:17.812Z"
-  },
-  {
-   "id": "7533f39b8a881474",
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-17T01:34:34.000Z",
-   "categories": [
-    "breach",
-    "vuln",
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T06:57:17.812Z"
-  },
-  {
-   "id": "8a7436b4b0332f40",
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-16T22:32:21.000Z",
-   "categories": [
-    "breach",
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T00:51:25.877Z"
-  },
-  {
-   "id": "f427f561bafe3bfc",
-   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-   "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-   "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-16T22:23:17.000Z",
-   "categories": [
-    "vuln",
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T00:51:25.877Z"
   }
  ]
 }
