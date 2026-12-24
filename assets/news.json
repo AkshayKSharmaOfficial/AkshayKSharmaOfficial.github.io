@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-24T07:54:26.582Z",
- "lastAttempt": "2026-12-24T07:54:26.582Z",
+ "lastSuccess": "2026-12-24T15:30:49.070Z",
+ "lastAttempt": "2026-12-24T15:30:49.070Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-24T07:54:26.582Z",
-   "lastSuccess": "2026-12-24T07:54:26.582Z",
+   "checkedAt": "2026-12-24T15:30:49.070Z",
+   "lastSuccess": "2026-12-24T15:30:49.070Z",
    "etag": null,
-   "lastModified": "Thu, 24 Dec 2026 07:53:02 GMT"
+   "lastModified": "Thu, 24 Dec 2026 15:06:03 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-24T07:54:26.582Z",
-   "lastSuccess": "2026-12-24T07:54:26.582Z",
-   "etag": "9415d8b1b648fd0a51a31deccf6d9cae",
-   "lastModified": "Thu, 24 Dec 2026 07:51:56 GMT"
+   "checkedAt": "2026-12-24T15:30:49.070Z",
+   "lastSuccess": "2026-12-24T15:30:49.070Z",
+   "etag": "9ac7b810090d319884c416ee59d722b0",
+   "lastModified": "Thu, 24 Dec 2026 15:30:48 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-24T07:54:26.582Z",
-   "lastSuccess": "2026-12-24T07:54:26.582Z",
+   "checkedAt": "2026-12-24T15:30:49.070Z",
+   "lastSuccess": "2026-12-24T15:30:49.070Z",
    "etag": null,
    "lastModified": "Thu, 24 Dec 2026 01:25:40 GMT"
   },
@@ -46,10 +46,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-24T07:54:26.582Z",
-   "lastSuccess": "2026-12-24T07:54:26.582Z",
-   "etag": "\"e748dd3f224bb88e49f06970694f4448\"",
-   "lastModified": "Thu, 24 Dec 2026 06:33:01 GMT"
+   "checkedAt": "2026-12-24T15:30:49.070Z",
+   "lastSuccess": "2026-12-24T15:30:49.070Z",
+   "etag": "\"bb5a18efc7b1525147ec1c8c072f305a\"",
+   "lastModified": "Thu, 24 Dec 2026 12:34:25 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-24T07:54:26.582Z",
-   "lastSuccess": "2026-12-24T07:54:26.582Z",
+   "checkedAt": "2026-12-24T15:30:49.070Z",
+   "lastSuccess": "2026-12-24T15:30:49.070Z",
    "etag": null,
-   "lastModified": "Thu, 24 Dec 2026 07:54:27 GMT"
+   "lastModified": "Thu, 24 Dec 2026 15:30:49 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,222 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-24T07:54:26.582Z",
+   "checkedAt": "2026-12-24T15:30:49.070Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "8747ceb0ec58a6b9",
+   "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+   "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+   "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-24T14:30:00.000Z",
+   "categories": [],
+   "firstSeen": "2026-12-24T15:30:49.070Z"
+  },
+  {
+   "id": "355e25057fd518ae",
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-24T14:09:37.000Z",
+   "categories": [
+    "malware",
+    "attack"
+   ],
+   "firstSeen": "2026-12-24T15:30:49.070Z"
+  },
+  {
+   "id": "08ed2dd594a42345",
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-24T14:06:20.000Z",
+   "categories": [
+    "malware",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-24T15:30:49.070Z"
+  },
+  {
+   "id": "0c8365edb6137202",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-24T14:00:43.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-24T15:30:49.070Z"
+  },
+  {
+   "id": "68c67e5d10e94765",
+   "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+   "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+   "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-24T14:00:33.000Z",
+   "categories": [
+    "breach",
+    "vuln",
+    "ai"
+   ],
+   "firstSeen": "2026-12-24T15:30:49.070Z"
+  },
+  {
+   "id": "51c0201efa1f95e1",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-24T13:02:50.000Z",
+   "categories": [
+    "vuln",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-24T15:30:49.070Z"
+  },
+  {
+   "id": "ee79d9c6bfcacdea",
+   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-24T12:34:14.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-24T15:30:49.070Z"
+  },
+  {
+   "id": "b0de22d86ab4904c",
+   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-24T12:25:47.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-24T15:30:49.070Z"
+  },
+  {
+   "id": "287c03578d6af17d",
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-24T12:19:04.000Z",
+   "categories": [
+    "breach",
+    "vuln"
+   ],
+   "firstSeen": "2026-12-24T15:30:49.070Z"
+  },
+  {
+   "id": "319c51198c97ee89",
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-24T10:50:25.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-24T15:30:49.070Z"
+  },
+  {
+   "id": "767179983f76f904",
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-24T09:49:51.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-24T15:30:49.070Z"
+  },
+  {
+   "id": "512773064f913250",
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-24T09:24:19.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-24T15:30:49.070Z"
+  },
+  {
+   "id": "ce0a01345b9eb5a2",
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-24T09:24:16.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-24T15:30:49.070Z"
+  },
+  {
+   "id": "0434b1256df5317d",
+   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+   "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+   "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-24T08:59:53.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-24T15:30:49.070Z"
+  },
   {
    "id": "1d81e82624abee63",
    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
@@ -121,6 +330,20 @@
     "attack"
    ],
    "firstSeen": "2026-12-24T07:54:26.582Z"
+  },
+  {
+   "id": "9a834a4be6e34e05",
+   "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+   "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+   "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-23T22:51:14.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-24T15:30:49.070Z"
   },
   {
    "id": "315574c7dfa427bf",
@@ -2785,225 +3008,6 @@
     "attack"
    ],
    "firstSeen": "2026-12-17T00:51:25.877Z"
-  },
-  {
-   "id": "9d38f7fa9db33fc1",
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-16T21:37:40.000Z",
-   "categories": [
-    "breach",
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T00:51:25.877Z"
-  },
-  {
-   "id": "bdc662fea27fcc7c",
-   "title": "Resy dining reservation service taken offline after security incident",
-   "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-16T20:46:03.000Z",
-   "categories": [],
-   "firstSeen": "2026-12-17T00:51:25.877Z"
-  },
-  {
-   "id": "75310b3f0b46fb49",
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-16T20:42:34.000Z",
-   "categories": [
-    "vuln",
-    "malware",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T00:51:25.877Z"
-  },
-  {
-   "id": "4c925016b7281994",
-   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-   "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-16T20:38:20.000Z",
-   "categories": [
-    "malware"
-   ],
-   "firstSeen": "2026-12-17T00:51:25.877Z"
-  },
-  {
-   "id": "9899deee36c60c27",
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-16T19:26:51.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-12-17T00:51:25.877Z"
-  },
-  {
-   "id": "7fa06cc116369ea4",
-   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-   "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-16T19:04:36.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T00:51:25.877Z"
-  },
-  {
-   "id": "18a8f2f67d7b8ddc",
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-16T18:49:03.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T00:51:25.877Z"
-  },
-  {
-   "id": "3b76751c7775fdb5",
-   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-   "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-16T18:15:05.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "a55e01e3a2a41ea8",
-   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-16T17:00:55.000Z",
-   "categories": [
-    "malware"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "af2ba41796a23379",
-   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-16T16:56:17.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "6e6e5cd915e25fac",
-   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-   "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-   "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-16T16:46:07.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "2687b9e26d8496ae",
-   "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-   "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-16T15:48:55.000Z",
-   "categories": [
-    "phishing",
-    "attack"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "edeee639b5d5eb9a",
-   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-16T15:28:51.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "2d18873c0a8c1d40",
-   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-   "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-   "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-16T15:16:11.000Z",
-   "categories": [
-    "malware",
-    "attack"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "2a048dc006d2edb7",
-   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-   "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-   "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize…",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-16T15:00:10.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
   }
  ]
 }
