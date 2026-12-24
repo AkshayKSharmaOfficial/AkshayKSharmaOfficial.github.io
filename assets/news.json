@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-24T01:33:25.609Z",
- "lastAttempt": "2026-12-24T01:33:25.609Z",
+ "lastSuccess": "2026-12-24T07:54:26.582Z",
+ "lastAttempt": "2026-12-24T07:54:26.582Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-24T01:33:25.609Z",
-   "lastSuccess": "2026-12-24T01:33:25.609Z",
+   "checkedAt": "2026-12-24T07:54:26.582Z",
+   "lastSuccess": "2026-12-24T07:54:26.582Z",
    "etag": null,
-   "lastModified": "Thu, 24 Dec 2026 01:15:47 GMT"
+   "lastModified": "Thu, 24 Dec 2026 07:53:02 GMT"
   },
   {
    "id": "bleeping",
@@ -22,20 +22,20 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-24T01:33:25.609Z",
-   "lastSuccess": "2026-12-24T01:33:25.609Z",
-   "etag": "07330392e8b5fd3f1eee49a3c7aa1a55",
-   "lastModified": "Thu, 24 Dec 2026 01:26:36 GMT"
+   "checkedAt": "2026-12-24T07:54:26.582Z",
+   "lastSuccess": "2026-12-24T07:54:26.582Z",
+   "etag": "9415d8b1b648fd0a51a31deccf6d9cae",
+   "lastModified": "Thu, 24 Dec 2026 07:51:56 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-24T01:33:25.609Z",
-   "lastSuccess": "2026-12-24T01:33:25.609Z",
+   "checkedAt": "2026-12-24T07:54:26.582Z",
+   "lastSuccess": "2026-12-24T07:54:26.582Z",
    "etag": null,
    "lastModified": "Thu, 24 Dec 2026 01:25:40 GMT"
   },
@@ -43,13 +43,13 @@
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-24T01:33:25.609Z",
-   "lastSuccess": "2026-12-24T01:33:25.609Z",
-   "etag": "\"5dfc0466ecbabe60fce891a7267302c2\"",
-   "lastModified": "Wed, 23 Dec 2026 13:49:57 GMT"
+   "checkedAt": "2026-12-24T07:54:26.582Z",
+   "lastSuccess": "2026-12-24T07:54:26.582Z",
+   "etag": "\"e748dd3f224bb88e49f06970694f4448\"",
+   "lastModified": "Thu, 24 Dec 2026 06:33:01 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-24T01:33:25.609Z",
-   "lastSuccess": "2026-12-24T01:33:25.609Z",
+   "checkedAt": "2026-12-24T07:54:26.582Z",
+   "lastSuccess": "2026-12-24T07:54:26.582Z",
    "etag": null,
-   "lastModified": "Thu, 24 Dec 2026 01:33:26 GMT"
+   "lastModified": "Thu, 24 Dec 2026 07:54:27 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,58 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-24T01:33:25.609Z",
+   "checkedAt": "2026-12-24T07:54:26.582Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "1d81e82624abee63",
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-24T06:32:03.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-24T07:54:26.582Z"
+  },
+  {
+   "id": "f8eadf7c613b95e2",
+   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+   "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-24T06:29:15.000Z",
+   "categories": [
+    "vuln",
+    "ai"
+   ],
+   "firstSeen": "2026-12-24T07:54:26.582Z"
+  },
+  {
+   "id": "345cdcb168dd43d0",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-24T05:48:28.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-24T07:54:26.582Z"
+  },
   {
    "id": "315574c7dfa427bf",
    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -2955,50 +3000,6 @@
    "sourceId": "bleeping",
    "kind": "media",
    "published": "2026-12-16T15:00:10.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "7a4574c5ec762242",
-   "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-   "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-   "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-16T14:46:24.000Z",
-   "categories": [
-    "breach",
-    "ai"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "bd02c6eaa9496753",
-   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-   "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-   "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-16T14:22:28.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-16T18:57:29.515Z"
-  },
-  {
-   "id": "0c0f5c2679230aa8",
-   "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-   "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-   "summary": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-16T13:05:45.000Z",
    "categories": [
     "vuln"
    ],
