@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-25T15:14:00.322Z",
- "lastAttempt": "2026-12-25T15:14:00.322Z",
+ "lastSuccess": "2026-12-25T20:38:23.112Z",
+ "lastAttempt": "2026-12-25T20:38:23.112Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T15:14:00.322Z",
-   "lastSuccess": "2026-12-25T15:14:00.322Z",
+   "checkedAt": "2026-12-25T20:38:23.112Z",
+   "lastSuccess": "2026-12-25T20:38:23.112Z",
    "etag": null,
-   "lastModified": "Fri, 25 Dec 2026 14:32:21 GMT"
+   "lastModified": "Fri, 25 Dec 2026 20:12:18 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T15:14:00.322Z",
-   "lastSuccess": "2026-12-25T15:14:00.322Z",
-   "etag": "2465a0d12b0e27252a4b0a6756f3cf6d",
-   "lastModified": "Fri, 25 Dec 2026 15:05:00 GMT"
+   "checkedAt": "2026-12-25T20:38:23.112Z",
+   "lastSuccess": "2026-12-25T20:38:23.112Z",
+   "etag": "8cd82dfc59d1a3850c71315d0474a1bb",
+   "lastModified": "Fri, 25 Dec 2026 20:33:03 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T15:14:00.322Z",
-   "lastSuccess": "2026-12-25T15:14:00.322Z",
+   "checkedAt": "2026-12-25T20:38:23.112Z",
+   "lastSuccess": "2026-12-25T20:38:23.112Z",
    "etag": null,
    "lastModified": "Fri, 25 Dec 2026 07:29:14 GMT"
   },
@@ -43,11 +43,11 @@
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T15:14:00.322Z",
-   "lastSuccess": "2026-12-25T15:14:00.322Z",
+   "checkedAt": "2026-12-25T20:38:23.112Z",
+   "lastSuccess": "2026-12-25T20:38:23.112Z",
    "etag": "\"cccfbfa34587409718583ad4727f80d5\"",
    "lastModified": "Fri, 25 Dec 2026 12:33:51 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T15:14:00.322Z",
-   "lastSuccess": "2026-12-25T15:14:00.322Z",
+   "checkedAt": "2026-12-25T20:38:23.112Z",
+   "lastSuccess": "2026-12-25T20:38:23.112Z",
    "etag": null,
-   "lastModified": "Fri, 25 Dec 2026 15:14:01 GMT"
+   "lastModified": "Fri, 25 Dec 2026 20:38:23 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,71 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-25T15:14:00.322Z",
+   "checkedAt": "2026-12-25T20:38:23.112Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "b06e0d0936265cd6",
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-25T18:28:52.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-25T20:38:23.112Z"
+  },
+  {
+   "id": "29356c40f4d45a35",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-25T17:19:21.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-25T20:38:23.112Z"
+  },
+  {
+   "id": "6db379bbc81eb79d",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-25T15:53:47.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-25T20:38:23.112Z"
+  },
+  {
+   "id": "7232731c0b12217c",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-25T15:21:32.000Z",
+   "categories": [
+    "malware"
+   ],
+   "firstSeen": "2026-12-25T20:38:23.112Z"
+  },
   {
    "id": "471e5121d6b9290a",
    "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
@@ -2943,66 +3001,6 @@
    "published": "2026-12-17T10:54:33.000Z",
    "categories": [
     "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T14:08:36.386Z"
-  },
-  {
-   "id": "0c0661437f9b9579",
-   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-   "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-   "summary": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-17T10:37:49.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T14:08:36.386Z"
-  },
-  {
-   "id": "7afdb676bc278bc8",
-   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-   "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-   "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-17T10:00:00.000Z",
-   "categories": [
-    "vuln",
-    "malware",
-    "phishing"
-   ],
-   "firstSeen": "2026-12-17T14:08:36.386Z"
-  },
-  {
-   "id": "13ec58c57b993e67",
-   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-   "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-   "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-17T08:47:35.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-12-17T14:08:36.386Z"
-  },
-  {
-   "id": "ed76fc4433e88c58",
-   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-   "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-17T08:36:28.000Z",
-   "categories": [
-    "vuln",
     "attack"
    ],
    "firstSeen": "2026-12-17T14:08:36.386Z"
