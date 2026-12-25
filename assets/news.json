@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-25T01:08:42.449Z",
- "lastAttempt": "2026-12-25T01:08:42.449Z",
+ "lastSuccess": "2026-12-25T07:41:27.038Z",
+ "lastAttempt": "2026-12-25T07:41:27.038Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T01:08:42.449Z",
-   "lastSuccess": "2026-12-25T01:08:42.449Z",
+   "checkedAt": "2026-12-25T07:41:27.038Z",
+   "lastSuccess": "2026-12-25T07:41:27.038Z",
    "etag": null,
-   "lastModified": "Fri, 25 Dec 2026 00:41:06 GMT"
+   "lastModified": "Fri, 25 Dec 2026 07:04:51 GMT"
   },
   {
    "id": "bleeping",
@@ -22,22 +22,22 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T01:08:42.449Z",
-   "lastSuccess": "2026-12-25T01:08:42.449Z",
-   "etag": "9665b22451dba8c6b5fa5da52459f430",
-   "lastModified": "Fri, 25 Dec 2026 01:05:53 GMT"
+   "checkedAt": "2026-12-25T07:41:27.038Z",
+   "lastSuccess": "2026-12-25T07:41:27.038Z",
+   "etag": "8ce51793fcdd252feb8923b8d78e4401",
+   "lastModified": "Fri, 25 Dec 2026 07:36:04 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T01:08:42.449Z",
-   "lastSuccess": "2026-12-25T01:08:42.449Z",
+   "checkedAt": "2026-12-25T07:41:27.038Z",
+   "lastSuccess": "2026-12-25T07:41:27.038Z",
    "etag": null,
-   "lastModified": "Thu, 24 Dec 2026 01:25:40 GMT"
+   "lastModified": "Fri, 25 Dec 2026 07:29:14 GMT"
   },
   {
    "id": "securityweek",
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T01:08:42.449Z",
-   "lastSuccess": "2026-12-25T01:08:42.449Z",
+   "checkedAt": "2026-12-25T07:41:27.038Z",
+   "lastSuccess": "2026-12-25T07:41:27.038Z",
    "etag": "\"bb5a18efc7b1525147ec1c8c072f305a\"",
    "lastModified": "Thu, 24 Dec 2026 12:34:25 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T01:08:42.449Z",
-   "lastSuccess": "2026-12-25T01:08:42.449Z",
+   "checkedAt": "2026-12-25T07:41:27.038Z",
+   "lastSuccess": "2026-12-25T07:41:27.038Z",
    "etag": null,
-   "lastModified": "Fri, 25 Dec 2026 01:08:42 GMT"
+   "lastModified": "Fri, 25 Dec 2026 07:41:27 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,56 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-25T01:08:42.449Z",
+   "checkedAt": "2026-12-25T07:41:27.038Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "959925edd58a1037",
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-25T06:53:34.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-25T07:41:27.038Z"
+  },
+  {
+   "id": "7817774d5d0affaa",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-25T06:09:38.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-25T07:41:27.038Z"
+  },
+  {
+   "id": "b9ca2ca4fb5a1a14",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-25T05:46:28.000Z",
+   "categories": [
+    "malware"
+   ],
+   "firstSeen": "2026-12-25T07:41:27.038Z"
+  },
   {
    "id": "4a4196c09968c552",
    "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -2965,47 +3008,6 @@
     "attack"
    ],
    "firstSeen": "2026-12-17T14:08:36.386Z"
-  },
-  {
-   "id": "af6e7de02d1a1ffd",
-   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-   "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-17T06:00:00.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T06:57:17.812Z"
-  },
-  {
-   "id": "dc0bf76ed2a75530",
-   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-   "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-   "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-17T05:31:30.000Z",
-   "categories": [],
-   "firstSeen": "2026-12-17T06:57:17.812Z"
-  },
-  {
-   "id": "3f6148b68b3bf0a6",
-   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-17T05:16:22.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T06:57:17.812Z"
   }
  ]
 }
