@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-25T07:41:27.038Z",
- "lastAttempt": "2026-12-25T07:41:27.038Z",
+ "lastSuccess": "2026-12-25T15:14:00.322Z",
+ "lastAttempt": "2026-12-25T15:14:00.322Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T07:41:27.038Z",
-   "lastSuccess": "2026-12-25T07:41:27.038Z",
+   "checkedAt": "2026-12-25T15:14:00.322Z",
+   "lastSuccess": "2026-12-25T15:14:00.322Z",
    "etag": null,
-   "lastModified": "Fri, 25 Dec 2026 07:04:51 GMT"
+   "lastModified": "Fri, 25 Dec 2026 14:32:21 GMT"
   },
   {
    "id": "bleeping",
@@ -22,20 +22,20 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T07:41:27.038Z",
-   "lastSuccess": "2026-12-25T07:41:27.038Z",
-   "etag": "8ce51793fcdd252feb8923b8d78e4401",
-   "lastModified": "Fri, 25 Dec 2026 07:36:04 GMT"
+   "checkedAt": "2026-12-25T15:14:00.322Z",
+   "lastSuccess": "2026-12-25T15:14:00.322Z",
+   "etag": "2465a0d12b0e27252a4b0a6756f3cf6d",
+   "lastModified": "Fri, 25 Dec 2026 15:05:00 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T07:41:27.038Z",
-   "lastSuccess": "2026-12-25T07:41:27.038Z",
+   "checkedAt": "2026-12-25T15:14:00.322Z",
+   "lastSuccess": "2026-12-25T15:14:00.322Z",
    "etag": null,
    "lastModified": "Fri, 25 Dec 2026 07:29:14 GMT"
   },
@@ -43,13 +43,13 @@
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T07:41:27.038Z",
-   "lastSuccess": "2026-12-25T07:41:27.038Z",
-   "etag": "\"bb5a18efc7b1525147ec1c8c072f305a\"",
-   "lastModified": "Thu, 24 Dec 2026 12:34:25 GMT"
+   "checkedAt": "2026-12-25T15:14:00.322Z",
+   "lastSuccess": "2026-12-25T15:14:00.322Z",
+   "etag": "\"cccfbfa34587409718583ad4727f80d5\"",
+   "lastModified": "Fri, 25 Dec 2026 12:33:51 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T07:41:27.038Z",
-   "lastSuccess": "2026-12-25T07:41:27.038Z",
+   "checkedAt": "2026-12-25T15:14:00.322Z",
+   "lastSuccess": "2026-12-25T15:14:00.322Z",
    "etag": null,
-   "lastModified": "Fri, 25 Dec 2026 07:41:27 GMT"
+   "lastModified": "Fri, 25 Dec 2026 15:14:01 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,57 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-25T07:41:27.038Z",
+   "checkedAt": "2026-12-25T15:14:00.322Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "471e5121d6b9290a",
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared…",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-25T12:33:46.000Z",
+   "categories": [
+    "vuln",
+    "malware",
+    "attack"
+   ],
+   "firstSeen": "2026-12-25T15:14:00.322Z"
+  },
+  {
+   "id": "1a034c3c76a420e8",
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-25T10:01:01.000Z",
+   "categories": [
+    "malware"
+   ],
+   "firstSeen": "2026-12-25T15:14:00.322Z"
+  },
+  {
+   "id": "b53c2986a4bf29d6",
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-25T09:15:38.000Z",
+   "categories": [
+    "vuln"
+   ],
+   "firstSeen": "2026-12-25T15:14:00.322Z"
+  },
   {
    "id": "959925edd58a1037",
    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
@@ -2957,52 +3001,6 @@
    "sourceId": "thn",
    "kind": "media",
    "published": "2026-12-17T08:36:28.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T14:08:36.386Z"
-  },
-  {
-   "id": "a6e45c30f2901420",
-   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-   "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-17T08:30:11.000Z",
-   "categories": [
-    "phishing",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T14:08:36.386Z"
-  },
-  {
-   "id": "02cc7869213cb1c6",
-   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-   "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-17T08:01:26.000Z",
-   "categories": [
-    "breach",
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T14:08:36.386Z"
-  },
-  {
-   "id": "708f0d816b50c740",
-   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-   "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-17T07:14:15.000Z",
    "categories": [
     "vuln",
     "attack"
