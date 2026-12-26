@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-26T06:44:11.693Z",
- "lastAttempt": "2026-12-26T06:44:11.693Z",
+ "lastSuccess": "2026-12-26T13:47:45.991Z",
+ "lastAttempt": "2026-12-26T13:47:45.991Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-26T06:44:11.693Z",
-   "lastSuccess": "2026-12-26T06:44:11.693Z",
+   "checkedAt": "2026-12-26T13:47:45.991Z",
+   "lastSuccess": "2026-12-26T13:47:45.991Z",
    "etag": null,
-   "lastModified": "Sat, 26 Dec 2026 05:59:49 GMT"
+   "lastModified": "Sat, 26 Dec 2026 12:38:16 GMT"
   },
   {
    "id": "bleeping",
@@ -22,20 +22,20 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-26T06:44:11.693Z",
-   "lastSuccess": "2026-12-26T06:44:11.693Z",
-   "etag": "24db3e5c541d1e7fa1ef126b6f450b69",
-   "lastModified": "Sat, 26 Dec 2026 06:43:18 GMT"
+   "checkedAt": "2026-12-26T13:47:45.991Z",
+   "lastSuccess": "2026-12-26T13:47:45.991Z",
+   "etag": "14db6934f25fa360c013ab34e1b0bb4b",
+   "lastModified": "Sat, 26 Dec 2026 13:43:29 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-26T06:44:11.693Z",
-   "lastSuccess": "2026-12-26T06:44:11.693Z",
+   "checkedAt": "2026-12-26T13:47:45.991Z",
+   "lastSuccess": "2026-12-26T13:47:45.991Z",
    "etag": null,
    "lastModified": "Sat, 26 Dec 2026 06:33:05 GMT"
   },
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-26T06:44:11.693Z",
-   "lastSuccess": "2026-12-26T06:44:11.693Z",
+   "checkedAt": "2026-12-26T13:47:45.991Z",
+   "lastSuccess": "2026-12-26T13:47:45.991Z",
    "etag": "\"cccfbfa34587409718583ad4727f80d5\"",
    "lastModified": "Fri, 25 Dec 2026 12:33:51 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-26T06:44:11.693Z",
-   "lastSuccess": "2026-12-26T06:44:11.693Z",
+   "checkedAt": "2026-12-26T13:47:45.991Z",
+   "lastSuccess": "2026-12-26T13:47:45.991Z",
    "etag": null,
-   "lastModified": "Sat, 26 Dec 2026 06:44:12 GMT"
+   "lastModified": "Sat, 26 Dec 2026 13:47:46 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,42 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-26T06:44:11.693Z",
+   "checkedAt": "2026-12-26T13:47:45.991Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "e2f7fc1710f01712",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-26T08:47:44.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-26T13:47:45.991Z"
+  },
+  {
+   "id": "ae7e46dbea821d3f",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-26T06:46:11.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-26T13:47:45.991Z"
+  },
   {
    "id": "b1b86a7fbec937cb",
    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -2969,36 +2998,6 @@
    "sourceId": "securityweek",
    "kind": "media",
    "published": "2026-12-17T11:53:15.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T14:08:36.386Z"
-  },
-  {
-   "id": "5e7d7df14e097978",
-   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-   "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-   "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-17T11:30:39.000Z",
-   "categories": [
-    "breach",
-    "ai"
-   ],
-   "firstSeen": "2026-12-17T14:08:36.386Z"
-  },
-  {
-   "id": "724b70286e6b5bc3",
-   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-   "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-17T11:19:46.000Z",
    "categories": [
     "vuln",
     "attack"
