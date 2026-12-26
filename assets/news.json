@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-25T20:38:23.112Z",
- "lastAttempt": "2026-12-25T20:38:23.112Z",
+ "lastSuccess": "2026-12-26T00:37:39.317Z",
+ "lastAttempt": "2026-12-26T00:37:39.317Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T20:38:23.112Z",
-   "lastSuccess": "2026-12-25T20:38:23.112Z",
+   "checkedAt": "2026-12-26T00:37:39.317Z",
+   "lastSuccess": "2026-12-26T00:37:39.317Z",
    "etag": null,
-   "lastModified": "Fri, 25 Dec 2026 20:12:18 GMT"
+   "lastModified": "Fri, 25 Dec 2026 23:57:34 GMT"
   },
   {
    "id": "bleeping",
@@ -22,22 +22,22 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T20:38:23.112Z",
-   "lastSuccess": "2026-12-25T20:38:23.112Z",
-   "etag": "8cd82dfc59d1a3850c71315d0474a1bb",
-   "lastModified": "Fri, 25 Dec 2026 20:33:03 GMT"
+   "checkedAt": "2026-12-26T00:37:39.317Z",
+   "lastSuccess": "2026-12-26T00:37:39.317Z",
+   "etag": "86d9a01350f95db8ed35031dfdea298e",
+   "lastModified": "Sat, 26 Dec 2026 00:33:09 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T20:38:23.112Z",
-   "lastSuccess": "2026-12-25T20:38:23.112Z",
+   "checkedAt": "2026-12-26T00:37:39.317Z",
+   "lastSuccess": "2026-12-26T00:37:39.317Z",
    "etag": null,
-   "lastModified": "Fri, 25 Dec 2026 07:29:14 GMT"
+   "lastModified": "Sat, 26 Dec 2026 00:37:10 GMT"
   },
   {
    "id": "securityweek",
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T20:38:23.112Z",
-   "lastSuccess": "2026-12-25T20:38:23.112Z",
+   "checkedAt": "2026-12-26T00:37:39.317Z",
+   "lastSuccess": "2026-12-26T00:37:39.317Z",
    "etag": "\"cccfbfa34587409718583ad4727f80d5\"",
    "lastModified": "Fri, 25 Dec 2026 12:33:51 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-25T20:38:23.112Z",
-   "lastSuccess": "2026-12-25T20:38:23.112Z",
+   "checkedAt": "2026-12-26T00:37:39.317Z",
+   "lastSuccess": "2026-12-26T00:37:39.317Z",
    "etag": null,
-   "lastModified": "Fri, 25 Dec 2026 20:38:23 GMT"
+   "lastModified": "Sat, 26 Dec 2026 00:37:39 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,28 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-25T20:38:23.112Z",
+   "checkedAt": "2026-12-26T00:37:39.317Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "b1b86a7fbec937cb",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-25T22:10:54.000Z",
+   "categories": [
+    "phishing",
+    "attack"
+   ],
+   "firstSeen": "2026-12-26T00:37:39.317Z"
+  },
   {
    "id": "b06e0d0936265cd6",
    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -2986,21 +3001,6 @@
    "published": "2026-12-17T11:19:46.000Z",
    "categories": [
     "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T14:08:36.386Z"
-  },
-  {
-   "id": "e23ca59b9132fe2d",
-   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-   "summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-17T10:54:33.000Z",
-   "categories": [
-    "breach",
     "attack"
    ],
    "firstSeen": "2026-12-17T14:08:36.386Z"
