@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-26T13:47:45.991Z",
- "lastAttempt": "2026-12-26T13:47:45.991Z",
+ "lastSuccess": "2026-12-26T18:40:58.847Z",
+ "lastAttempt": "2026-12-26T18:40:58.847Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-26T13:47:45.991Z",
-   "lastSuccess": "2026-12-26T13:47:45.991Z",
+   "checkedAt": "2026-12-26T18:40:58.847Z",
+   "lastSuccess": "2026-12-26T18:40:58.847Z",
    "etag": null,
-   "lastModified": "Sat, 26 Dec 2026 12:38:16 GMT"
+   "lastModified": "Sat, 26 Dec 2026 18:00:08 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-26T13:47:45.991Z",
-   "lastSuccess": "2026-12-26T13:47:45.991Z",
-   "etag": "14db6934f25fa360c013ab34e1b0bb4b",
-   "lastModified": "Sat, 26 Dec 2026 13:43:29 GMT"
+   "checkedAt": "2026-12-26T18:40:58.847Z",
+   "lastSuccess": "2026-12-26T18:40:58.847Z",
+   "etag": "7f3c239a2ee4b519a3ce9403b50be5a1",
+   "lastModified": "Sat, 26 Dec 2026 18:39:09 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-26T13:47:45.991Z",
-   "lastSuccess": "2026-12-26T13:47:45.991Z",
+   "checkedAt": "2026-12-26T18:40:58.847Z",
+   "lastSuccess": "2026-12-26T18:40:58.847Z",
    "etag": null,
    "lastModified": "Sat, 26 Dec 2026 06:33:05 GMT"
   },
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-26T13:47:45.991Z",
-   "lastSuccess": "2026-12-26T13:47:45.991Z",
+   "checkedAt": "2026-12-26T18:40:58.847Z",
+   "lastSuccess": "2026-12-26T18:40:58.847Z",
    "etag": "\"cccfbfa34587409718583ad4727f80d5\"",
    "lastModified": "Fri, 25 Dec 2026 12:33:51 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-26T13:47:45.991Z",
-   "lastSuccess": "2026-12-26T13:47:45.991Z",
+   "checkedAt": "2026-12-26T18:40:58.847Z",
+   "lastSuccess": "2026-12-26T18:40:58.847Z",
    "etag": null,
-   "lastModified": "Sat, 26 Dec 2026 13:47:46 GMT"
+   "lastModified": "Sat, 26 Dec 2026 18:40:59 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,56 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-26T13:47:45.991Z",
+   "checkedAt": "2026-12-26T18:40:58.847Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "dd704162d8d25a65",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-26T16:49:38.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-26T18:40:58.847Z"
+  },
+  {
+   "id": "ea8530cbf9c9473f",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-26T15:32:34.000Z",
+   "categories": [
+    "vuln"
+   ],
+   "firstSeen": "2026-12-26T18:40:58.847Z"
+  },
+  {
+   "id": "8d209055c1c5b5fc",
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-26T14:31:40.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-26T18:40:58.847Z"
+  },
   {
    "id": "e2f7fc1710f01712",
    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -2957,49 +3000,6 @@
    "categories": [
     "vuln",
     "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T14:08:36.386Z"
-  },
-  {
-   "id": "9a574226735a8ddc",
-   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-   "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-   "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-17T12:34:51.000Z",
-   "categories": [
-    "breach",
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T14:08:36.386Z"
-  },
-  {
-   "id": "45285bd661254576",
-   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-   "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-17T12:21:42.000Z",
-   "categories": [],
-   "firstSeen": "2026-12-17T14:08:36.386Z"
-  },
-  {
-   "id": "5f931dd537c84c5d",
-   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-   "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-   "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-17T11:53:15.000Z",
-   "categories": [
-    "vuln",
     "attack"
    ],
    "firstSeen": "2026-12-17T14:08:36.386Z"
