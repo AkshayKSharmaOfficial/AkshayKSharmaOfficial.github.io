@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-27T15:35:43.253Z",
- "lastAttempt": "2026-12-27T15:35:43.253Z",
+ "lastSuccess": "2026-12-27T20:06:28.310Z",
+ "lastAttempt": "2026-12-27T20:06:28.310Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-27T15:35:43.253Z",
-   "lastSuccess": "2026-12-27T15:35:43.253Z",
+   "checkedAt": "2026-12-27T20:06:28.310Z",
+   "lastSuccess": "2026-12-27T20:06:28.310Z",
    "etag": null,
-   "lastModified": "Sun, 27 Dec 2026 15:01:19 GMT"
+   "lastModified": "Sun, 27 Dec 2026 19:51:52 GMT"
   },
   {
    "id": "bleeping",
@@ -22,22 +22,22 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-27T15:35:43.253Z",
-   "lastSuccess": "2026-12-27T15:35:43.253Z",
-   "etag": "188c92fb54a9e19c3c2001f461c77648",
-   "lastModified": "Sun, 27 Dec 2026 15:34:41 GMT"
+   "checkedAt": "2026-12-27T20:06:28.310Z",
+   "lastSuccess": "2026-12-27T20:06:28.310Z",
+   "etag": "1a0e862dbbee3c1dceb3d6695ac4d3f8",
+   "lastModified": "Sun, 27 Dec 2026 20:01:40 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-27T15:35:43.253Z",
-   "lastSuccess": "2026-12-27T15:35:43.253Z",
+   "checkedAt": "2026-12-27T20:06:28.310Z",
+   "lastSuccess": "2026-12-27T20:06:28.310Z",
    "etag": null,
-   "lastModified": "Sun, 27 Dec 2026 08:18:53 GMT"
+   "lastModified": "Sun, 27 Dec 2026 20:01:12 GMT"
   },
   {
    "id": "securityweek",
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-27T15:35:43.253Z",
-   "lastSuccess": "2026-12-27T15:35:43.253Z",
+   "checkedAt": "2026-12-27T20:06:28.310Z",
+   "lastSuccess": "2026-12-27T20:06:28.310Z",
    "etag": "\"cccfbfa34587409718583ad4727f80d5\"",
    "lastModified": "Fri, 25 Dec 2026 12:33:51 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-27T15:35:43.253Z",
-   "lastSuccess": "2026-12-27T15:35:43.253Z",
+   "checkedAt": "2026-12-27T20:06:28.310Z",
+   "lastSuccess": "2026-12-27T20:06:28.310Z",
    "etag": null,
-   "lastModified": "Sun, 27 Dec 2026 15:35:43 GMT"
+   "lastModified": "Sun, 27 Dec 2026 20:06:29 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,42 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-27T15:35:43.253Z",
+   "checkedAt": "2026-12-27T20:06:28.310Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "77701c97e932ccf6",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-27T16:40:59.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-27T20:06:28.310Z"
+  },
+  {
+   "id": "f478afc2d3a38b0c",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-27T15:37:46.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-27T20:06:28.310Z"
+  },
   {
    "id": "dd704162d8d25a65",
    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -2971,37 +3000,6 @@
    "kind": "media",
    "published": "2026-12-17T13:24:48.000Z",
    "categories": [],
-   "firstSeen": "2026-12-17T14:08:36.386Z"
-  },
-  {
-   "id": "e23978a4067d1265",
-   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-17T12:57:41.000Z",
-   "categories": [
-    "malware",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T14:08:36.386Z"
-  },
-  {
-   "id": "fba74147c8a8490f",
-   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-   "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-   "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-17T12:40:00.000Z",
-   "categories": [
-    "vuln",
-    "ai",
-    "attack"
-   ],
    "firstSeen": "2026-12-17T14:08:36.386Z"
   }
  ]
