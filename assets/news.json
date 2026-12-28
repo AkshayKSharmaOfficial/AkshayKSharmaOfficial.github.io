@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-28T05:56:26.088Z",
- "lastAttempt": "2026-12-28T05:56:26.088Z",
+ "lastSuccess": "2026-12-28T16:04:51.010Z",
+ "lastAttempt": "2026-12-28T16:04:51.010Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-28T05:56:26.088Z",
-   "lastSuccess": "2026-12-28T05:56:26.088Z",
+   "checkedAt": "2026-12-28T16:04:51.010Z",
+   "lastSuccess": "2026-12-28T16:04:51.010Z",
    "etag": null,
-   "lastModified": "Mon, 28 Dec 2026 05:03:58 GMT"
+   "lastModified": "Mon, 28 Dec 2026 14:03:40 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-28T05:56:26.088Z",
-   "lastSuccess": "2026-12-28T05:56:26.088Z",
-   "etag": "9219d74a556c6ef9c6b8278e241b0fdf",
-   "lastModified": "Mon, 28 Dec 2026 05:51:55 GMT"
+   "checkedAt": "2026-12-28T16:04:51.010Z",
+   "lastSuccess": "2026-12-28T16:04:51.010Z",
+   "etag": "93c38c9afcc7ac1b67f80f259f7a9474",
+   "lastModified": "Mon, 28 Dec 2026 15:59:10 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-28T05:56:26.088Z",
-   "lastSuccess": "2026-12-28T05:56:26.088Z",
+   "checkedAt": "2026-12-28T16:04:51.010Z",
+   "lastSuccess": "2026-12-28T16:04:51.010Z",
    "etag": null,
    "lastModified": "Sun, 27 Dec 2026 20:01:12 GMT"
   },
@@ -46,10 +46,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-28T05:56:26.088Z",
-   "lastSuccess": "2026-12-28T05:56:26.088Z",
-   "etag": "W/\"16717eebb88959044e5b464e66299cdd\"",
-   "lastModified": "Mon, 28 Dec 2026 05:41:21 GMT"
+   "checkedAt": "2026-12-28T16:04:51.010Z",
+   "lastSuccess": "2026-12-28T16:04:51.010Z",
+   "etag": "\"cada35d4fb5e29febe3984a31f41951f\"",
+   "lastModified": "Mon, 28 Dec 2026 12:17:39 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-28T05:56:26.088Z",
-   "lastSuccess": "2026-12-28T05:56:26.088Z",
+   "checkedAt": "2026-12-28T16:04:51.010Z",
+   "lastSuccess": "2026-12-28T16:04:51.010Z",
    "etag": null,
-   "lastModified": "Mon, 28 Dec 2026 05:56:26 GMT"
+   "lastModified": "Mon, 28 Dec 2026 16:04:51 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,170 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-28T05:56:26.088Z",
+   "checkedAt": "2026-12-28T16:04:51.010Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "3f6abbc5b364413f",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-28T15:45:22.000Z",
+   "categories": [
+    "breach",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-28T16:04:51.010Z"
+  },
+  {
+   "id": "9582152fbbfece64",
+   "title": "Anthropic removes Claude app system scanner after privacy backlash",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-28T15:23:54.000Z",
+   "categories": [
+    "breach",
+    "ai"
+   ],
+   "firstSeen": "2026-12-28T16:04:51.010Z"
+  },
+  {
+   "id": "0791b0e2b5bd5f80",
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-28T14:39:18.000Z",
+   "categories": [],
+   "firstSeen": "2026-12-28T16:04:51.010Z"
+  },
+  {
+   "id": "9fd0660c0887b457",
+   "title": "Microsoft Teams now lets admins block custom file extensions",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+   "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-28T13:28:56.000Z",
+   "categories": [],
+   "firstSeen": "2026-12-28T16:04:51.010Z"
+  },
+  {
+   "id": "da45d5d3ef0ea4ea",
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-28T12:23:41.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-28T16:04:51.010Z"
+  },
+  {
+   "id": "5ef8a39ae00853bd",
+   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+   "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-28T12:15:22.000Z",
+   "categories": [
+    "breach",
+    "ai"
+   ],
+   "firstSeen": "2026-12-28T16:04:51.010Z"
+  },
+  {
+   "id": "4cc5ee1940d3eb8b",
+   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+   "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+   "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-28T09:57:23.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-28T16:04:51.010Z"
+  },
+  {
+   "id": "249f3643d3be4c97",
+   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-28T09:04:53.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-28T16:04:51.010Z"
+  },
+  {
+   "id": "4f1bc1b0aff9f3f3",
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-28T07:50:08.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-28T16:04:51.010Z"
+  },
+  {
+   "id": "665c7c76fca5b447",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-28T07:27:09.000Z",
+   "categories": [
+    "vuln",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-28T16:04:51.010Z"
+  },
+  {
+   "id": "fe5e5d7699d51489",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-28T05:46:55.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-28T16:04:51.010Z"
+  },
   {
    "id": "05659b62cb5c4a19",
    "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
@@ -2841,169 +2998,6 @@
     "ai"
    ],
    "firstSeen": "2026-12-17T22:49:25.898Z"
-  },
-  {
-   "id": "19c040f443cfef5c",
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-17T20:19:23.000Z",
-   "categories": [
-    "breach"
-   ],
-   "firstSeen": "2026-12-17T22:49:25.898Z"
-  },
-  {
-   "id": "af1fcb95c075e132",
-   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-17T19:48:21.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T22:49:25.898Z"
-  },
-  {
-   "id": "0ab47a3abd5d18d1",
-   "title": "Redis suffers security breach exposing customer database backups",
-   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-17T19:24:00.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T22:49:25.898Z"
-  },
-  {
-   "id": "1a4b4bb3f56f203a",
-   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-17T18:55:47.000Z",
-   "categories": [
-    "vuln",
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T22:49:25.898Z"
-  },
-  {
-   "id": "86aca5093114eb81",
-   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-   "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-   "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-17T18:35:51.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-12-17T19:01:34.505Z"
-  },
-  {
-   "id": "c825c99b553b3291",
-   "title": "Germany sends Android device alerts to Keenadu malware victims",
-   "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-   "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-17T17:32:37.000Z",
-   "categories": [
-    "malware"
-   ],
-   "firstSeen": "2026-12-17T19:01:34.505Z"
-  },
-  {
-   "id": "0100b0bc7856582f",
-   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-17T16:38:25.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T19:01:34.505Z"
-  },
-  {
-   "id": "13e0572a1e8a7181",
-   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-17T15:29:51.000Z",
-   "categories": [
-    "breach",
-    "ai"
-   ],
-   "firstSeen": "2026-12-17T19:01:34.505Z"
-  },
-  {
-   "id": "149e7e5eb1cccd7a",
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of…",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-17T15:01:11.000Z",
-   "categories": [
-    "ransomware",
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T19:01:34.505Z"
-  },
-  {
-   "id": "c833047ec9875b47",
-   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-   "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-   "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-17T14:55:00.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-12-17T19:01:34.505Z"
-  },
-  {
-   "id": "63680ff5e096b169",
-   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-17T14:49:19.000Z",
-   "categories": [
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T19:01:34.505Z"
   }
  ]
 }
