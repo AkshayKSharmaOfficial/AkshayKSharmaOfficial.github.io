@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-27T23:57:10.043Z",
- "lastAttempt": "2026-12-27T23:57:10.043Z",
+ "lastSuccess": "2026-12-28T05:56:26.088Z",
+ "lastAttempt": "2026-12-28T05:56:26.088Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-27T23:57:10.043Z",
-   "lastSuccess": "2026-12-27T23:57:10.043Z",
+   "checkedAt": "2026-12-28T05:56:26.088Z",
+   "lastSuccess": "2026-12-28T05:56:26.088Z",
    "etag": null,
-   "lastModified": "Sun, 27 Dec 2026 23:40:18 GMT"
+   "lastModified": "Mon, 28 Dec 2026 05:03:58 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-27T23:57:10.043Z",
-   "lastSuccess": "2026-12-27T23:57:10.043Z",
-   "etag": "bdc57828d1aa1ae681fb97ed7fe02321",
-   "lastModified": "Sun, 27 Dec 2026 23:51:46 GMT"
+   "checkedAt": "2026-12-28T05:56:26.088Z",
+   "lastSuccess": "2026-12-28T05:56:26.088Z",
+   "etag": "9219d74a556c6ef9c6b8278e241b0fdf",
+   "lastModified": "Mon, 28 Dec 2026 05:51:55 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-27T23:57:10.043Z",
-   "lastSuccess": "2026-12-27T23:57:10.043Z",
+   "checkedAt": "2026-12-28T05:56:26.088Z",
+   "lastSuccess": "2026-12-28T05:56:26.088Z",
    "etag": null,
    "lastModified": "Sun, 27 Dec 2026 20:01:12 GMT"
   },
@@ -43,13 +43,13 @@
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-27T23:57:10.043Z",
-   "lastSuccess": "2026-12-27T23:57:10.043Z",
-   "etag": "\"cccfbfa34587409718583ad4727f80d5\"",
-   "lastModified": "Fri, 25 Dec 2026 12:33:51 GMT"
+   "checkedAt": "2026-12-28T05:56:26.088Z",
+   "lastSuccess": "2026-12-28T05:56:26.088Z",
+   "etag": "W/\"16717eebb88959044e5b464e66299cdd\"",
+   "lastModified": "Mon, 28 Dec 2026 05:41:21 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-27T23:57:10.043Z",
-   "lastSuccess": "2026-12-27T23:57:10.043Z",
+   "checkedAt": "2026-12-28T05:56:26.088Z",
+   "lastSuccess": "2026-12-28T05:56:26.088Z",
    "etag": null,
-   "lastModified": "Sun, 27 Dec 2026 23:57:10 GMT"
+   "lastModified": "Mon, 28 Dec 2026 05:56:26 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,87 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-27T23:57:10.043Z",
+   "checkedAt": "2026-12-28T05:56:26.088Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "05659b62cb5c4a19",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-28T05:41:08.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-28T05:56:26.088Z"
+  },
+  {
+   "id": "c9236509423e6aa4",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-28T04:34:56.000Z",
+   "categories": [
+    "breach",
+    "ai"
+   ],
+   "firstSeen": "2026-12-28T05:56:26.088Z"
+  },
+  {
+   "id": "7554ecbe47e372d1",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-28T04:16:20.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-28T05:56:26.088Z"
+  },
+  {
+   "id": "6b6899539012a119",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-28T03:49:24.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-28T05:56:26.088Z"
+  },
+  {
+   "id": "a7016433e97b5adc",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-28T03:04:29.000Z",
+   "categories": [
+    "vuln"
+   ],
+   "firstSeen": "2026-12-28T05:56:26.088Z"
+  },
   {
    "id": "77701c97e932ccf6",
    "title": "Vodafone data breach exposes banking details of some UK customers",
@@ -2930,77 +3004,6 @@
     "attack"
    ],
    "firstSeen": "2026-12-17T19:01:34.505Z"
-  },
-  {
-   "id": "b33562049d55113b",
-   "title": "Redis Development Systems Hacked, Customer Data Exposed",
-   "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-   "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-17T14:41:17.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T19:01:34.505Z"
-  },
-  {
-   "id": "78f752ed120591f6",
-   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-   "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-17T14:27:54.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T19:01:34.505Z"
-  },
-  {
-   "id": "4c187f11e1840e05",
-   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-17T14:24:20.000Z",
-   "categories": [
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T19:01:34.505Z"
-  },
-  {
-   "id": "68173a704666bd3a",
-   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-   "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-   "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-17T13:51:19.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-17T19:01:34.505Z"
-  },
-  {
-   "id": "82fda40f33a2ddae",
-   "title": "TikTok fined $2 bilion in Europe over addictive design",
-   "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-   "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-17T13:24:48.000Z",
-   "categories": [],
-   "firstSeen": "2026-12-17T14:08:36.386Z"
   }
  ]
 }
