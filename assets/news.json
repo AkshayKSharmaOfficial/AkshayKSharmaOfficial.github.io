@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-29T15:58:46.376Z",
- "lastAttempt": "2026-12-29T15:58:46.376Z",
+ "lastSuccess": "2026-12-29T22:07:48.034Z",
+ "lastAttempt": "2026-12-29T22:07:48.034Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-29T15:58:46.376Z",
-   "lastSuccess": "2026-12-29T15:58:46.376Z",
+   "checkedAt": "2026-12-29T22:07:48.034Z",
+   "lastSuccess": "2026-12-29T22:07:48.034Z",
    "etag": null,
-   "lastModified": "Tue, 29 Dec 2026 15:34:05 GMT"
+   "lastModified": "Tue, 29 Dec 2026 21:46:08 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-29T15:58:46.376Z",
-   "lastSuccess": "2026-12-29T15:58:46.376Z",
-   "etag": "35496f935048d053371c5d23b8e06cb8",
-   "lastModified": "Tue, 29 Dec 2026 15:51:09 GMT"
+   "checkedAt": "2026-12-29T22:07:48.034Z",
+   "lastSuccess": "2026-12-29T22:07:48.034Z",
+   "etag": "201940956f048a60ac441a250d4280d4",
+   "lastModified": "Tue, 29 Dec 2026 22:07:31 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-29T15:58:46.376Z",
-   "lastSuccess": "2026-12-29T15:58:46.376Z",
+   "checkedAt": "2026-12-29T22:07:48.034Z",
+   "lastSuccess": "2026-12-29T22:07:48.034Z",
    "etag": null,
    "lastModified": "Tue, 29 Dec 2026 00:28:34 GMT"
   },
@@ -46,10 +46,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-29T15:58:46.376Z",
-   "lastSuccess": "2026-12-29T15:58:46.376Z",
-   "etag": "\"0dd3b9bdbc04f5ef0db884b68beb73d9\"",
-   "lastModified": "Tue, 29 Dec 2026 13:02:32 GMT"
+   "checkedAt": "2026-12-29T22:07:48.034Z",
+   "lastSuccess": "2026-12-29T22:07:48.034Z",
+   "etag": "\"1a3f05f29e1caf407a88680f506568bb\"",
+   "lastModified": "Tue, 29 Dec 2026 17:58:33 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-29T15:58:46.376Z",
-   "lastSuccess": "2026-12-29T15:58:46.376Z",
+   "checkedAt": "2026-12-29T22:07:48.034Z",
+   "lastSuccess": "2026-12-29T22:07:48.034Z",
    "etag": null,
-   "lastModified": "Tue, 29 Dec 2026 15:58:47 GMT"
+   "lastModified": "Tue, 29 Dec 2026 22:07:48 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,119 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-29T15:58:46.376Z",
+   "checkedAt": "2026-12-29T22:07:48.034Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "ca3d520c3a836953",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-29T20:36:45.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-29T22:07:48.034Z"
+  },
+  {
+   "id": "0e645039714e81f2",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-29T19:17:32.000Z",
+   "categories": [
+    "vuln",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-29T22:07:48.034Z"
+  },
+  {
+   "id": "6159b71d96a48097",
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-29T17:58:28.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-29T22:07:48.034Z"
+  },
+  {
+   "id": "8c3ab011ef7d20a1",
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-29T16:32:43.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-29T22:07:48.034Z"
+  },
+  {
+   "id": "c31ad91e91a56981",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-29T16:11:48.000Z",
+   "categories": [
+    "breach",
+    "vuln",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-29T22:07:48.034Z"
+  },
+  {
+   "id": "de87d45eda48046e",
+   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-29T16:11:45.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-29T22:07:48.034Z"
+  },
+  {
+   "id": "809908d1d23c763b",
+   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-29T16:07:53.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-29T22:07:48.034Z"
+  },
   {
    "id": "7222cdb4116f99ea",
    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
@@ -2899,108 +3005,6 @@
     "ai"
    ],
    "firstSeen": "2026-12-19T18:52:39.253Z"
-  },
-  {
-   "id": "28c4c4cb4f51c2e5",
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-19T15:17:34.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-19T18:52:39.253Z"
-  },
-  {
-   "id": "fdf0e0c619a3e86d",
-   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-   "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-19T12:58:06.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-19T14:33:37.633Z"
-  },
-  {
-   "id": "09efb6dc9c7a0bdf",
-   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-   "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-19T12:24:27.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-12-19T14:33:37.633Z"
-  },
-  {
-   "id": "237f9ceaedca1265",
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-19T07:23:54.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-12-19T08:29:19.203Z"
-  },
-  {
-   "id": "492f9b46b46e28d3",
-   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-19T06:57:04.000Z",
-   "categories": [
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-19T08:29:19.203Z"
-  },
-  {
-   "id": "712f9ddd456c9f3f",
-   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-19T06:49:06.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-19T08:29:19.203Z"
-  },
-  {
-   "id": "53ee4e6171382d8e",
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-18T22:41:27.000Z",
-   "categories": [
-    "breach"
-   ],
-   "firstSeen": "2026-12-18T23:26:21.165Z"
   }
  ]
 }
