@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-29T00:37:46.962Z",
- "lastAttempt": "2026-12-29T00:37:46.962Z",
+ "lastSuccess": "2026-12-29T07:42:08.395Z",
+ "lastAttempt": "2026-12-29T07:42:08.395Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-29T00:37:46.962Z",
-   "lastSuccess": "2026-12-29T00:37:46.962Z",
+   "checkedAt": "2026-12-29T07:42:08.395Z",
+   "lastSuccess": "2026-12-29T07:42:08.395Z",
    "etag": null,
-   "lastModified": "Mon, 28 Dec 2026 23:35:27 GMT"
+   "lastModified": "Tue, 29 Dec 2026 07:12:03 GMT"
   },
   {
    "id": "bleeping",
@@ -22,20 +22,20 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-29T00:37:46.962Z",
-   "lastSuccess": "2026-12-29T00:37:46.962Z",
-   "etag": "a310969725562bc57cd54ff91a7844c1",
-   "lastModified": "Tue, 29 Dec 2026 00:31:12 GMT"
+   "checkedAt": "2026-12-29T07:42:08.395Z",
+   "lastSuccess": "2026-12-29T07:42:08.395Z",
+   "etag": "ffce5126ac5b2e97c6124c52ce2fbdbd",
+   "lastModified": "Tue, 29 Dec 2026 07:35:05 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-29T00:37:46.962Z",
-   "lastSuccess": "2026-12-29T00:37:46.962Z",
+   "checkedAt": "2026-12-29T07:42:08.395Z",
+   "lastSuccess": "2026-12-29T07:42:08.395Z",
    "etag": null,
    "lastModified": "Tue, 29 Dec 2026 00:28:34 GMT"
   },
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-29T00:37:46.962Z",
-   "lastSuccess": "2026-12-29T00:37:46.962Z",
+   "checkedAt": "2026-12-29T07:42:08.395Z",
+   "lastSuccess": "2026-12-29T07:42:08.395Z",
    "etag": "\"cada35d4fb5e29febe3984a31f41951f\"",
    "lastModified": "Mon, 28 Dec 2026 12:17:39 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-29T00:37:46.962Z",
-   "lastSuccess": "2026-12-29T00:37:46.962Z",
+   "checkedAt": "2026-12-29T07:42:08.395Z",
+   "lastSuccess": "2026-12-29T07:42:08.395Z",
    "etag": null,
-   "lastModified": "Tue, 29 Dec 2026 00:37:47 GMT"
+   "lastModified": "Tue, 29 Dec 2026 07:42:08 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,120 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-29T00:37:46.962Z",
+   "checkedAt": "2026-12-29T07:42:08.395Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "456897b9712a47f6",
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-29T04:18:04.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-29T07:42:08.395Z"
+  },
+  {
+   "id": "3bc5bd7cdf774012",
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-29T04:07:44.000Z",
+   "categories": [
+    "breach",
+    "malware",
+    "attack"
+   ],
+   "firstSeen": "2026-12-29T07:42:08.395Z"
+  },
+  {
+   "id": "25292a9e203e600b",
+   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-29T03:48:40.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-29T07:42:08.395Z"
+  },
+  {
+   "id": "2eedbe0bb410e440",
+   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-29T03:36:54.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-29T07:42:08.395Z"
+  },
+  {
+   "id": "507c76e35e2e8a71",
+   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+   "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-29T03:18:00.000Z",
+   "categories": [
+    "vuln",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-29T07:42:08.395Z"
+  },
+  {
+   "id": "4421ce592d73d19d",
+   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-29T03:17:05.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-29T07:42:08.395Z"
+  },
+  {
+   "id": "cd012c811f7ff589",
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-29T03:01:25.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-29T07:42:08.395Z"
+  },
   {
    "id": "c3b4ffbcb00f4c52",
    "title": "Japan suspends some online services after My Number Portal breach",
@@ -2887,112 +2994,6 @@
    "published": "2026-12-18T11:25:19.000Z",
    "categories": [
     "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-18T15:01:44.967Z"
-  },
-  {
-   "id": "536f9fdf2b096b1a",
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-18T11:24:48.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-18T15:01:44.967Z"
-  },
-  {
-   "id": "45fe1c412d6498bc",
-   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-   "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-18T11:13:35.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-18T15:01:44.967Z"
-  },
-  {
-   "id": "a31d22ef75cd20c1",
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-   "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-18T11:04:15.000Z",
-   "categories": [
-    "vuln",
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-18T15:01:44.967Z"
-  },
-  {
-   "id": "9e1c737a482502a1",
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-18T10:20:40.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-18T15:01:44.967Z"
-  },
-  {
-   "id": "a44c9c765176bc41",
-   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-18T09:16:32.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-18T15:01:44.967Z"
-  },
-  {
-   "id": "c826811ae8bca8e4",
-   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-   "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-   "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-18T09:12:30.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-18T15:01:44.967Z"
-  },
-  {
-   "id": "e8f6291bf19a2237",
-   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-   "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-   "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-18T09:06:31.000Z",
-   "categories": [
-    "vuln",
     "attack"
    ],
    "firstSeen": "2026-12-18T15:01:44.967Z"
