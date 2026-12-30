@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-29T22:07:48.034Z",
- "lastAttempt": "2026-12-29T22:07:48.034Z",
+ "lastSuccess": "2026-12-30T02:42:51.799Z",
+ "lastAttempt": "2026-12-30T02:42:51.799Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-29T22:07:48.034Z",
-   "lastSuccess": "2026-12-29T22:07:48.034Z",
+   "checkedAt": "2026-12-30T02:42:51.799Z",
+   "lastSuccess": "2026-12-30T02:42:51.799Z",
    "etag": null,
-   "lastModified": "Tue, 29 Dec 2026 21:46:08 GMT"
+   "lastModified": "Wed, 30 Dec 2026 02:34:23 GMT"
   },
   {
    "id": "bleeping",
@@ -22,32 +22,32 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-29T22:07:48.034Z",
-   "lastSuccess": "2026-12-29T22:07:48.034Z",
-   "etag": "201940956f048a60ac441a250d4280d4",
-   "lastModified": "Tue, 29 Dec 2026 22:07:31 GMT"
+   "checkedAt": "2026-12-30T02:42:51.799Z",
+   "lastSuccess": "2026-12-30T02:42:51.799Z",
+   "etag": "4c8e20d1cbecbb37c90476cb07e83123",
+   "lastModified": "Wed, 30 Dec 2026 02:37:40 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-29T22:07:48.034Z",
-   "lastSuccess": "2026-12-29T22:07:48.034Z",
+   "checkedAt": "2026-12-30T02:42:51.799Z",
+   "lastSuccess": "2026-12-30T02:42:51.799Z",
    "etag": null,
-   "lastModified": "Tue, 29 Dec 2026 00:28:34 GMT"
+   "lastModified": "Tue, 29 Dec 2026 23:17:21 GMT"
   },
   {
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-29T22:07:48.034Z",
-   "lastSuccess": "2026-12-29T22:07:48.034Z",
+   "checkedAt": "2026-12-30T02:42:51.799Z",
+   "lastSuccess": "2026-12-30T02:42:51.799Z",
    "etag": "\"1a3f05f29e1caf407a88680f506568bb\"",
    "lastModified": "Tue, 29 Dec 2026 17:58:33 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-29T22:07:48.034Z",
-   "lastSuccess": "2026-12-29T22:07:48.034Z",
+   "checkedAt": "2026-12-30T02:42:51.799Z",
+   "lastSuccess": "2026-12-30T02:42:51.799Z",
    "etag": null,
-   "lastModified": "Tue, 29 Dec 2026 22:07:48 GMT"
+   "lastModified": "Wed, 30 Dec 2026 02:42:53 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,39 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-29T22:07:48.034Z",
+   "checkedAt": "2026-12-30T02:42:51.799Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "7ad40a7841d98dba",
+   "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+   "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+   "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-30T02:00:00.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-30T02:42:51.799Z"
+  },
+  {
+   "id": "a6403cf264777842",
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a…",
+   "source": "KrebsOnSecurity",
+   "sourceId": "krebs",
+   "kind": "media",
+   "published": "2026-12-29T23:17:21.000Z",
+   "categories": [],
+   "firstSeen": "2026-12-30T02:42:51.799Z"
+  },
   {
    "id": "ca3d520c3a836953",
    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
@@ -2976,35 +3002,6 @@
     "attack"
    ],
    "firstSeen": "2026-12-20T16:12:54.924Z"
-  },
-  {
-   "id": "699c2f8656b24d8c",
-   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-   "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-20T11:00:00.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-12-20T11:13:26.614Z"
-  },
-  {
-   "id": "11ff5b9e7da9e18e",
-   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects…",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-19T15:26:32.000Z",
-   "categories": [
-    "malware",
-    "ai"
-   ],
-   "firstSeen": "2026-12-19T18:52:39.253Z"
   }
  ]
 }
