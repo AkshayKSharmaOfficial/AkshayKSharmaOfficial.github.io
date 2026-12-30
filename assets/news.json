@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-30T09:56:38.740Z",
- "lastAttempt": "2026-12-30T09:56:38.740Z",
+ "lastSuccess": "2026-12-30T17:32:56.039Z",
+ "lastAttempt": "2026-12-30T17:32:56.039Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T09:56:38.740Z",
-   "lastSuccess": "2026-12-30T09:56:38.740Z",
+   "checkedAt": "2026-12-30T17:32:56.039Z",
+   "lastSuccess": "2026-12-30T17:32:56.039Z",
    "etag": null,
-   "lastModified": "Wed, 30 Dec 2026 08:48:21 GMT"
+   "lastModified": "Wed, 30 Dec 2026 17:15:10 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T09:56:38.740Z",
-   "lastSuccess": "2026-12-30T09:56:38.740Z",
-   "etag": "c2d989556eb72c9e8770ded7c08f1d7b",
-   "lastModified": "Wed, 30 Dec 2026 09:49:02 GMT"
+   "checkedAt": "2026-12-30T17:32:56.039Z",
+   "lastSuccess": "2026-12-30T17:32:56.039Z",
+   "etag": "d65603e434d3caf8bf8d717931282f67",
+   "lastModified": "Wed, 30 Dec 2026 17:26:22 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T09:56:38.740Z",
-   "lastSuccess": "2026-12-30T09:56:38.740Z",
+   "checkedAt": "2026-12-30T17:32:56.039Z",
+   "lastSuccess": "2026-12-30T17:32:56.039Z",
    "etag": null,
    "lastModified": "Tue, 29 Dec 2026 23:17:21 GMT"
   },
@@ -43,11 +43,11 @@
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T09:56:38.740Z",
-   "lastSuccess": "2026-12-30T09:56:38.740Z",
+   "checkedAt": "2026-12-30T17:32:56.039Z",
+   "lastSuccess": "2026-12-30T17:32:56.039Z",
    "etag": "\"59a5fa5d27c6c1cf78733aad1de8c1d2\"",
    "lastModified": "Wed, 30 Dec 2026 09:08:50 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T09:56:38.740Z",
-   "lastSuccess": "2026-12-30T09:56:38.740Z",
+   "checkedAt": "2026-12-30T17:32:56.039Z",
+   "lastSuccess": "2026-12-30T17:32:56.039Z",
    "etag": null,
-   "lastModified": "Wed, 30 Dec 2026 09:56:39 GMT"
+   "lastModified": "Wed, 30 Dec 2026 17:32:56 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,145 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-30T09:56:38.740Z",
+   "checkedAt": "2026-12-30T17:32:56.039Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "c0714f446fb9a32a",
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-30T16:31:42.000Z",
+   "categories": [
+    "phishing"
+   ],
+   "firstSeen": "2026-12-30T17:32:56.039Z"
+  },
+  {
+   "id": "f6b10f3b300ebf80",
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-30T15:26:18.000Z",
+   "categories": [
+    "breach",
+    "malware",
+    "attack"
+   ],
+   "firstSeen": "2026-12-30T17:32:56.039Z"
+  },
+  {
+   "id": "730228ec4da37a71",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-30T15:18:58.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-30T17:32:56.039Z"
+  },
+  {
+   "id": "ba716f0bd7e73a89",
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6)…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-30T15:07:26.000Z",
+   "categories": [
+    "vuln"
+   ],
+   "firstSeen": "2026-12-30T17:32:56.039Z"
+  },
+  {
+   "id": "eef74e30f460be47",
+   "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+   "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+   "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-30T14:00:00.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-30T17:32:56.039Z"
+  },
+  {
+   "id": "63831761162747ff",
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-30T13:58:29.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-30T17:32:56.039Z"
+  },
+  {
+   "id": "2613e49713d7a655",
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-30T13:10:18.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-30T17:32:56.039Z"
+  },
+  {
+   "id": "00a6039548fe5152",
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-30T12:51:52.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-30T17:32:56.039Z"
+  },
+  {
+   "id": "ffd98c4b9480cf0b",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-30T11:42:48.000Z",
+   "categories": [
+    "malware",
+    "attack"
+   ],
+   "firstSeen": "2026-12-30T17:32:56.039Z"
+  },
   {
    "id": "63210dc8406312d0",
    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
@@ -2866,139 +2998,6 @@
    "categories": [
     "breach",
     "attack"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "81ab7ca67190febe",
-   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
-   "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
-   "summary": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. The post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-21T13:10:55.000Z",
-   "categories": [
-    "vuln"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "2e5c7ce07ac48698",
-   "title": "Nestlé data breach exposed information of 1 million accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-   "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-21T12:56:24.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "2d8286c6ac5c37eb",
-   "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-   "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-21T12:29:54.000Z",
-   "categories": [
-    "malware",
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "bf4cbc5b8cc44b00",
-   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-   "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-21T12:21:36.000Z",
-   "categories": [
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "9f5d50c9d2c14211",
-   "title": "European railway operator Eurostar discloses data breach",
-   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-   "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-21T11:38:02.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "0c47ca2040f72080",
-   "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
-   "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-   "summary": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-21T11:30:35.000Z",
-   "categories": [
-    "ai"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "295a25a62ac8a259",
-   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-   "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-21T11:30:25.000Z",
-   "categories": [
-    "malware",
-    "phishing"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "e8f9bf2ae1bbb7c2",
-   "title": "Your Post-Quantum Migration Needs Five Deadlines",
-   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-   "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-21T11:30:00.000Z",
-   "categories": [
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "35892209f2eff993",
-   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
-   "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
-   "summary": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-21T11:17:50.000Z",
-   "categories": [
-    "ai"
    ],
    "firstSeen": "2026-12-21T19:42:37.623Z"
   }
