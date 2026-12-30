@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-30T02:42:51.799Z",
- "lastAttempt": "2026-12-30T02:42:51.799Z",
+ "lastSuccess": "2026-12-30T09:56:38.740Z",
+ "lastAttempt": "2026-12-30T09:56:38.740Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T02:42:51.799Z",
-   "lastSuccess": "2026-12-30T02:42:51.799Z",
+   "checkedAt": "2026-12-30T09:56:38.740Z",
+   "lastSuccess": "2026-12-30T09:56:38.740Z",
    "etag": null,
-   "lastModified": "Wed, 30 Dec 2026 02:34:23 GMT"
+   "lastModified": "Wed, 30 Dec 2026 08:48:21 GMT"
   },
   {
    "id": "bleeping",
@@ -22,20 +22,20 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T02:42:51.799Z",
-   "lastSuccess": "2026-12-30T02:42:51.799Z",
-   "etag": "4c8e20d1cbecbb37c90476cb07e83123",
-   "lastModified": "Wed, 30 Dec 2026 02:37:40 GMT"
+   "checkedAt": "2026-12-30T09:56:38.740Z",
+   "lastSuccess": "2026-12-30T09:56:38.740Z",
+   "etag": "c2d989556eb72c9e8770ded7c08f1d7b",
+   "lastModified": "Wed, 30 Dec 2026 09:49:02 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T02:42:51.799Z",
-   "lastSuccess": "2026-12-30T02:42:51.799Z",
+   "checkedAt": "2026-12-30T09:56:38.740Z",
+   "lastSuccess": "2026-12-30T09:56:38.740Z",
    "etag": null,
    "lastModified": "Tue, 29 Dec 2026 23:17:21 GMT"
   },
@@ -43,13 +43,13 @@
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T02:42:51.799Z",
-   "lastSuccess": "2026-12-30T02:42:51.799Z",
-   "etag": "\"1a3f05f29e1caf407a88680f506568bb\"",
-   "lastModified": "Tue, 29 Dec 2026 17:58:33 GMT"
+   "checkedAt": "2026-12-30T09:56:38.740Z",
+   "lastSuccess": "2026-12-30T09:56:38.740Z",
+   "etag": "\"59a5fa5d27c6c1cf78733aad1de8c1d2\"",
+   "lastModified": "Wed, 30 Dec 2026 09:08:50 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T02:42:51.799Z",
-   "lastSuccess": "2026-12-30T02:42:51.799Z",
+   "checkedAt": "2026-12-30T09:56:38.740Z",
+   "lastSuccess": "2026-12-30T09:56:38.740Z",
    "etag": null,
-   "lastModified": "Wed, 30 Dec 2026 02:42:53 GMT"
+   "lastModified": "Wed, 30 Dec 2026 09:56:39 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,144 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-30T02:42:51.799Z",
+   "checkedAt": "2026-12-30T09:56:38.740Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "63210dc8406312d0",
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-30T09:16:32.000Z",
+   "categories": [
+    "attack"
+   ],
+   "firstSeen": "2026-12-30T09:56:38.740Z"
+  },
+  {
+   "id": "a2dd5157b902480a",
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-30T09:06:43.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-30T09:56:38.740Z"
+  },
+  {
+   "id": "d3ff228dd208e466",
+   "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+   "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-30T09:03:21.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-30T09:56:38.740Z"
+  },
+  {
+   "id": "62cc0500f0e576bd",
+   "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-30T08:22:42.000Z",
+   "categories": [
+    "vuln",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-30T09:56:38.740Z"
+  },
+  {
+   "id": "87f2f8f3e7cde9be",
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-30T08:14:11.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-30T09:56:38.740Z"
+  },
+  {
+   "id": "66b76588d56088e3",
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-30T07:57:59.000Z",
+   "categories": [
+    "malware"
+   ],
+   "firstSeen": "2026-12-30T09:56:38.740Z"
+  },
+  {
+   "id": "293155febadfff4b",
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-30T07:23:20.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-30T09:56:38.740Z"
+  },
+  {
+   "id": "08226f8f9e109994",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-30T05:18:45.000Z",
+   "categories": [
+    "breach",
+    "vuln"
+   ],
+   "firstSeen": "2026-12-30T09:56:38.740Z"
+  },
+  {
+   "id": "fcefd9a3dd7ae26d",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-30T02:38:42.000Z",
+   "categories": [
+    "breach"
+   ],
+   "firstSeen": "2026-12-30T09:56:38.740Z"
+  },
   {
    "id": "7ad40a7841d98dba",
    "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
@@ -2870,138 +3001,6 @@
     "ai"
    ],
    "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "2407c8ddf6b5befd",
-   "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-   "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-   "summary": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-21T11:14:11.000Z",
-   "categories": [
-    "vuln",
-    "ai"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "cb9df5c427bda906",
-   "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-   "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-   "summary": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-21T11:05:15.000Z",
-   "categories": [
-    "ai"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "bcc819a12bb3d5bf",
-   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-   "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
-   "summary": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-21T10:40:10.000Z",
-   "categories": [
-    "breach",
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "2772d966c24ff77c",
-   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-   "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
-   "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-21T09:50:31.000Z",
-   "categories": [
-    "breach"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "2682555e69595b91",
-   "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
-   "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-   "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-21T08:37:18.000Z",
-   "categories": [
-    "ai"
-   ],
-   "firstSeen": "2026-12-21T09:45:45.467Z"
-  },
-  {
-   "id": "3cbce4603f79fe68",
-   "title": "Konami Data Breach May Affect 2.2 Million Records",
-   "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
-   "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-21T08:26:35.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-21T09:45:45.467Z"
-  },
-  {
-   "id": "7a9ba1d8f3358dff",
-   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-   "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-21T07:27:23.000Z",
-   "categories": [
-    "phishing"
-   ],
-   "firstSeen": "2026-12-21T09:45:45.467Z"
-  },
-  {
-   "id": "98c31195944a392c",
-   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-   "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-21T03:53:54.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-21T09:45:45.467Z"
-  },
-  {
-   "id": "c530caa83531d733",
-   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-20T15:26:44.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-20T16:12:54.924Z"
   }
  ]
 }
