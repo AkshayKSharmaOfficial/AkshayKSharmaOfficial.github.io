@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-30T17:32:56.039Z",
- "lastAttempt": "2026-12-30T17:32:56.039Z",
+ "lastSuccess": "2026-12-30T22:58:40.343Z",
+ "lastAttempt": "2026-12-30T22:58:40.343Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T17:32:56.039Z",
-   "lastSuccess": "2026-12-30T17:32:56.039Z",
+   "checkedAt": "2026-12-30T22:58:40.343Z",
+   "lastSuccess": "2026-12-30T22:58:40.343Z",
    "etag": null,
-   "lastModified": "Wed, 30 Dec 2026 17:15:10 GMT"
+   "lastModified": "Wed, 30 Dec 2026 22:27:33 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T17:32:56.039Z",
-   "lastSuccess": "2026-12-30T17:32:56.039Z",
-   "etag": "d65603e434d3caf8bf8d717931282f67",
-   "lastModified": "Wed, 30 Dec 2026 17:26:22 GMT"
+   "checkedAt": "2026-12-30T22:58:40.343Z",
+   "lastSuccess": "2026-12-30T22:58:40.343Z",
+   "etag": "43384b505d0e50864922f96cf344e44d",
+   "lastModified": "Wed, 30 Dec 2026 22:48:15 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T17:32:56.039Z",
-   "lastSuccess": "2026-12-30T17:32:56.039Z",
+   "checkedAt": "2026-12-30T22:58:40.343Z",
+   "lastSuccess": "2026-12-30T22:58:40.343Z",
    "etag": null,
    "lastModified": "Tue, 29 Dec 2026 23:17:21 GMT"
   },
@@ -43,13 +43,13 @@
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T17:32:56.039Z",
-   "lastSuccess": "2026-12-30T17:32:56.039Z",
-   "etag": "\"59a5fa5d27c6c1cf78733aad1de8c1d2\"",
-   "lastModified": "Wed, 30 Dec 2026 09:08:50 GMT"
+   "checkedAt": "2026-12-30T22:58:40.343Z",
+   "lastSuccess": "2026-12-30T22:58:40.343Z",
+   "etag": "\"860e204d29a8705a352350f7d1f385bd\"",
+   "lastModified": "Wed, 30 Dec 2026 17:34:37 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T17:32:56.039Z",
-   "lastSuccess": "2026-12-30T17:32:56.039Z",
+   "checkedAt": "2026-12-30T22:58:40.343Z",
+   "lastSuccess": "2026-12-30T22:58:40.343Z",
    "etag": null,
-   "lastModified": "Wed, 30 Dec 2026 17:32:56 GMT"
+   "lastModified": "Wed, 30 Dec 2026 22:58:41 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,41 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-30T17:32:56.039Z",
+   "checkedAt": "2026-12-30T22:58:40.343Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "614d8da1f99b61b0",
+   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-30T22:47:28.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-30T22:58:40.343Z"
+  },
+  {
+   "id": "0b9c2a6b5fd9c876",
+   "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-30T17:34:33.000Z",
+   "categories": [
+    "vuln"
+   ],
+   "firstSeen": "2026-12-30T22:58:40.343Z"
+  },
   {
    "id": "c0714f446fb9a32a",
    "title": "Princess Cruises phishing emails use real customer booking data",
@@ -2968,37 +2996,6 @@
    "kind": "media",
    "published": "2026-12-21T14:00:24.000Z",
    "categories": [],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "8f2008cfcf3992b8",
-   "title": "2026: The Year Cybersecurity Changed Speed",
-   "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
-   "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on…",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-21T14:00:00.000Z",
-   "categories": [
-    "vuln",
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "9da98d5562de76b9",
-   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-   "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-   "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-21T13:45:35.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
    "firstSeen": "2026-12-21T19:42:37.623Z"
   }
  ]
