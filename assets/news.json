@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-31T11:37:50.657Z",
- "lastAttempt": "2026-12-31T11:37:50.657Z",
+ "lastSuccess": "2026-12-31T19:02:53.473Z",
+ "lastAttempt": "2026-12-31T19:02:53.473Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-31T11:37:50.657Z",
-   "lastSuccess": "2026-12-31T11:37:50.657Z",
+   "checkedAt": "2026-12-31T19:02:53.473Z",
+   "lastSuccess": "2026-12-31T19:02:53.473Z",
    "etag": null,
-   "lastModified": "Thu, 31 Dec 2026 10:42:42 GMT"
+   "lastModified": "Thu, 31 Dec 2026 19:01:16 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-31T11:37:50.657Z",
-   "lastSuccess": "2026-12-31T11:37:50.657Z",
-   "etag": "ec06af0434e3d213f43e675237eb8ab4",
-   "lastModified": "Thu, 31 Dec 2026 11:29:40 GMT"
+   "checkedAt": "2026-12-31T19:02:53.473Z",
+   "lastSuccess": "2026-12-31T19:02:53.473Z",
+   "etag": "66d14a8e545ac5c4fcd2df17f9874884",
+   "lastModified": "Thu, 31 Dec 2026 18:54:16 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-31T11:37:50.657Z",
-   "lastSuccess": "2026-12-31T11:37:50.657Z",
+   "checkedAt": "2026-12-31T19:02:53.473Z",
+   "lastSuccess": "2026-12-31T19:02:53.473Z",
    "etag": null,
    "lastModified": "Thu, 31 Dec 2026 03:27:29 GMT"
   },
@@ -46,10 +46,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-31T11:37:50.657Z",
-   "lastSuccess": "2026-12-31T11:37:50.657Z",
-   "etag": "\"3fe57c081e085186b1fde1996ab23743\"",
-   "lastModified": "Thu, 31 Dec 2026 10:49:00 GMT"
+   "checkedAt": "2026-12-31T19:02:53.473Z",
+   "lastSuccess": "2026-12-31T19:02:53.473Z",
+   "etag": "\"670b5c1186861b955fccc3ad923af681\"",
+   "lastModified": "Thu, 31 Dec 2026 17:20:18 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-31T11:37:50.657Z",
-   "lastSuccess": "2026-12-31T11:37:50.657Z",
+   "checkedAt": "2026-12-31T19:02:53.473Z",
+   "lastSuccess": "2026-12-31T19:02:53.473Z",
    "etag": null,
-   "lastModified": "Thu, 31 Dec 2026 11:37:51 GMT"
+   "lastModified": "Thu, 31 Dec 2026 19:02:55 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,119 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-31T11:37:50.657Z",
+   "checkedAt": "2026-12-31T19:02:53.473Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "be17ad9af8ae8aa4",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-31T16:14:11.000Z",
+   "categories": [
+    "breach",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-31T19:02:53.473Z"
+  },
+  {
+   "id": "d3d896b991a5289f",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-31T15:49:47.000Z",
+   "categories": [
+    "ransomware",
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2026-12-31T19:02:53.473Z"
+  },
+  {
+   "id": "dfc2bca2489a669a",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-31T15:17:26.000Z",
+   "categories": [
+    "breach",
+    "vuln"
+   ],
+   "firstSeen": "2026-12-31T19:02:53.473Z"
+  },
+  {
+   "id": "cec1e7ce82d21eae",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-31T14:45:30.000Z",
+   "categories": [
+    "breach",
+    "phishing",
+    "attack"
+   ],
+   "firstSeen": "2026-12-31T19:02:53.473Z"
+  },
+  {
+   "id": "7920c6d0f5a223f0",
+   "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+   "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+   "summary": "",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-31T14:30:54.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-31T19:02:53.473Z"
+  },
+  {
+   "id": "962d70396ee665e4",
+   "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+   "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+   "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "kind": "media",
+   "published": "2026-12-31T14:00:00.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-31T19:02:53.473Z"
+  },
+  {
+   "id": "03d57a6186f15125",
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-31T11:54:01.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-31T19:02:53.473Z"
+  },
   {
    "id": "a1f7b92593253b15",
    "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
@@ -2898,109 +3004,6 @@
     "attack"
    ],
    "firstSeen": "2026-12-22T08:36:45.434Z"
-  },
-  {
-   "id": "1ce7e237e3a02210",
-   "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
-   "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-21T23:18:38.000Z",
-   "categories": [
-    "ai"
-   ],
-   "firstSeen": "2026-12-22T16:12:40.436Z"
-  },
-  {
-   "id": "b410dd6e67cbabc4",
-   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-   "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a…",
-   "source": "KrebsOnSecurity",
-   "sourceId": "krebs",
-   "kind": "media",
-   "published": "2026-12-21T23:05:56.000Z",
-   "categories": [
-    "ransomware",
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-22T01:53:55.422Z"
-  },
-  {
-   "id": "e9f46153b0c94842",
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-   "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-21T23:00:16.000Z",
-   "categories": [
-    "breach"
-   ],
-   "firstSeen": "2026-12-22T01:53:55.422Z"
-  },
-  {
-   "id": "c7e45c3b816a8444",
-   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-   "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-21T21:48:37.000Z",
-   "categories": [
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-22T01:53:55.422Z"
-  },
-  {
-   "id": "bb61f95f16de7d83",
-   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-   "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-21T21:02:55.000Z",
-   "categories": [
-    "ai"
-   ],
-   "firstSeen": "2026-12-22T01:53:55.422Z"
-  },
-  {
-   "id": "9f30dae36bf4c2c6",
-   "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-   "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-   "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-21T19:31:58.000Z",
-   "categories": [
-    "malware",
-    "phishing"
-   ],
-   "firstSeen": "2026-12-22T01:53:55.422Z"
-  },
-  {
-   "id": "9895366d66aa76ff",
-   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-   "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-21T19:02:59.000Z",
-   "categories": [
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
   }
  ]
 }
