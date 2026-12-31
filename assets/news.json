@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-30T22:58:40.343Z",
- "lastAttempt": "2026-12-30T22:58:40.343Z",
+ "lastSuccess": "2026-12-31T03:36:02.681Z",
+ "lastAttempt": "2026-12-31T03:36:02.681Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T22:58:40.343Z",
-   "lastSuccess": "2026-12-30T22:58:40.343Z",
+   "checkedAt": "2026-12-31T03:36:02.681Z",
+   "lastSuccess": "2026-12-31T03:36:02.681Z",
    "etag": null,
-   "lastModified": "Wed, 30 Dec 2026 22:27:33 GMT"
+   "lastModified": "Thu, 31 Dec 2026 03:30:17 GMT"
   },
   {
    "id": "bleeping",
@@ -22,32 +22,32 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T22:58:40.343Z",
-   "lastSuccess": "2026-12-30T22:58:40.343Z",
-   "etag": "43384b505d0e50864922f96cf344e44d",
-   "lastModified": "Wed, 30 Dec 2026 22:48:15 GMT"
+   "checkedAt": "2026-12-31T03:36:02.681Z",
+   "lastSuccess": "2026-12-31T03:36:02.681Z",
+   "etag": "bbfe4411fac1da85c27b07b8169a20cc",
+   "lastModified": "Thu, 31 Dec 2026 03:31:37 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T22:58:40.343Z",
-   "lastSuccess": "2026-12-30T22:58:40.343Z",
+   "checkedAt": "2026-12-31T03:36:02.681Z",
+   "lastSuccess": "2026-12-31T03:36:02.681Z",
    "etag": null,
-   "lastModified": "Tue, 29 Dec 2026 23:17:21 GMT"
+   "lastModified": "Thu, 31 Dec 2026 03:27:29 GMT"
   },
   {
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T22:58:40.343Z",
-   "lastSuccess": "2026-12-30T22:58:40.343Z",
+   "checkedAt": "2026-12-31T03:36:02.681Z",
+   "lastSuccess": "2026-12-31T03:36:02.681Z",
    "etag": "\"860e204d29a8705a352350f7d1f385bd\"",
    "lastModified": "Wed, 30 Dec 2026 17:34:37 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-30T22:58:40.343Z",
-   "lastSuccess": "2026-12-30T22:58:40.343Z",
+   "checkedAt": "2026-12-31T03:36:02.681Z",
+   "lastSuccess": "2026-12-31T03:36:02.681Z",
    "etag": null,
-   "lastModified": "Wed, 30 Dec 2026 22:58:41 GMT"
+   "lastModified": "Thu, 31 Dec 2026 03:36:03 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,57 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-30T22:58:40.343Z",
+   "checkedAt": "2026-12-31T03:36:02.681Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "153918d6176a89fe",
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-31T02:17:50.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-31T03:36:02.681Z"
+  },
+  {
+   "id": "04d40ad366e0b0af",
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-31T01:18:44.000Z",
+   "categories": [
+    "phishing",
+    "attack"
+   ],
+   "firstSeen": "2026-12-31T03:36:02.681Z"
+  },
+  {
+   "id": "2dc73d200a53e785",
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-31T01:14:13.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-31T03:36:02.681Z"
+  },
   {
    "id": "614d8da1f99b61b0",
    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -2954,48 +2998,6 @@
     "breach",
     "attack"
    ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "d25667245801918d",
-   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-21T15:10:41.000Z",
-   "categories": [
-    "breach",
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "90afb9a55ca4fb39",
-   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-   "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-   "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued…",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-21T15:01:11.000Z",
-   "categories": [
-    "malware"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "dc3ade86e9addd31",
-   "title": "America's Cybersecurity Wake-Up Call",
-   "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
-   "summary": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-21T14:00:24.000Z",
-   "categories": [],
    "firstSeen": "2026-12-21T19:42:37.623Z"
   }
  ]
