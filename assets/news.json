@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-31T03:36:02.681Z",
- "lastAttempt": "2026-12-31T03:36:02.681Z",
+ "lastSuccess": "2026-12-31T11:37:50.657Z",
+ "lastAttempt": "2026-12-31T11:37:50.657Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-31T03:36:02.681Z",
-   "lastSuccess": "2026-12-31T03:36:02.681Z",
+   "checkedAt": "2026-12-31T11:37:50.657Z",
+   "lastSuccess": "2026-12-31T11:37:50.657Z",
    "etag": null,
-   "lastModified": "Thu, 31 Dec 2026 03:30:17 GMT"
+   "lastModified": "Thu, 31 Dec 2026 10:42:42 GMT"
   },
   {
    "id": "bleeping",
@@ -22,20 +22,20 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-31T03:36:02.681Z",
-   "lastSuccess": "2026-12-31T03:36:02.681Z",
-   "etag": "bbfe4411fac1da85c27b07b8169a20cc",
-   "lastModified": "Thu, 31 Dec 2026 03:31:37 GMT"
+   "checkedAt": "2026-12-31T11:37:50.657Z",
+   "lastSuccess": "2026-12-31T11:37:50.657Z",
+   "etag": "ec06af0434e3d213f43e675237eb8ab4",
+   "lastModified": "Thu, 31 Dec 2026 11:29:40 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-31T03:36:02.681Z",
-   "lastSuccess": "2026-12-31T03:36:02.681Z",
+   "checkedAt": "2026-12-31T11:37:50.657Z",
+   "lastSuccess": "2026-12-31T11:37:50.657Z",
    "etag": null,
    "lastModified": "Thu, 31 Dec 2026 03:27:29 GMT"
   },
@@ -43,13 +43,13 @@
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-31T03:36:02.681Z",
-   "lastSuccess": "2026-12-31T03:36:02.681Z",
-   "etag": "\"860e204d29a8705a352350f7d1f385bd\"",
-   "lastModified": "Wed, 30 Dec 2026 17:34:37 GMT"
+   "checkedAt": "2026-12-31T11:37:50.657Z",
+   "lastSuccess": "2026-12-31T11:37:50.657Z",
+   "etag": "\"3fe57c081e085186b1fde1996ab23743\"",
+   "lastModified": "Thu, 31 Dec 2026 10:49:00 GMT"
   },
   {
    "id": "darkreading",
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-31T03:36:02.681Z",
-   "lastSuccess": "2026-12-31T03:36:02.681Z",
+   "checkedAt": "2026-12-31T11:37:50.657Z",
+   "lastSuccess": "2026-12-31T11:37:50.657Z",
    "etag": null,
-   "lastModified": "Thu, 31 Dec 2026 03:36:03 GMT"
+   "lastModified": "Thu, 31 Dec 2026 11:37:51 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,131 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-31T03:36:02.681Z",
+   "checkedAt": "2026-12-31T11:37:50.657Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "a1f7b92593253b15",
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor…",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-31T10:47:21.000Z",
+   "categories": [
+    "vuln",
+    "malware",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-31T11:37:50.657Z"
+  },
+  {
+   "id": "f6f8cebbd5ec4667",
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-31T10:30:44.000Z",
+   "categories": [
+    "vuln"
+   ],
+   "firstSeen": "2026-12-31T11:37:50.657Z"
+  },
+  {
+   "id": "c7b33e8493b30d31",
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-31T10:11:07.000Z",
+   "categories": [
+    "breach",
+    "phishing",
+    "attack"
+   ],
+   "firstSeen": "2026-12-31T11:37:50.657Z"
+  },
+  {
+   "id": "561b229bfefdece7",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-31T08:51:31.000Z",
+   "categories": [
+    "breach",
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2026-12-31T11:37:50.657Z"
+  },
+  {
+   "id": "31ef4a9a04c132ab",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-31T08:48:35.000Z",
+   "categories": [
+    "vuln"
+   ],
+   "firstSeen": "2026-12-31T11:37:50.657Z"
+  },
+  {
+   "id": "1bbd46d3c8145f3f",
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2026-12-31T08:34:19.000Z",
+   "categories": [],
+   "firstSeen": "2026-12-31T11:37:50.657Z"
+  },
+  {
+   "id": "eb54bbcef69b2d3f",
+   "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+   "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "kind": "media",
+   "published": "2026-12-31T08:33:19.000Z",
+   "categories": [
+    "ai"
+   ],
+   "firstSeen": "2026-12-31T11:37:50.657Z"
+  },
+  {
+   "id": "f7f6f06b74e57b20",
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+   "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-31T08:15:23.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2026-12-31T11:37:50.657Z"
+  },
   {
    "id": "153918d6176a89fe",
    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -2880,122 +2998,6 @@
    "published": "2026-12-21T19:02:59.000Z",
    "categories": [
     "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "7bc89b3673151243",
-   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-21T18:53:31.000Z",
-   "categories": [
-    "attack"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "337447373090f897",
-   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-   "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-21T18:33:29.000Z",
-   "categories": [
-    "ransomware",
-    "breach",
-    "attack"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "ff19f4154fff0bdb",
-   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-   "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-21T18:09:44.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "21c67fe30bd2029d",
-   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-   "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-21T17:56:57.000Z",
-   "categories": [
-    "phishing",
-    "attack"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "672c0ef00df4f770",
-   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-   "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-   "summary": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-21T16:59:49.000Z",
-   "categories": [
-    "ai"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "a659a465f7ae11c3",
-   "title": "LastPass warns of new phishing attacks targeting master passwords",
-   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-   "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-21T16:01:21.000Z",
-   "categories": [
-    "phishing",
-    "attack"
-   ],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "9c444e3a86de1f40",
-   "title": "How SelectQuote Turned Compliance Into Better Access Control",
-   "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
-   "summary": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "kind": "media",
-   "published": "2026-12-21T15:27:39.000Z",
-   "categories": [],
-   "firstSeen": "2026-12-21T19:42:37.623Z"
-  },
-  {
-   "id": "a6683df7977ba02c",
-   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-21T15:26:55.000Z",
-   "categories": [
-    "breach",
     "attack"
    ],
    "firstSeen": "2026-12-21T19:42:37.623Z"
