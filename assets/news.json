@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2026-12-31T19:02:53.473Z",
- "lastAttempt": "2026-12-31T19:02:53.473Z",
+ "lastSuccess": "2027-01-01T00:39:30.433Z",
+ "lastAttempt": "2027-01-01T00:39:30.433Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-31T19:02:53.473Z",
-   "lastSuccess": "2026-12-31T19:02:53.473Z",
+   "checkedAt": "2027-01-01T00:39:30.433Z",
+   "lastSuccess": "2027-01-01T00:39:30.433Z",
    "etag": null,
-   "lastModified": "Thu, 31 Dec 2026 19:01:16 GMT"
+   "lastModified": "Fri, 1 Jan 2027 00:32:42 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-31T19:02:53.473Z",
-   "lastSuccess": "2026-12-31T19:02:53.473Z",
-   "etag": "66d14a8e545ac5c4fcd2df17f9874884",
-   "lastModified": "Thu, 31 Dec 2026 18:54:16 GMT"
+   "checkedAt": "2027-01-01T00:39:30.433Z",
+   "lastSuccess": "2027-01-01T00:39:30.433Z",
+   "etag": "c526c5a64a9fde551fc75b3bf8e1ab9f",
+   "lastModified": "Fri, 01 Jan 2027 00:37:01 GMT"
   },
   {
    "id": "krebs",
@@ -34,8 +34,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-31T19:02:53.473Z",
-   "lastSuccess": "2026-12-31T19:02:53.473Z",
+   "checkedAt": "2027-01-01T00:39:30.433Z",
+   "lastSuccess": "2027-01-01T00:39:30.433Z",
    "etag": null,
    "lastModified": "Thu, 31 Dec 2026 03:27:29 GMT"
   },
@@ -43,11 +43,11 @@
    "id": "securityweek",
    "name": "SecurityWeek",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-31T19:02:53.473Z",
-   "lastSuccess": "2026-12-31T19:02:53.473Z",
+   "checkedAt": "2027-01-01T00:39:30.433Z",
+   "lastSuccess": "2027-01-01T00:39:30.433Z",
    "etag": "\"670b5c1186861b955fccc3ad923af681\"",
    "lastModified": "Thu, 31 Dec 2026 17:20:18 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2026-12-31T19:02:53.473Z",
-   "lastSuccess": "2026-12-31T19:02:53.473Z",
+   "checkedAt": "2027-01-01T00:39:30.433Z",
+   "lastSuccess": "2027-01-01T00:39:30.433Z",
    "etag": null,
-   "lastModified": "Thu, 31 Dec 2026 19:02:55 GMT"
+   "lastModified": "Fri, 01 Jan 2027 00:39:30 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,28 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2026-12-31T19:02:53.473Z",
+   "checkedAt": "2027-01-01T00:39:30.433Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "89e18bd9523dff09",
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2026-12-31T20:56:54.000Z",
+   "categories": [
+    "ai",
+    "attack"
+   ],
+   "firstSeen": "2027-01-01T00:39:30.433Z"
+  },
   {
    "id": "be17ad9af8ae8aa4",
    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -2988,20 +3003,6 @@
    "published": "2026-12-22T02:28:11.000Z",
    "categories": [
     "ai"
-   ],
-   "firstSeen": "2026-12-22T08:36:45.434Z"
-  },
-  {
-   "id": "54b25a0b61cc7207",
-   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-   "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-22T02:26:28.000Z",
-   "categories": [
-    "attack"
    ],
    "firstSeen": "2026-12-22T08:36:45.434Z"
   }
