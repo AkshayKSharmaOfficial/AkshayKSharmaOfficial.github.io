@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2027-01-01T07:41:06.111Z",
- "lastAttempt": "2027-01-01T07:41:06.111Z",
+ "lastSuccess": "2027-01-01T16:07:06.511Z",
+ "lastAttempt": "2027-01-01T16:07:06.511Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2027-01-01T07:41:06.111Z",
-   "lastSuccess": "2027-01-01T07:41:06.111Z",
+   "checkedAt": "2027-01-01T16:07:06.511Z",
+   "lastSuccess": "2027-01-01T16:07:06.511Z",
    "etag": null,
-   "lastModified": "Fri, 1 Jan 2027 07:07:31 GMT"
+   "lastModified": "Fri, 1 Jan 2027 15:20:47 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2027-01-01T07:41:06.111Z",
-   "lastSuccess": "2027-01-01T07:41:06.111Z",
-   "etag": "2e00c84ba3331ade6551a59ecbd5a39c",
-   "lastModified": "Fri, 01 Jan 2027 07:37:12 GMT"
+   "checkedAt": "2027-01-01T16:07:06.511Z",
+   "lastSuccess": "2027-01-01T16:07:06.511Z",
+   "etag": "1de9613074e733eb8d4c6362cfe48583",
+   "lastModified": "Fri, 01 Jan 2027 15:57:24 GMT"
   },
   {
    "id": "krebs",
@@ -34,10 +34,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2027-01-01T07:41:06.111Z",
-   "lastSuccess": "2027-01-01T07:41:06.111Z",
+   "checkedAt": "2027-01-01T16:07:06.511Z",
+   "lastSuccess": "2027-01-01T16:07:06.511Z",
    "etag": null,
-   "lastModified": "Fri, 01 Jan 2027 07:37:38 GMT"
+   "lastModified": "Fri, 01 Jan 2027 16:04:09 GMT"
   },
   {
    "id": "securityweek",
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2027-01-01T07:41:06.111Z",
-   "lastSuccess": "2027-01-01T07:41:06.111Z",
+   "checkedAt": "2027-01-01T16:07:06.511Z",
+   "lastSuccess": "2027-01-01T16:07:06.511Z",
    "etag": "\"670b5c1186861b955fccc3ad923af681\"",
    "lastModified": "Thu, 31 Dec 2026 17:20:18 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2027-01-01T07:41:06.111Z",
-   "lastSuccess": "2027-01-01T07:41:06.111Z",
+   "checkedAt": "2027-01-01T16:07:06.511Z",
+   "lastSuccess": "2027-01-01T16:07:06.511Z",
    "etag": null,
-   "lastModified": "Fri, 01 Jan 2027 07:41:06 GMT"
+   "lastModified": "Fri, 01 Jan 2027 16:07:06 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,73 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2027-01-01T07:41:06.111Z",
+   "checkedAt": "2027-01-01T16:07:06.511Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "057255c3abff0141",
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "kind": "media",
+   "published": "2027-01-01T13:31:39.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2027-01-01T16:07:06.511Z"
+  },
+  {
+   "id": "f70d61ed017db5a8",
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2027-01-01T11:30:00.000Z",
+   "categories": [
+    "vuln",
+    "ai"
+   ],
+   "firstSeen": "2027-01-01T16:07:06.511Z"
+  },
+  {
+   "id": "11c38d95ae146e62",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2027-01-01T11:20:28.000Z",
+   "categories": [
+    "vuln",
+    "ai"
+   ],
+   "firstSeen": "2027-01-01T16:07:06.511Z"
+  },
+  {
+   "id": "2af8dee2903e13a3",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2027-01-01T10:32:44.000Z",
+   "categories": [
+    "phishing",
+    "ai"
+   ],
+   "firstSeen": "2027-01-01T16:07:06.511Z"
+  },
   {
    "id": "98d3e29258be9eec",
    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
@@ -2943,66 +3003,6 @@
    "published": "2026-12-22T10:50:26.000Z",
    "categories": [
     "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-22T16:12:40.436Z"
-  },
-  {
-   "id": "4efaae9bf3b357e2",
-   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-   "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-22T10:05:05.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-22T16:12:40.436Z"
-  },
-  {
-   "id": "0f33f43a05d68a73",
-   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-   "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-   "summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-22T09:44:41.000Z",
-   "categories": [
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-22T16:12:40.436Z"
-  },
-  {
-   "id": "472961a344e4cd2d",
-   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "kind": "media",
-   "published": "2026-12-22T09:01:11.000Z",
-   "categories": [
-    "ransomware",
-    "attack"
-   ],
-   "firstSeen": "2026-12-22T16:12:40.436Z"
-  },
-  {
-   "id": "5afb29413c9a6b4e",
-   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-   "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-22T08:51:20.000Z",
-   "categories": [
-    "vuln",
     "attack"
    ],
    "firstSeen": "2026-12-22T16:12:40.436Z"
