@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2027-01-01T00:39:30.433Z",
- "lastAttempt": "2027-01-01T00:39:30.433Z",
+ "lastSuccess": "2027-01-01T07:41:06.111Z",
+ "lastAttempt": "2027-01-01T07:41:06.111Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2027-01-01T00:39:30.433Z",
-   "lastSuccess": "2027-01-01T00:39:30.433Z",
+   "checkedAt": "2027-01-01T07:41:06.111Z",
+   "lastSuccess": "2027-01-01T07:41:06.111Z",
    "etag": null,
-   "lastModified": "Fri, 1 Jan 2027 00:32:42 GMT"
+   "lastModified": "Fri, 1 Jan 2027 07:07:31 GMT"
   },
   {
    "id": "bleeping",
@@ -22,22 +22,22 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2027-01-01T00:39:30.433Z",
-   "lastSuccess": "2027-01-01T00:39:30.433Z",
-   "etag": "c526c5a64a9fde551fc75b3bf8e1ab9f",
-   "lastModified": "Fri, 01 Jan 2027 00:37:01 GMT"
+   "checkedAt": "2027-01-01T07:41:06.111Z",
+   "lastSuccess": "2027-01-01T07:41:06.111Z",
+   "etag": "2e00c84ba3331ade6551a59ecbd5a39c",
+   "lastModified": "Fri, 01 Jan 2027 07:37:12 GMT"
   },
   {
    "id": "krebs",
    "name": "Krebs on Security",
    "ok": true,
-   "count": 0,
+   "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2027-01-01T00:39:30.433Z",
-   "lastSuccess": "2027-01-01T00:39:30.433Z",
+   "checkedAt": "2027-01-01T07:41:06.111Z",
+   "lastSuccess": "2027-01-01T07:41:06.111Z",
    "etag": null,
-   "lastModified": "Thu, 31 Dec 2026 03:27:29 GMT"
+   "lastModified": "Fri, 01 Jan 2027 07:37:38 GMT"
   },
   {
    "id": "securityweek",
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2027-01-01T00:39:30.433Z",
-   "lastSuccess": "2027-01-01T00:39:30.433Z",
+   "checkedAt": "2027-01-01T07:41:06.111Z",
+   "lastSuccess": "2027-01-01T07:41:06.111Z",
    "etag": "\"670b5c1186861b955fccc3ad923af681\"",
    "lastModified": "Thu, 31 Dec 2026 17:20:18 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2027-01-01T00:39:30.433Z",
-   "lastSuccess": "2027-01-01T00:39:30.433Z",
+   "checkedAt": "2027-01-01T07:41:06.111Z",
+   "lastSuccess": "2027-01-01T07:41:06.111Z",
    "etag": null,
-   "lastModified": "Fri, 01 Jan 2027 00:39:30 GMT"
+   "lastModified": "Fri, 01 Jan 2027 07:41:06 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,74 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2027-01-01T00:39:30.433Z",
+   "checkedAt": "2027-01-01T07:41:06.111Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "98d3e29258be9eec",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2027-01-01T07:02:29.000Z",
+   "categories": [
+    "breach",
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2027-01-01T07:41:06.111Z"
+  },
+  {
+   "id": "64e59c38ea92d225",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2027-01-01T06:54:38.000Z",
+   "categories": [
+    "breach",
+    "attack"
+   ],
+   "firstSeen": "2027-01-01T07:41:06.111Z"
+  },
+  {
+   "id": "be7ca6734dad1b28",
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2027-01-01T05:47:13.000Z",
+   "categories": [
+    "vuln"
+   ],
+   "firstSeen": "2027-01-01T07:41:06.111Z"
+  },
+  {
+   "id": "466411540763a744",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2027-01-01T02:03:26.000Z",
+   "categories": [
+    "ransomware",
+    "breach",
+    "ai"
+   ],
+   "firstSeen": "2027-01-01T07:41:06.111Z"
+  },
   {
    "id": "89e18bd9523dff09",
    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -2945,66 +3006,6 @@
     "attack"
    ],
    "firstSeen": "2026-12-22T16:12:40.436Z"
-  },
-  {
-   "id": "01f3694520c7c083",
-   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-   "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-   "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH)…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-22T07:33:08.000Z",
-   "categories": [
-    "ransomware",
-    "attack"
-   ],
-   "firstSeen": "2026-12-22T08:36:45.434Z"
-  },
-  {
-   "id": "50ac63649d61dd8b",
-   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-   "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-   "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-22T07:06:58.000Z",
-   "categories": [
-    "vuln",
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-22T08:36:45.434Z"
-  },
-  {
-   "id": "1275d9a358d9f7db",
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-22T02:39:40.000Z",
-   "categories": [
-    "vuln",
-    "attack"
-   ],
-   "firstSeen": "2026-12-22T08:36:45.434Z"
-  },
-  {
-   "id": "03e08597edede43f",
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under…",
-   "source": "The Hacker News",
-   "sourceId": "thn",
-   "kind": "media",
-   "published": "2026-12-22T02:28:11.000Z",
-   "categories": [
-    "ai"
-   ],
-   "firstSeen": "2026-12-22T08:36:45.434Z"
   }
  ]
 }
