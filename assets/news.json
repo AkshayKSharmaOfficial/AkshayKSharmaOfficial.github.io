@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "lastSuccess": "2027-01-01T22:16:43.360Z",
- "lastAttempt": "2027-01-01T22:16:43.360Z",
+ "lastSuccess": "2027-01-02T02:50:35.450Z",
+ "lastAttempt": "2027-01-02T02:50:35.450Z",
  "sources": [
   {
    "id": "thn",
@@ -10,10 +10,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2027-01-01T22:16:43.360Z",
-   "lastSuccess": "2027-01-01T22:16:43.360Z",
+   "checkedAt": "2027-01-02T02:50:35.450Z",
+   "lastSuccess": "2027-01-02T02:50:35.450Z",
    "etag": null,
-   "lastModified": "Fri, 1 Jan 2027 21:38:06 GMT"
+   "lastModified": "Sat, 2 Jan 2027 02:39:37 GMT"
   },
   {
    "id": "bleeping",
@@ -22,10 +22,10 @@
    "count": 15,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2027-01-01T22:16:43.360Z",
-   "lastSuccess": "2027-01-01T22:16:43.360Z",
-   "etag": "e1aed5b5a2baf804279c99b0a3b7db6e",
-   "lastModified": "Fri, 01 Jan 2027 22:15:12 GMT"
+   "checkedAt": "2027-01-02T02:50:35.450Z",
+   "lastSuccess": "2027-01-02T02:50:35.450Z",
+   "etag": "3c632feff3a433ef4aea2a8977064ef3",
+   "lastModified": "Sat, 02 Jan 2027 02:45:20 GMT"
   },
   {
    "id": "krebs",
@@ -34,10 +34,10 @@
    "count": 10,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2027-01-01T22:16:43.360Z",
-   "lastSuccess": "2027-01-01T22:16:43.360Z",
+   "checkedAt": "2027-01-02T02:50:35.450Z",
+   "lastSuccess": "2027-01-02T02:50:35.450Z",
    "etag": null,
-   "lastModified": "Fri, 01 Jan 2027 22:03:42 GMT"
+   "lastModified": "Sat, 02 Jan 2027 02:44:55 GMT"
   },
   {
    "id": "securityweek",
@@ -46,8 +46,8 @@
    "count": 0,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2027-01-01T22:16:43.360Z",
-   "lastSuccess": "2027-01-01T22:16:43.360Z",
+   "checkedAt": "2027-01-02T02:50:35.450Z",
+   "lastSuccess": "2027-01-02T02:50:35.450Z",
    "etag": "\"670b5c1186861b955fccc3ad923af681\"",
    "lastModified": "Thu, 31 Dec 2026 17:20:18 GMT"
   },
@@ -58,10 +58,10 @@
    "count": 40,
    "rejected": 0,
    "error": null,
-   "checkedAt": "2027-01-01T22:16:43.360Z",
-   "lastSuccess": "2027-01-01T22:16:43.360Z",
+   "checkedAt": "2027-01-02T02:50:35.450Z",
+   "lastSuccess": "2027-01-02T02:50:35.450Z",
    "etag": null,
-   "lastModified": "Fri, 01 Jan 2027 22:16:43 GMT"
+   "lastModified": "Sat, 02 Jan 2027 02:50:35 GMT"
   },
   {
    "id": "cisa",
@@ -70,13 +70,28 @@
    "count": 0,
    "rejected": 0,
    "error": "response too large",
-   "checkedAt": "2027-01-01T22:16:43.360Z",
+   "checkedAt": "2027-01-02T02:50:35.450Z",
    "lastSuccess": "2026-12-14T23:31:41.647Z",
    "etag": null,
    "lastModified": null
   }
  ],
  "articles": [
+  {
+   "id": "139acd1180ef1a2e",
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit…",
+   "source": "The Hacker News",
+   "sourceId": "thn",
+   "kind": "media",
+   "published": "2027-01-02T01:52:58.000Z",
+   "categories": [
+    "vuln",
+    "attack"
+   ],
+   "firstSeen": "2027-01-02T02:50:35.450Z"
+  },
   {
    "id": "057255c3abff0141",
    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -2986,21 +3001,6 @@
    "sourceId": "bleeping",
    "kind": "media",
    "published": "2026-12-22T11:11:31.000Z",
-   "categories": [
-    "ai",
-    "attack"
-   ],
-   "firstSeen": "2026-12-22T16:12:40.436Z"
-  },
-  {
-   "id": "6b8c90fe174cb0e4",
-   "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
-   "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
-   "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "kind": "media",
-   "published": "2026-12-22T10:50:26.000Z",
    "categories": [
     "ai",
     "attack"
